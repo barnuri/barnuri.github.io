@@ -63,16 +63,7 @@
       "stars": 0,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-11-30T13:24:13Z"
-    },
-    {
-      "name": "herdr-vscode",
-      "description": "VS Code-style layout and mods for herdr-app",
-      "url": "https://github.com/barnuri/herdr-vscode",
-      "stars": 0,
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "pushedAt": "2026-11-30T13:01:44Z"
+      "pushedAt": "2026-12-01T19:26:43Z"
     },
     {
       "name": "orch-skill",
@@ -81,7 +72,16 @@
       "stars": 0,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-11-30T09:06:46Z"
+      "pushedAt": "2026-12-01T17:30:45Z"
+    },
+    {
+      "name": "herdr-vscode",
+      "description": "VS Code-style layout and mods for herdr-app",
+      "url": "https://github.com/barnuri/herdr-vscode",
+      "stars": 0,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "pushedAt": "2026-12-01T17:30:43Z"
     },
     {
       "name": "harness-status-line",
@@ -112,7 +112,7 @@
     }
   ],
   "contributions": {
-    "total": 3675,
+    "total": 4013,
     "weeks": [
       [
         {
@@ -2046,7 +2046,12 @@
         },
         {
           "date": "2026-11-30",
-          "count": 33,
+          "count": 87,
+          "level": 4
+        },
+        {
+          "date": "2026-12-01",
+          "count": 284,
           "level": 4
         }
       ]
@@ -2054,6 +2059,448 @@
   },
   "activity": {
     "items": [
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/117",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-01T18:35:25Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "fix: local model stall timeout counts from the last upstream byte and is configurable",
+        "url": "https://github.com/barnuri/llm-hub/pull/117",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/116",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-01T16:55:41Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "feat(opencode): the hub catalog carries the connection, setup leaves the user config clean",
+        "url": "https://github.com/barnuri/llm-hub/pull/116",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/115",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-01T16:24:32Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "feat(opencode): carry the window cap in the catalog URL",
+        "url": "https://github.com/barnuri/llm-hub/pull/115",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/114",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-01T16:11:52Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "ci: race test and release jobs over several runner pools",
+        "url": "https://github.com/barnuri/llm-hub/pull/114",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/113",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-01T15:29:44Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "feat(opencode): native model catalog for OpenCode discovery",
+        "url": "https://github.com/barnuri/llm-hub/pull/113",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/112",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-01T14:54:00Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "docs: retire llama-swap profile examples",
+        "url": "https://github.com/barnuri/llm-hub/pull/112",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/111",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-01T10:55:02Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "CI: scheduled retry of failed release runs",
+        "url": "https://github.com/barnuri/llm-hub/pull/111",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/110",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-01T10:54:57Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Installer: detect Copilot Business through gh",
+        "url": "https://github.com/barnuri/llm-hub/pull/110",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "issue:https://github.com/herdrdev/herdr-app/issues/1674",
+        "kind": "issue",
+        "occurredAt": "2026-12-01T10:28:39Z",
+        "repo": {
+          "name": "herdrdev/herdr-app",
+          "url": "https://github.com/herdrdev/herdr-app"
+        },
+        "title": "Mod API: inline widgets in the editor (peek, inlay hints, CodeLens, inline chat)",
+        "url": "https://github.com/herdrdev/herdr-app/issues/1674",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "issue:https://github.com/herdrdev/herdr-app/issues/1673",
+        "kind": "issue",
+        "occurredAt": "2026-12-01T10:28:38Z",
+        "repo": {
+          "name": "herdrdev/herdr-app",
+          "url": "https://github.com/herdrdev/herdr-app"
+        },
+        "title": "Mod API: modal key input hook for EditorState (Vim-style keymaps)",
+        "url": "https://github.com/herdrdev/herdr-app/issues/1673",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "issue:https://github.com/herdrdev/herdr-app/issues/1672",
+        "kind": "issue",
+        "occurredAt": "2026-12-01T10:28:37Z",
+        "repo": {
+          "name": "herdrdev/herdr-app",
+          "url": "https://github.com/herdrdev/herdr-app"
+        },
+        "title": "Mod API: product icon themes",
+        "url": "https://github.com/herdrdev/herdr-app/issues/1672",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "issue:https://github.com/herdrdev/herdr-app/issues/1671",
+        "kind": "issue",
+        "occurredAt": "2026-12-01T10:28:35Z",
+        "repo": {
+          "name": "herdrdev/herdr-app",
+          "url": "https://github.com/herdrdev/herdr-app"
+        },
+        "title": "Mod API: editor groups, shared document model across panes, lock and floating windows",
+        "url": "https://github.com/herdrdev/herdr-app/issues/1671",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "issue:https://github.com/herdrdev/herdr-app/issues/1670",
+        "kind": "issue",
+        "occurredAt": "2026-12-01T10:28:33Z",
+        "repo": {
+          "name": "herdrdev/herdr-app",
+          "url": "https://github.com/herdrdev/herdr-app"
+        },
+        "title": "Mod API: extension management (list, install, uninstall, enable, disable, gallery query)",
+        "url": "https://github.com/herdrdev/herdr-app/issues/1670",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "issue:https://github.com/herdrdev/herdr-app/issues/1669",
+        "kind": "issue",
+        "occurredAt": "2026-12-01T10:28:31Z",
+        "repo": {
+          "name": "herdrdev/herdr-app",
+          "url": "https://github.com/herdrdev/herdr-app"
+        },
+        "title": "Mod API: multiple selections on EditorState (multi-cursor)",
+        "url": "https://github.com/herdrdev/herdr-app/issues/1669",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "issue:https://github.com/herdrdev/herdr-app/issues/1668",
+        "kind": "issue",
+        "occurredAt": "2026-12-01T10:28:30Z",
+        "repo": {
+          "name": "herdrdev/herdr-app",
+          "url": "https://github.com/herdrdev/herdr-app"
+        },
+        "title": "Mod API: editor options for minimap, overtype, render whitespace and rulers",
+        "url": "https://github.com/herdrdev/herdr-app/issues/1668",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/109",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-01T08:10:27Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Remove private report, write .env as 0600, drop shared Stop hook",
+        "url": "https://github.com/barnuri/llm-hub/pull/109",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "commits:barnuri/orch-skill:2026-12-01",
+        "kind": "commits",
+        "occurredAt": "2026-12-01T08:00:00Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/orch-skill/commits",
+        "count": 7,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/herdr-vscode:2026-12-01",
+        "kind": "commits",
+        "occurredAt": "2026-12-01T08:00:00Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/herdr-vscode/commits",
+        "count": 230,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/llm-hub:2026-12-01",
+        "kind": "commits",
+        "occurredAt": "2026-12-01T08:00:00Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/llm-hub/commits",
+        "count": 13,
+        "state": null
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/108",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-01T07:08:22Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Improve local tuner benchmark gating",
+        "url": "https://github.com/barnuri/llm-hub/pull/108",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/107",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-01T06:39:07Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Fix rustup home for bench harnesses",
+        "url": "https://github.com/barnuri/llm-hub/pull/107",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/106",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-01T06:08:38Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Add scheduled request cutoffs",
+        "url": "https://github.com/barnuri/llm-hub/pull/106",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/105",
+        "kind": "pull_request",
+        "occurredAt": "2026-11-30T22:52:37Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Fix codex bench: skip git repo check",
+        "url": "https://github.com/barnuri/llm-hub/pull/105",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/104",
+        "kind": "pull_request",
+        "occurredAt": "2026-11-30T21:45:32Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "fix: retry dropped upstream sends, keep SSE events whole, and split GPT cache usage",
+        "url": "https://github.com/barnuri/llm-hub/pull/104",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/103",
+        "kind": "pull_request",
+        "occurredAt": "2026-11-30T21:20:17Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Fix Codex sandbox flags in local bench",
+        "url": "https://github.com/barnuri/llm-hub/pull/103",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/102",
+        "kind": "pull_request",
+        "occurredAt": "2026-11-30T19:29:01Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "fix: restart unhealthy local workers",
+        "url": "https://github.com/barnuri/llm-hub/pull/102",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/101",
+        "kind": "pull_request",
+        "occurredAt": "2026-11-30T19:27:34Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Make local bench prompts unique and add warm-up and retry",
+        "url": "https://github.com/barnuri/llm-hub/pull/101",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/100",
+        "kind": "pull_request",
+        "occurredAt": "2026-11-30T19:20:25Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Fix local prefill timeout floor",
+        "url": "https://github.com/barnuri/llm-hub/pull/100",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/99",
+        "kind": "pull_request",
+        "occurredAt": "2026-11-30T19:19:09Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Fix tuner fit cache-hit samples",
+        "url": "https://github.com/barnuri/llm-hub/pull/99",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/98",
+        "kind": "pull_request",
+        "occurredAt": "2026-11-30T18:15:28Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "fix: make bench speed timeout test deterministic",
+        "url": "https://github.com/barnuri/llm-hub/pull/98",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/97",
+        "kind": "pull_request",
+        "occurredAt": "2026-11-30T14:23:06Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Add compaction stats API",
+        "url": "https://github.com/barnuri/llm-hub/pull/97",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/96",
+        "kind": "pull_request",
+        "occurredAt": "2026-11-30T14:17:44Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Add local model gate",
+        "url": "https://github.com/barnuri/llm-hub/pull/96",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/95",
+        "kind": "pull_request",
+        "occurredAt": "2026-11-30T14:02:53Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "fix: avoid double counting inclusive input tokens",
+        "url": "https://github.com/barnuri/llm-hub/pull/95",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/94",
+        "kind": "pull_request",
+        "occurredAt": "2026-11-30T13:36:09Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Fix prompt estimates for image payloads",
+        "url": "https://github.com/barnuri/llm-hub/pull/94",
+        "count": null,
+        "state": "MERGED"
+      },
       {
         "id": "pull_request:https://github.com/barnuri/llm-hub/pull/93",
         "kind": "pull_request",
@@ -2104,7 +2551,7 @@
         "title": "Add local benchmark foundation",
         "url": "https://github.com/barnuri/llm-hub/pull/90",
         "count": null,
-        "state": "OPEN"
+        "state": "MERGED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/llm-hub/pull/89",
@@ -2156,7 +2603,7 @@
         "title": "Run page: Chat/Output view for every node and the main session",
         "url": "https://github.com/barnuri/orch-skill/pull/6",
         "count": null,
-        "state": "OPEN"
+        "state": "MERGED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/llm-hub/pull/86",
@@ -2194,7 +2641,7 @@
         },
         "title": null,
         "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 2,
+        "count": 7,
         "state": null
       },
       {
@@ -2207,7 +2654,7 @@
         },
         "title": null,
         "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 10,
+        "count": 21,
         "state": null
       },
       {
@@ -2220,7 +2667,7 @@
         },
         "title": null,
         "url": "https://github.com/barnuri/herdr-vscode/commits",
-        "count": 1,
+        "count": 2,
         "state": null
       },
       {
@@ -7996,7 +8443,7 @@
         "state": null
       }
     ],
-    "privateContributions": 2340
+    "privateContributions": 2372
   },
   "stats": {
     "publicRepos": 45,
@@ -8006,22 +8453,22 @@
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "share": 39.9
+        "share": 39.6
       },
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "share": 34.5
+        "share": 33.9
       },
       {
         "name": "Rust",
         "color": "#dea584",
-        "share": 16.8
+        "share": 17.8
       },
       {
         "name": "Swift",
         "color": "#F05138",
-        "share": 2.2
+        "share": 2.1
       },
       {
         "name": "Shell",
@@ -8031,7 +8478,7 @@
       {
         "name": "CSS",
         "color": "#663399",
-        "share": 1.7
+        "share": 1.8
       },
       {
         "name": "C#",
@@ -8045,10 +8492,10 @@
       }
     ],
     "year": {
-      "commits": 1152,
-      "pullRequests": 147,
+      "commits": 1419,
+      "pullRequests": 171,
       "reviews": 4,
-      "issues": 7,
+      "issues": 14,
       "reposCreated": 24,
       "contributedRepos": 29
     }
