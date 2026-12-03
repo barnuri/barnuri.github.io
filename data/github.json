@@ -57,22 +57,13 @@
   ],
   "recent": [
     {
-      "name": "llm-hub",
-      "description": "One endpoint that merges many OpenAI-compatible LLM proxies, exposing every upstream model as profile/model",
-      "url": "https://github.com/barnuri/llm-hub",
-      "stars": 0,
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "pushedAt": "2026-12-01T19:26:43Z"
-    },
-    {
       "name": "orch-skill",
       "description": "Orchestrate agent work across Claude Code, cursor-agent, opencode and local OpenAI-compatible models — profile routing, background DAGs, live dashboard",
       "url": "https://github.com/barnuri/orch-skill",
       "stars": 0,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-01T17:30:45Z"
+      "pushedAt": "2026-12-02T21:56:24Z"
     },
     {
       "name": "herdr-vscode",
@@ -81,7 +72,16 @@
       "stars": 0,
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "pushedAt": "2026-12-01T17:30:43Z"
+      "pushedAt": "2026-12-02T12:18:14Z"
+    },
+    {
+      "name": "llm-hub",
+      "description": "One endpoint that merges many OpenAI-compatible LLM proxies, exposing every upstream model as profile/model",
+      "url": "https://github.com/barnuri/llm-hub",
+      "stars": 0,
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "pushedAt": "2026-12-01T19:26:43Z"
     },
     {
       "name": "harness-status-line",
@@ -112,7 +112,7 @@
     }
   ],
   "contributions": {
-    "total": 4013,
+    "total": 4029,
     "weeks": [
       [
         {
@@ -382,7 +382,7 @@
         {
           "date": "2026-01-19",
           "count": 4,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-01-20",
@@ -826,7 +826,7 @@
         {
           "date": "2026-04-13",
           "count": 4,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-04-14",
@@ -863,7 +863,7 @@
         {
           "date": "2026-04-20",
           "count": 4,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-04-21",
@@ -1364,7 +1364,7 @@
         {
           "date": "2026-07-24",
           "count": 4,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-07-25",
@@ -1450,7 +1450,7 @@
         {
           "date": "2026-08-09",
           "count": 4,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-08-10",
@@ -1618,7 +1618,7 @@
         {
           "date": "2026-09-10",
           "count": 4,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-09-11",
@@ -1867,7 +1867,7 @@
         {
           "date": "2026-10-27",
           "count": 4,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-10-28",
@@ -1936,7 +1936,7 @@
         {
           "date": "2026-11-09",
           "count": 4,
-          "level": 2
+          "level": 1
         },
         {
           "date": "2026-11-10",
@@ -2053,12 +2053,48 @@
           "date": "2026-12-01",
           "count": 284,
           "level": 4
+        },
+        {
+          "date": "2026-12-02",
+          "count": 16,
+          "level": 3
+        },
+        {
+          "date": "2026-12-03",
+          "count": 0,
+          "level": 0
         }
       ]
     ]
   },
   "activity": {
     "items": [
+      {
+        "id": "commits:barnuri/orch-skill:2026-12-02",
+        "kind": "commits",
+        "occurredAt": "2026-12-02T08:00:00Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/orch-skill/commits",
+        "count": 9,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/herdr-vscode:2026-12-02",
+        "kind": "commits",
+        "occurredAt": "2026-12-02T08:00:00Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/herdr-vscode/commits",
+        "count": 6,
+        "state": null
+      },
       {
         "id": "pull_request:https://github.com/barnuri/llm-hub/pull/117",
         "kind": "pull_request",
@@ -8443,7 +8479,7 @@
         "state": null
       }
     ],
-    "privateContributions": 2372
+    "privateContributions": 2367
   },
   "stats": {
     "publicRepos": 45,
@@ -8492,7 +8528,7 @@
       }
     ],
     "year": {
-      "commits": 1419,
+      "commits": 1434,
       "pullRequests": 171,
       "reviews": 4,
       "issues": 14,
