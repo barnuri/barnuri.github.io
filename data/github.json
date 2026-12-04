@@ -57,13 +57,22 @@
   ],
   "recent": [
     {
+      "name": "llm-hub",
+      "description": "One endpoint that merges many OpenAI-compatible LLM proxies, exposing every upstream model as profile/model",
+      "url": "https://github.com/barnuri/llm-hub",
+      "stars": 0,
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "pushedAt": "2026-12-03T18:07:22Z"
+    },
+    {
       "name": "orch-skill",
       "description": "Orchestrate agent work across Claude Code, cursor-agent, opencode and local OpenAI-compatible models — profile routing, background DAGs, live dashboard",
       "url": "https://github.com/barnuri/orch-skill",
       "stars": 0,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-02T21:56:24Z"
+      "pushedAt": "2026-12-03T09:50:05Z"
     },
     {
       "name": "herdr-vscode",
@@ -73,15 +82,6 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "pushedAt": "2026-12-02T12:18:14Z"
-    },
-    {
-      "name": "llm-hub",
-      "description": "One endpoint that merges many OpenAI-compatible LLM proxies, exposing every upstream model as profile/model",
-      "url": "https://github.com/barnuri/llm-hub",
-      "stars": 0,
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "pushedAt": "2026-12-01T19:26:43Z"
     },
     {
       "name": "harness-status-line",
@@ -112,7 +112,7 @@
     }
   ],
   "contributions": {
-    "total": 4029,
+    "total": 4077,
     "weeks": [
       [
         {
@@ -2061,6 +2061,11 @@
         },
         {
           "date": "2026-12-03",
+          "count": 48,
+          "level": 4
+        },
+        {
+          "date": "2026-12-04",
           "count": 0,
           "level": 0
         }
@@ -2069,6 +2074,318 @@
   },
   "activity": {
     "items": [
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/138",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-03T14:03:40Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "feat: run mistral.rs as an external binary, drop the embedded package",
+        "url": "https://github.com/barnuri/llm-hub/pull/138",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/137",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-03T13:55:35Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "chore: remove the embedded mistral.rs engine",
+        "url": "https://github.com/barnuri/llm-hub/pull/137",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/136",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-03T13:31:14Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "feat: Keep-warm page with live streams, ping history and kill",
+        "url": "https://github.com/barnuri/llm-hub/pull/136",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/135",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-03T13:29:21Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "feat: update level, persistence on by default, handoff or force restart",
+        "url": "https://github.com/barnuri/llm-hub/pull/135",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/134",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-03T13:20:01Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "ci: version releases by commit count and bump to 1.0",
+        "url": "https://github.com/barnuri/llm-hub/pull/134",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/133",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-03T12:56:18Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "fix: the Errors tab badge and Overview card count open errors, not solved ones",
+        "url": "https://github.com/barnuri/llm-hub/pull/133",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/132",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-03T12:23:03Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "test: shorten timers in five slow tests",
+        "url": "https://github.com/barnuri/llm-hub/pull/132",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/131",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-03T12:21:48Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "fix: build without an unused pid warning on Windows",
+        "url": "https://github.com/barnuri/llm-hub/pull/131",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/130",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-03T12:17:41Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "test: print the slowest tests and shorten five timer-bound tests",
+        "url": "https://github.com/barnuri/llm-hub/pull/130",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/129",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-03T12:07:27Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "fix: DD/MM/YYYY dates for the Israel time zone",
+        "url": "https://github.com/barnuri/llm-hub/pull/129",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/128",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-03T12:01:45Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "docs: errors skill suggests marking quiet third-party errors solved",
+        "url": "https://github.com/barnuri/llm-hub/pull/128",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/127",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-03T11:45:49Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "docs: improve the llm-hub-errors skill",
+        "url": "https://github.com/barnuri/llm-hub/pull/127",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/126",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-03T11:45:20Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "fix: remember a failed media conversion for 60 seconds",
+        "url": "https://github.com/barnuri/llm-hub/pull/126",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/125",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-03T11:39:28Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "feat: Dismiss All on the notifications page",
+        "url": "https://github.com/barnuri/llm-hub/pull/125",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/124",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-03T11:38:24Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "fix: hand over from inside the hub on update",
+        "url": "https://github.com/barnuri/llm-hub/pull/124",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/123",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-03T11:25:13Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "fix: format dates in the user's locale",
+        "url": "https://github.com/barnuri/llm-hub/pull/123",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/122",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-03T11:12:59Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "fix: keep profile exclusions on the Models rules tab",
+        "url": "https://github.com/barnuri/llm-hub/pull/122",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/121",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-03T11:12:20Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "fix: keep profile exclusions on the Models rules tab",
+        "url": "https://github.com/barnuri/llm-hub/pull/121",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/120",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-03T10:36:51Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "feat: add model rules view",
+        "url": "https://github.com/barnuri/llm-hub/pull/120",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/119",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-03T09:55:05Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "feat: add llm-hub service restart",
+        "url": "https://github.com/barnuri/llm-hub/pull/119",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "commits:barnuri/orch-skill:2026-12-03",
+        "kind": "commits",
+        "occurredAt": "2026-12-03T08:00:00Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/orch-skill/commits",
+        "count": 4,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/llm-hub:2026-12-03",
+        "kind": "commits",
+        "occurredAt": "2026-12-03T08:00:00Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/llm-hub/commits",
+        "count": 20,
+        "state": null
+      },
+      {
+        "id": "commits:herdrdev/herdr-app:2026-12-03",
+        "kind": "commits",
+        "occurredAt": "2026-12-03T08:00:00Z",
+        "repo": {
+          "name": "herdrdev/herdr-app",
+          "url": "https://github.com/herdrdev/herdr-app"
+        },
+        "title": null,
+        "url": "https://github.com/herdrdev/herdr-app/commits",
+        "count": 1,
+        "state": null
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/118",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-03T06:15:06Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Exclude models per profile",
+        "url": "https://github.com/barnuri/llm-hub/pull/118",
+        "count": null,
+        "state": "MERGED"
+      },
       {
         "id": "commits:barnuri/orch-skill:2026-12-02",
         "kind": "commits",
@@ -8256,230 +8573,9 @@
         "url": "https://github.com/barnuri/dev-tools/commits",
         "count": 1,
         "state": null
-      },
-      {
-        "id": "commits:barnuri/dev-tools:2025-12-24",
-        "kind": "commits",
-        "occurredAt": "2025-12-24T08:00:00Z",
-        "repo": {
-          "name": "barnuri/dev-tools",
-          "url": "https://github.com/barnuri/dev-tools"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/dev-tools/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/dev-tools:2025-12-15",
-        "kind": "commits",
-        "occurredAt": "2025-12-15T08:00:00Z",
-        "repo": {
-          "name": "barnuri/dev-tools",
-          "url": "https://github.com/barnuri/dev-tools"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/dev-tools/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:langchain-ai/langchain-mongodb:2025-11-25",
-        "kind": "commits",
-        "occurredAt": "2025-11-25T08:00:00Z",
-        "repo": {
-          "name": "langchain-ai/langchain-mongodb",
-          "url": "https://github.com/langchain-ai/langchain-mongodb"
-        },
-        "title": null,
-        "url": "https://github.com/langchain-ai/langchain-mongodb/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "review:https://github.com/barnuri/langchain-mongodb/pull/1#pullrequestreview-3502103809",
-        "kind": "review",
-        "occurredAt": "2025-11-24T20:19:49Z",
-        "repo": {
-          "name": "barnuri/langchain-mongodb",
-          "url": "https://github.com/barnuri/langchain-mongodb"
-        },
-        "title": "Patch 1",
-        "url": "https://github.com/barnuri/langchain-mongodb/pull/1#pullrequestreview-3502103809",
-        "count": null,
-        "state": null
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/langchain-mongodb/pull/1",
-        "kind": "pull_request",
-        "occurredAt": "2025-11-24T20:17:05Z",
-        "repo": {
-          "name": "barnuri/langchain-mongodb",
-          "url": "https://github.com/barnuri/langchain-mongodb"
-        },
-        "title": "Patch 1",
-        "url": "https://github.com/barnuri/langchain-mongodb/pull/1",
-        "count": null,
-        "state": "CLOSED"
-      },
-      {
-        "id": "commits:langchain-ai/langchain-mongodb:2025-11-24",
-        "kind": "commits",
-        "occurredAt": "2025-11-24T08:00:00Z",
-        "repo": {
-          "name": "langchain-ai/langchain-mongodb",
-          "url": "https://github.com/langchain-ai/langchain-mongodb"
-        },
-        "title": null,
-        "url": "https://github.com/langchain-ai/langchain-mongodb/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:mongodb-labs/pymongo-search-utils:2025-11-24",
-        "kind": "commits",
-        "occurredAt": "2025-11-24T08:00:00Z",
-        "repo": {
-          "name": "mongodb-labs/pymongo-search-utils",
-          "url": "https://github.com/mongodb-labs/pymongo-search-utils"
-        },
-        "title": null,
-        "url": "https://github.com/mongodb-labs/pymongo-search-utils/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/pymongo-search-utils/pull/1",
-        "kind": "pull_request",
-        "occurredAt": "2025-11-20T07:24:22Z",
-        "repo": {
-          "name": "barnuri/pymongo-search-utils",
-          "url": "https://github.com/barnuri/pymongo-search-utils"
-        },
-        "title": "Update index.py",
-        "url": "https://github.com/barnuri/pymongo-search-utils/pull/1",
-        "count": null,
-        "state": "CLOSED"
-      },
-      {
-        "id": "pull_request:https://github.com/mongodb-labs/pymongo-search-utils/pull/14",
-        "kind": "pull_request",
-        "occurredAt": "2025-11-19T14:36:35Z",
-        "repo": {
-          "name": "mongodb-labs/pymongo-search-utils",
-          "url": "https://github.com/mongodb-labs/pymongo-search-utils"
-        },
-        "title": "INTPYTHON-834 Allow additional arguments to vector_search_index_definition",
-        "url": "https://github.com/mongodb-labs/pymongo-search-utils/pull/14",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "repository:barnuri/pymongo-search-utils",
-        "kind": "repository",
-        "occurredAt": "2025-11-19T14:33:59Z",
-        "repo": {
-          "name": "barnuri/pymongo-search-utils",
-          "url": "https://github.com/barnuri/pymongo-search-utils"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/pymongo-search-utils",
-        "count": null,
-        "state": null
-      },
-      {
-        "id": "pull_request:https://github.com/langchain-ai/langchain-mongodb/pull/267",
-        "kind": "pull_request",
-        "occurredAt": "2025-11-17T12:05:03Z",
-        "repo": {
-          "name": "langchain-ai/langchain-mongodb",
-          "url": "https://github.com/langchain-ai/langchain-mongodb"
-        },
-        "title": "INTPYTHON-838 Allow additional arguments to vector_search_index_definition",
-        "url": "https://github.com/langchain-ai/langchain-mongodb/pull/267",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/langchain-ai/langchain-mongodb/pull/266",
-        "kind": "pull_request",
-        "occurredAt": "2025-11-17T12:02:52Z",
-        "repo": {
-          "name": "langchain-ai/langchain-mongodb",
-          "url": "https://github.com/langchain-ai/langchain-mongodb"
-        },
-        "title": "INTPYTHON-832 Add search_by_vector method to VectorStore",
-        "url": "https://github.com/langchain-ai/langchain-mongodb/pull/266",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "repository:barnuri/langchain-mongodb",
-        "kind": "repository",
-        "occurredAt": "2025-11-17T12:01:36Z",
-        "repo": {
-          "name": "barnuri/langchain-mongodb",
-          "url": "https://github.com/barnuri/langchain-mongodb"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/langchain-mongodb",
-        "count": null,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/dev-tools:2025-10-23",
-        "kind": "commits",
-        "occurredAt": "2025-10-23T07:00:00Z",
-        "repo": {
-          "name": "barnuri/dev-tools",
-          "url": "https://github.com/barnuri/dev-tools"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/dev-tools/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/win-dock/pull/2",
-        "kind": "pull_request",
-        "occurredAt": "2025-10-22T08:57:44Z",
-        "repo": {
-          "name": "barnuri/win-dock",
-          "url": "https://github.com/barnuri/win-dock"
-        },
-        "title": "001-ui-performance-fix",
-        "url": "https://github.com/barnuri/win-dock/pull/2",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "commits:barnuri/win-dock:2025-10-22",
-        "kind": "commits",
-        "occurredAt": "2025-10-22T07:00:00Z",
-        "repo": {
-          "name": "barnuri/win-dock",
-          "url": "https://github.com/barnuri/win-dock"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/win-dock/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/homebrew-brew:2025-10-22",
-        "kind": "commits",
-        "occurredAt": "2025-10-22T07:00:00Z",
-        "repo": {
-          "name": "barnuri/homebrew-brew",
-          "url": "https://github.com/barnuri/homebrew-brew"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/homebrew-brew/commits",
-        "count": 1,
-        "state": null
       }
     ],
-    "privateContributions": 2367
+    "privateContributions": 2358
   },
   "stats": {
     "publicRepos": 45,
@@ -8528,8 +8624,8 @@
       }
     ],
     "year": {
-      "commits": 1434,
-      "pullRequests": 171,
+      "commits": 1459,
+      "pullRequests": 192,
       "reviews": 4,
       "issues": 14,
       "reposCreated": 24,
