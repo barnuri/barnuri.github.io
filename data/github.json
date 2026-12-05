@@ -57,13 +57,22 @@
   ],
   "recent": [
     {
+      "name": "herdr-vscode",
+      "description": "VS Code-style layout and mods for herdr-app",
+      "url": "https://github.com/barnuri/herdr-vscode",
+      "stars": 0,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "pushedAt": "2026-12-04T12:32:56Z"
+    },
+    {
       "name": "llm-hub",
       "description": "One endpoint that merges many OpenAI-compatible LLM proxies, exposing every upstream model as profile/model",
       "url": "https://github.com/barnuri/llm-hub",
       "stars": 0,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-03T18:07:22Z"
+      "pushedAt": "2026-12-04T10:32:00Z"
     },
     {
       "name": "orch-skill",
@@ -73,15 +82,6 @@
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "pushedAt": "2026-12-03T09:50:05Z"
-    },
-    {
-      "name": "herdr-vscode",
-      "description": "VS Code-style layout and mods for herdr-app",
-      "url": "https://github.com/barnuri/herdr-vscode",
-      "stars": 0,
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "pushedAt": "2026-12-02T12:18:14Z"
     },
     {
       "name": "harness-status-line",
@@ -112,7 +112,7 @@
     }
   ],
   "contributions": {
-    "total": 4077,
+    "total": 4098,
     "weeks": [
       [
         {
@@ -2061,11 +2061,16 @@
         },
         {
           "date": "2026-12-03",
-          "count": 48,
+          "count": 49,
           "level": 4
         },
         {
           "date": "2026-12-04",
+          "count": 20,
+          "level": 4
+        },
+        {
+          "date": "2026-12-05",
           "count": 0,
           "level": 0
         }
@@ -2074,6 +2079,58 @@
   },
   "activity": {
     "items": [
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/140",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-04T10:07:58Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "fix: Bedrock chat cache hint is auto-detected per profile, not pinned to a profile name",
+        "url": "https://github.com/barnuri/llm-hub/pull/140",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/139",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-04T08:38:15Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Add prompt cache breakpoints for LLM-GW Bedrock Claude",
+        "url": "https://github.com/barnuri/llm-hub/pull/139",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "commits:barnuri/herdr-vscode:2026-12-04",
+        "kind": "commits",
+        "occurredAt": "2026-12-04T08:00:00Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/herdr-vscode/commits",
+        "count": 15,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/llm-hub:2026-12-04",
+        "kind": "commits",
+        "occurredAt": "2026-12-04T08:00:00Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/llm-hub/commits",
+        "count": 2,
+        "state": null
+      },
       {
         "id": "pull_request:https://github.com/barnuri/llm-hub/pull/138",
         "kind": "pull_request",
@@ -2370,6 +2427,19 @@
         },
         "title": null,
         "url": "https://github.com/herdrdev/herdr-app/commits",
+        "count": 1,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/herdr-vscode:2026-12-03",
+        "kind": "commits",
+        "occurredAt": "2026-12-03T08:00:00Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/herdr-vscode/commits",
         "count": 1,
         "state": null
       },
@@ -8508,74 +8578,9 @@
         "url": "https://github.com/barnuri/win-dock/commits",
         "count": 1,
         "state": null
-      },
-      {
-        "id": "commits:barnuri/win-dock:2026-02-15",
-        "kind": "commits",
-        "occurredAt": "2026-02-15T08:00:00Z",
-        "repo": {
-          "name": "barnuri/win-dock",
-          "url": "https://github.com/barnuri/win-dock"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/win-dock/commits",
-        "count": 6,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/homebrew-brew:2026-02-15",
-        "kind": "commits",
-        "occurredAt": "2026-02-15T08:00:00Z",
-        "repo": {
-          "name": "barnuri/homebrew-brew",
-          "url": "https://github.com/barnuri/homebrew-brew"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/homebrew-brew/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/win-dock:2026-02-05",
-        "kind": "commits",
-        "occurredAt": "2026-02-05T08:00:00Z",
-        "repo": {
-          "name": "barnuri/win-dock",
-          "url": "https://github.com/barnuri/win-dock"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/win-dock/commits",
-        "count": 4,
-        "state": null
-      },
-      {
-        "id": "issue:https://github.com/astral-sh/uv/issues/17792",
-        "kind": "issue",
-        "occurredAt": "2026-02-01T08:47:23Z",
-        "repo": {
-          "name": "astral-sh/uv",
-          "url": "https://github.com/astral-sh/uv"
-        },
-        "title": "uv version bump allow decrease",
-        "url": "https://github.com/astral-sh/uv/issues/17792",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "commits:barnuri/dev-tools:2026-01-28",
-        "kind": "commits",
-        "occurredAt": "2026-01-28T08:00:00Z",
-        "repo": {
-          "name": "barnuri/dev-tools",
-          "url": "https://github.com/barnuri/dev-tools"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/dev-tools/commits",
-        "count": 1,
-        "state": null
       }
     ],
-    "privateContributions": 2358
+    "privateContributions": 2359
   },
   "stats": {
     "publicRepos": 45,
@@ -8585,17 +8590,17 @@
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "share": 39.6
+        "share": 42
       },
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "share": 33.9
+        "share": 32.5
       },
       {
         "name": "Rust",
         "color": "#dea584",
-        "share": 17.8
+        "share": 17.1
       },
       {
         "name": "Swift",
@@ -8605,27 +8610,27 @@
       {
         "name": "Shell",
         "color": "#89e051",
-        "share": 1.9
+        "share": 1.8
       },
       {
         "name": "CSS",
         "color": "#663399",
-        "share": 1.8
-      },
-      {
-        "name": "C#",
-        "color": "#7355dd",
-        "share": 0.9
+        "share": 1.7
       },
       {
         "name": "HTML",
         "color": "#e34c26",
         "share": 0.9
+      },
+      {
+        "name": "C#",
+        "color": "#7355dd",
+        "share": 0.8
       }
     ],
     "year": {
-      "commits": 1459,
-      "pullRequests": 192,
+      "commits": 1477,
+      "pullRequests": 194,
       "reviews": 4,
       "issues": 14,
       "reposCreated": 24,
