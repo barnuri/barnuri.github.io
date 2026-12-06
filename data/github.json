@@ -63,7 +63,7 @@
       "stars": 0,
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "pushedAt": "2026-12-04T12:32:56Z"
+      "pushedAt": "2026-12-06T09:20:32Z"
     },
     {
       "name": "llm-hub",
@@ -72,7 +72,7 @@
       "stars": 0,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-04T10:32:00Z"
+      "pushedAt": "2026-12-05T20:11:14Z"
     },
     {
       "name": "orch-skill",
@@ -81,7 +81,7 @@
       "stars": 0,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-03T09:50:05Z"
+      "pushedAt": "2026-12-05T16:03:45Z"
     },
     {
       "name": "harness-status-line",
@@ -112,45 +112,8 @@
     }
   ],
   "contributions": {
-    "total": 4098,
+    "total": 4322,
     "weeks": [
-      [
-        {
-          "date": "2025-11-30",
-          "count": 8,
-          "level": 2
-        },
-        {
-          "date": "2025-12-01",
-          "count": 6,
-          "level": 2
-        },
-        {
-          "date": "2025-12-02",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-03",
-          "count": 11,
-          "level": 3
-        },
-        {
-          "date": "2025-12-04",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-05",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-06",
-          "count": 0,
-          "level": 0
-        }
-      ],
       [
         {
           "date": "2025-12-07",
@@ -2061,24 +2024,122 @@
         },
         {
           "date": "2026-12-03",
-          "count": 49,
+          "count": 50,
           "level": 4
         },
         {
           "date": "2026-12-04",
-          "count": 20,
+          "count": 22,
           "level": 4
         },
         {
           "date": "2026-12-05",
-          "count": 0,
-          "level": 0
+          "count": 170,
+          "level": 4
+        }
+      ],
+      [
+        {
+          "date": "2026-12-06",
+          "count": 51,
+          "level": 4
         }
       ]
     ]
   },
   "activity": {
     "items": [
+      {
+        "id": "commits:barnuri/herdr-vscode:2026-12-06",
+        "kind": "commits",
+        "occurredAt": "2026-12-06T08:00:00Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/herdr-vscode/commits",
+        "count": 50,
+        "state": null
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/144",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-05T19:55:47Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "test: time 100 Smart Auto selections, not 200, to stay under the 1 s per-test limit under coverage",
+        "url": "https://github.com/barnuri/llm-hub/pull/144",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/143",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-05T19:33:12Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Dockerfile: copy data/ (smart-auto benchmarks are compiled in)",
+        "url": "https://github.com/barnuri/llm-hub/pull/143",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/142",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-05T16:02:24Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "feat(smart-auto): sourced benchmarks, outcome blend, exploration, less-tried tie-break",
+        "url": "https://github.com/barnuri/llm-hub/pull/142",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "commits:barnuri/herdr-vscode:2026-12-05",
+        "kind": "commits",
+        "occurredAt": "2026-12-05T08:00:00Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/herdr-vscode/commits",
+        "count": 160,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/orch-skill:2026-12-05",
+        "kind": "commits",
+        "occurredAt": "2026-12-05T08:00:00Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/orch-skill/commits",
+        "count": 3,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/llm-hub:2026-12-05",
+        "kind": "commits",
+        "occurredAt": "2026-12-05T08:00:00Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/llm-hub/commits",
+        "count": 4,
+        "state": null
+      },
       {
         "id": "pull_request:https://github.com/barnuri/llm-hub/pull/140",
         "kind": "pull_request",
@@ -2115,7 +2176,7 @@
         },
         "title": null,
         "url": "https://github.com/barnuri/herdr-vscode/commits",
-        "count": 15,
+        "count": 17,
         "state": null
       },
       {
@@ -2401,7 +2462,7 @@
         },
         "title": null,
         "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 4,
+        "count": 5,
         "state": null
       },
       {
@@ -8487,100 +8548,9 @@
         "url": "https://github.com/barnuri/dev-tools/commits",
         "count": 2,
         "state": null
-      },
-      {
-        "id": "commits:barnuri/dev-tools:2026-03-30",
-        "kind": "commits",
-        "occurredAt": "2026-03-30T07:00:00Z",
-        "repo": {
-          "name": "barnuri/dev-tools",
-          "url": "https://github.com/barnuri/dev-tools"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/dev-tools/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/win-dock:2026-03-29",
-        "kind": "commits",
-        "occurredAt": "2026-03-29T07:00:00Z",
-        "repo": {
-          "name": "barnuri/win-dock",
-          "url": "https://github.com/barnuri/win-dock"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/win-dock/commits",
-        "count": 3,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/dev-tools:2026-03-29",
-        "kind": "commits",
-        "occurredAt": "2026-03-29T07:00:00Z",
-        "repo": {
-          "name": "barnuri/dev-tools",
-          "url": "https://github.com/barnuri/dev-tools"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/dev-tools/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/homebrew-brew:2026-03-29",
-        "kind": "commits",
-        "occurredAt": "2026-03-29T07:00:00Z",
-        "repo": {
-          "name": "barnuri/homebrew-brew",
-          "url": "https://github.com/barnuri/homebrew-brew"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/homebrew-brew/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/win-dock:2026-03-26",
-        "kind": "commits",
-        "occurredAt": "2026-03-26T07:00:00Z",
-        "repo": {
-          "name": "barnuri/win-dock",
-          "url": "https://github.com/barnuri/win-dock"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/win-dock/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/dev-tools:2026-03-26",
-        "kind": "commits",
-        "occurredAt": "2026-03-26T07:00:00Z",
-        "repo": {
-          "name": "barnuri/dev-tools",
-          "url": "https://github.com/barnuri/dev-tools"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/dev-tools/commits",
-        "count": 4,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/win-dock:2026-03-02",
-        "kind": "commits",
-        "occurredAt": "2026-03-02T08:00:00Z",
-        "repo": {
-          "name": "barnuri/win-dock",
-          "url": "https://github.com/barnuri/win-dock"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/win-dock/commits",
-        "count": 1,
-        "state": null
       }
     ],
-    "privateContributions": 2359
+    "privateContributions": 2360
   },
   "stats": {
     "publicRepos": 45,
@@ -8590,27 +8560,27 @@
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "share": 42
+        "share": 45
       },
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "share": 32.5
+        "share": 30.7
       },
       {
         "name": "Rust",
         "color": "#dea584",
-        "share": 17.1
+        "share": 16.1
       },
       {
         "name": "Swift",
         "color": "#F05138",
-        "share": 2.1
+        "share": 2
       },
       {
         "name": "Shell",
         "color": "#89e051",
-        "share": 1.8
+        "share": 1.9
       },
       {
         "name": "CSS",
@@ -8618,19 +8588,19 @@
         "share": 1.7
       },
       {
-        "name": "HTML",
-        "color": "#e34c26",
-        "share": 0.9
-      },
-      {
         "name": "C#",
         "color": "#7355dd",
+        "share": 0.8
+      },
+      {
+        "name": "HTML",
+        "color": "#e34c26",
         "share": 0.8
       }
     ],
     "year": {
-      "commits": 1477,
-      "pullRequests": 194,
+      "commits": 1697,
+      "pullRequests": 197,
       "reviews": 4,
       "issues": 14,
       "reposCreated": 24,
