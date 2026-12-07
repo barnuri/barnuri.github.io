@@ -25,7 +25,7 @@
       "stars": 7,
       "language": "Swift",
       "languageColor": "#F05138",
-      "pushedAt": "2026-11-16T07:26:03Z"
+      "pushedAt": "2026-12-07T06:07:41Z"
     },
     {
       "name": "CSharp.OpenSource.LinqToKql",
@@ -60,10 +60,10 @@
       "name": "herdr-vscode",
       "description": "VS Code-style layout and mods for herdr-app",
       "url": "https://github.com/barnuri/herdr-vscode",
-      "stars": 0,
+      "stars": 1,
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "pushedAt": "2026-12-06T09:20:32Z"
+      "pushedAt": "2026-12-07T07:18:36Z"
     },
     {
       "name": "llm-hub",
@@ -112,7 +112,7 @@
     }
   ],
   "contributions": {
-    "total": 4322,
+    "total": 4351,
     "weeks": [
       [
         {
@@ -2041,14 +2041,71 @@
       [
         {
           "date": "2026-12-06",
-          "count": 51,
+          "count": 97,
           "level": 4
+        },
+        {
+          "date": "2026-12-07",
+          "count": 8,
+          "level": 2
         }
       ]
     ]
   },
   "activity": {
     "items": [
+      {
+        "id": "commits:barnuri/herdr-vscode:2026-12-07",
+        "kind": "commits",
+        "occurredAt": "2026-12-07T08:00:00Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/herdr-vscode/commits",
+        "count": 5,
+        "state": null
+      },
+      {
+        "id": "review:https://github.com/barnuri/win-dock/pull/7#pullrequestreview-6216405976",
+        "kind": "review",
+        "occurredAt": "2026-12-07T06:07:19Z",
+        "repo": {
+          "name": "barnuri/win-dock",
+          "url": "https://github.com/barnuri/win-dock"
+        },
+        "title": "Keep bottom notifications above the taskbar, square in the corner",
+        "url": "https://github.com/barnuri/win-dock/pull/7#pullrequestreview-6216405976",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "review:https://github.com/barnuri/win-dock/pull/6#pullrequestreview-6216405762",
+        "kind": "review",
+        "occurredAt": "2026-12-07T06:07:17Z",
+        "repo": {
+          "name": "barnuri/win-dock",
+          "url": "https://github.com/barnuri/win-dock"
+        },
+        "title": "Windows-style Start menu with search, pinned apps and Ctrl+Shift+Esc",
+        "url": "https://github.com/barnuri/win-dock/pull/6#pullrequestreview-6216405762",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "review:https://github.com/barnuri/win-dock/pull/5#pullrequestreview-6216405583",
+        "kind": "review",
+        "occurredAt": "2026-12-07T06:07:15Z",
+        "repo": {
+          "name": "barnuri/win-dock",
+          "url": "https://github.com/barnuri/win-dock"
+        },
+        "title": "Fix maximized Electron windows and full-screen hiding on notched displays",
+        "url": "https://github.com/barnuri/win-dock/pull/5#pullrequestreview-6216405583",
+        "count": null,
+        "state": null
+      },
       {
         "id": "commits:barnuri/herdr-vscode:2026-12-06",
         "kind": "commits",
@@ -2059,7 +2116,7 @@
         },
         "title": null,
         "url": "https://github.com/barnuri/herdr-vscode/commits",
-        "count": 50,
+        "count": 89,
         "state": null
       },
       {
@@ -8496,81 +8553,29 @@
         "url": "https://github.com/barnuri/homebrew-brew/commits",
         "count": 1,
         "state": null
-      },
-      {
-        "id": "commits:barnuri/win-dock:2026-04-19",
-        "kind": "commits",
-        "occurredAt": "2026-04-19T07:00:00Z",
-        "repo": {
-          "name": "barnuri/win-dock",
-          "url": "https://github.com/barnuri/win-dock"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/win-dock/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/dev-tools:2026-04-14",
-        "kind": "commits",
-        "occurredAt": "2026-04-14T07:00:00Z",
-        "repo": {
-          "name": "barnuri/dev-tools",
-          "url": "https://github.com/barnuri/dev-tools"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/dev-tools/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/win-dock:2026-04-12",
-        "kind": "commits",
-        "occurredAt": "2026-04-12T07:00:00Z",
-        "repo": {
-          "name": "barnuri/win-dock",
-          "url": "https://github.com/barnuri/win-dock"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/win-dock/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/dev-tools:2026-04-05",
-        "kind": "commits",
-        "occurredAt": "2026-04-05T07:00:00Z",
-        "repo": {
-          "name": "barnuri/dev-tools",
-          "url": "https://github.com/barnuri/dev-tools"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/dev-tools/commits",
-        "count": 2,
-        "state": null
       }
     ],
-    "privateContributions": 2360
+    "privateContributions": 2367
   },
   "stats": {
     "publicRepos": 45,
-    "stars": 57,
+    "stars": 58,
     "followers": 6,
     "languages": [
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "share": 45
+        "share": 45.2
       },
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "share": 30.7
+        "share": 30.5
       },
       {
         "name": "Rust",
         "color": "#dea584",
-        "share": 16.1
+        "share": 16
       },
       {
         "name": "Swift",
@@ -8599,9 +8604,9 @@
       }
     ],
     "year": {
-      "commits": 1697,
+      "commits": 1741,
       "pullRequests": 197,
-      "reviews": 4,
+      "reviews": 7,
       "issues": 14,
       "reposCreated": 24,
       "contributedRepos": 29
