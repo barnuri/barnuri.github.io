@@ -57,6 +57,24 @@
   ],
   "recent": [
     {
+      "name": "orch-skill",
+      "description": "Orchestrate agent work across Claude Code, cursor-agent, opencode and local OpenAI-compatible models — profile routing, background DAGs, live dashboard",
+      "url": "https://github.com/barnuri/orch-skill",
+      "stars": 0,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "pushedAt": "2026-12-09T13:32:18Z"
+    },
+    {
+      "name": "herdr-vscode",
+      "description": "VS Code-style layout and mods for herdr-app",
+      "url": "https://github.com/barnuri/herdr-vscode",
+      "stars": 1,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "pushedAt": "2026-12-09T10:53:56Z"
+    },
+    {
       "name": "llm-hub",
       "description": "One endpoint that merges many OpenAI-compatible LLM proxies, exposing every upstream model as profile/model",
       "url": "https://github.com/barnuri/llm-hub",
@@ -75,15 +93,6 @@
       "pushedAt": "2026-12-08T09:59:06Z"
     },
     {
-      "name": "orch-skill",
-      "description": "Orchestrate agent work across Claude Code, cursor-agent, opencode and local OpenAI-compatible models — profile routing, background DAGs, live dashboard",
-      "url": "https://github.com/barnuri/orch-skill",
-      "stars": 0,
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "pushedAt": "2026-12-08T07:14:47Z"
-    },
-    {
       "name": "harness-status-line",
       "description": "Claude Code status line — cwd | model | context% | tokens | rate-limit stats",
       "url": "https://github.com/barnuri/harness-status-line",
@@ -91,15 +100,6 @@
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "pushedAt": "2026-12-08T06:37:42Z"
-    },
-    {
-      "name": "herdr-vscode",
-      "description": "VS Code-style layout and mods for herdr-app",
-      "url": "https://github.com/barnuri/herdr-vscode",
-      "stars": 1,
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "pushedAt": "2026-12-07T13:38:15Z"
     },
     {
       "name": "herdr-hc-attach",
@@ -112,7 +112,7 @@
     }
   ],
   "contributions": {
-    "total": 4412,
+    "total": 4427,
     "weeks": [
       [
         {
@@ -2053,12 +2053,43 @@
           "date": "2026-12-08",
           "count": 42,
           "level": 4
+        },
+        {
+          "date": "2026-12-09",
+          "count": 15,
+          "level": 3
         }
       ]
     ]
   },
   "activity": {
     "items": [
+      {
+        "id": "commits:barnuri/herdr-vscode:2026-12-09",
+        "kind": "commits",
+        "occurredAt": "2026-12-09T08:00:00Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/herdr-vscode/commits",
+        "count": 4,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/orch-skill:2026-12-09",
+        "kind": "commits",
+        "occurredAt": "2026-12-09T08:00:00Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/orch-skill/commits",
+        "count": 1,
+        "state": null
+      },
       {
         "id": "pull_request:https://github.com/barnuri/llm-hub/pull/153",
         "kind": "pull_request",
@@ -8532,35 +8563,9 @@
         "url": "https://github.com/barnuri/dev-tools/commits",
         "count": 1,
         "state": null
-      },
-      {
-        "id": "commits:barnuri/win-dock:2026-06-27",
-        "kind": "commits",
-        "occurredAt": "2026-06-27T07:00:00Z",
-        "repo": {
-          "name": "barnuri/win-dock",
-          "url": "https://github.com/barnuri/win-dock"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/win-dock/commits",
-        "count": 4,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/dev-tools:2026-06-27",
-        "kind": "commits",
-        "occurredAt": "2026-06-27T07:00:00Z",
-        "repo": {
-          "name": "barnuri/dev-tools",
-          "url": "https://github.com/barnuri/dev-tools"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/dev-tools/commits",
-        "count": 1,
-        "state": null
       }
     ],
-    "privateContributions": 2389
+    "privateContributions": 2394
   },
   "stats": {
     "publicRepos": 45,
@@ -8609,7 +8614,7 @@
       }
     ],
     "year": {
-      "commits": 1760,
+      "commits": 1765,
       "pullRequests": 206,
       "reviews": 10,
       "issues": 14,
