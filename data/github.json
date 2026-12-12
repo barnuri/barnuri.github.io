@@ -57,22 +57,22 @@
   ],
   "recent": [
     {
-      "name": "llm-hub",
-      "description": "One endpoint that merges many OpenAI-compatible LLM proxies, exposing every upstream model as profile/model",
-      "url": "https://github.com/barnuri/llm-hub",
-      "stars": 0,
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "pushedAt": "2026-12-11T12:19:09Z"
-    },
-    {
       "name": "orch-skill",
       "description": "Orchestrate agent work across Claude Code, cursor-agent, opencode and local OpenAI-compatible models — profile routing, background DAGs, live dashboard",
       "url": "https://github.com/barnuri/orch-skill",
       "stars": 0,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-11T12:05:03Z"
+      "pushedAt": "2026-12-12T18:03:53Z"
+    },
+    {
+      "name": "llm-hub",
+      "description": "One endpoint that merges many OpenAI-compatible LLM proxies, exposing every upstream model as profile/model",
+      "url": "https://github.com/barnuri/llm-hub",
+      "stars": 0,
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "pushedAt": "2026-12-12T17:35:50Z"
     },
     {
       "name": "herdr-vscode",
@@ -112,7 +112,7 @@
     }
   ],
   "contributions": {
-    "total": 4700,
+    "total": 4717,
     "weeks": [
       [
         {
@@ -2068,12 +2068,82 @@
           "date": "2026-12-11",
           "count": 93,
           "level": 4
+        },
+        {
+          "date": "2026-12-12",
+          "count": 17,
+          "level": 3
         }
       ]
     ]
   },
   "activity": {
     "items": [
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/48",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-12T18:03:48Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/rename-dispatcher: Sandbox UI, proxy and docs say dispatcher",
+        "url": "https://github.com/barnuri/orch-skill/pull/48",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/47",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-12T18:02:01Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/rename-dispatcher: Sandbox UI and docs say dispatcher",
+        "url": "https://github.com/barnuri/orch-skill/pull/47",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/46",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-12T18:00:34Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/ui-pages: Sandbox Tasks and Chat pages",
+        "url": "https://github.com/barnuri/orch-skill/pull/46",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/170",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-12T17:36:03Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "service install: real Windows service (SCM) instead of a scheduled task",
+        "url": "https://github.com/barnuri/llm-hub/pull/170",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "commits:barnuri/orch-skill:2026-12-12",
+        "kind": "commits",
+        "occurredAt": "2026-12-12T08:00:00Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/orch-skill/commits",
+        "count": 2,
+        "state": null
+      },
       {
         "id": "pull_request:https://github.com/barnuri/orch-skill/pull/45",
         "kind": "pull_request",
@@ -8508,74 +8578,9 @@
         "url": "https://github.com/barnuri/orch-skill/commits",
         "count": 1,
         "state": null
-      },
-      {
-        "id": "commits:nanocoai/nanoclaw:2026-09-25",
-        "kind": "commits",
-        "occurredAt": "2026-09-25T07:00:00Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": null,
-        "url": "https://github.com/nanocoai/nanoclaw/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/orch-skill:2026-09-16",
-        "kind": "commits",
-        "occurredAt": "2026-09-16T07:00:00Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/dev-tools:2026-09-14",
-        "kind": "commits",
-        "occurredAt": "2026-09-14T07:00:00Z",
-        "repo": {
-          "name": "barnuri/dev-tools",
-          "url": "https://github.com/barnuri/dev-tools"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/dev-tools/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/orch-skill:2026-09-10",
-        "kind": "commits",
-        "occurredAt": "2026-09-10T07:00:00Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 3,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/llm-hub:2026-09-09",
-        "kind": "commits",
-        "occurredAt": "2026-09-09T07:00:00Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 1,
-        "state": null
       }
     ],
-    "privateContributions": 2531
+    "privateContributions": 2519
   },
   "stats": {
     "publicRepos": 45,
@@ -8624,8 +8629,8 @@
       }
     ],
     "year": {
-      "commits": 1822,
-      "pullRequests": 261,
+      "commits": 1824,
+      "pullRequests": 265,
       "reviews": 10,
       "issues": 14,
       "reposCreated": 24,
