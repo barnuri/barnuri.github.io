@@ -7,7 +7,7 @@
       "stars": 18,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-11-18T11:50:12Z"
+      "pushedAt": "2026-12-13T14:31:55Z"
     },
     {
       "name": "ghx",
@@ -63,7 +63,7 @@
       "stars": 0,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-12T18:03:53Z"
+      "pushedAt": "2026-12-13T16:13:55Z"
     },
     {
       "name": "llm-hub",
@@ -72,7 +72,16 @@
       "stars": 0,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-12T17:35:50Z"
+      "pushedAt": "2026-12-13T15:23:05Z"
+    },
+    {
+      "name": "harness-status-line",
+      "description": "Claude Code status line — cwd | model | context% | tokens | rate-limit stats",
+      "url": "https://github.com/barnuri/harness-status-line",
+      "stars": 0,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "pushedAt": "2026-12-13T13:29:09Z"
     },
     {
       "name": "herdr-vscode",
@@ -93,15 +102,6 @@
       "pushedAt": "2026-12-08T09:59:06Z"
     },
     {
-      "name": "harness-status-line",
-      "description": "Claude Code status line — cwd | model | context% | tokens | rate-limit stats",
-      "url": "https://github.com/barnuri/harness-status-line",
-      "stars": 0,
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "pushedAt": "2026-12-08T06:37:42Z"
-    },
-    {
       "name": "herdr-hc-attach",
       "description": "",
       "url": "https://github.com/barnuri/herdr-hc-attach",
@@ -112,45 +112,8 @@
     }
   ],
   "contributions": {
-    "total": 4717,
+    "total": 4965,
     "weeks": [
-      [
-        {
-          "date": "2025-12-07",
-          "count": 8,
-          "level": 2
-        },
-        {
-          "date": "2025-12-08",
-          "count": 5,
-          "level": 2
-        },
-        {
-          "date": "2025-12-09",
-          "count": 8,
-          "level": 2
-        },
-        {
-          "date": "2025-12-10",
-          "count": 16,
-          "level": 3
-        },
-        {
-          "date": "2025-12-11",
-          "count": 23,
-          "level": 4
-        },
-        {
-          "date": "2025-12-12",
-          "count": 0,
-          "level": 0
-        },
-        {
-          "date": "2025-12-13",
-          "count": 0,
-          "level": 0
-        }
-      ],
       [
         {
           "date": "2025-12-14",
@@ -419,7 +382,7 @@
         {
           "date": "2026-02-02",
           "count": 21,
-          "level": 4
+          "level": 3
         },
         {
           "date": "2026-02-03",
@@ -488,7 +451,7 @@
         {
           "date": "2026-02-15",
           "count": 21,
-          "level": 4
+          "level": 3
         },
         {
           "date": "2026-02-16",
@@ -1820,7 +1783,7 @@
         {
           "date": "2026-10-25",
           "count": 21,
-          "level": 4
+          "level": 3
         },
         {
           "date": "2026-10-26",
@@ -2066,19 +2029,585 @@
         },
         {
           "date": "2026-12-11",
-          "count": 93,
+          "count": 94,
           "level": 4
         },
         {
           "date": "2026-12-12",
-          "count": 17,
-          "level": 3
+          "count": 88,
+          "level": 4
+        }
+      ],
+      [
+        {
+          "date": "2026-12-13",
+          "count": 176,
+          "level": 4
         }
       ]
     ]
   },
   "activity": {
     "items": [
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/83",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T16:12:24Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/finish-mr2: multi-repo sandbox screenshots",
+        "url": "https://github.com/barnuri/orch-skill/pull/83",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/82",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T16:05:18Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/finish-mr2: stack Tasks form above table below 1360px",
+        "url": "https://github.com/barnuri/orch-skill/pull/82",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/81",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T15:32:15Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "host proxy: forward PUT and PATCH to a remote host",
+        "url": "https://github.com/barnuri/orch-skill/pull/81",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/80",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T15:14:09Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Fix harness probe and deploy node_modules link on Windows",
+        "url": "https://github.com/barnuri/orch-skill/pull/80",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/79",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T15:11:11Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Fix stale tests, profile keys, and red tone token for sandbox multirepo",
+        "url": "https://github.com/barnuri/orch-skill/pull/79",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/78",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T15:02:25Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "profiles validator: tolerate fields and harnesses from newer orch versions",
+        "url": "https://github.com/barnuri/orch-skill/pull/78",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/172",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T14:51:06Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "peer: add/remove updates the running hub's .env, not a stray ./.env",
+        "url": "https://github.com/barnuri/llm-hub/pull/172",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/77",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T14:46:27Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/close-old: Health page shows llm-hub profiles",
+        "url": "https://github.com/barnuri/orch-skill/pull/77",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/76",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T13:53:16Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/gap-R141-5: live Tasks and Chat screenshots",
+        "url": "https://github.com/barnuri/orch-skill/pull/76",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/75",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T13:34:14Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/gap-R142-3: Updates page shows the git safe.directory fix for a refused host folder",
+        "url": "https://github.com/barnuri/orch-skill/pull/75",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/74",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T13:33:58Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/ov1: Sandbox Overview page, first in the Sandbox menu",
+        "url": "https://github.com/barnuri/orch-skill/pull/74",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/73",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T13:32:52Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/mr1: multi-repo task groups and chat sessions UI",
+        "url": "https://github.com/barnuri/orch-skill/pull/73",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/72",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T13:29:57Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "gitattributes: force LF so Windows checkouts keep shebangs working in Docker builds",
+        "url": "https://github.com/barnuri/orch-skill/pull/72",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-web/pull/9",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T13:29:52Z",
+        "repo": {
+          "name": "barnuri/herdr-web",
+          "url": "https://github.com/barnuri/herdr-web"
+        },
+        "title": "Windows service: resolve node.exe from the fnm install dir; refresh lockfile",
+        "url": "https://github.com/barnuri/herdr-web/pull/9",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/71",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T13:26:46Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/gap-R141-5: stop shell tests leaking DOM binding and module mocks into the sandbox page tests",
+        "url": "https://github.com/barnuri/orch-skill/pull/71",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/70",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T13:14:02Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/gap-R142-3: git safe.directory on remote hosts, Set up updates for hosts with no deploy checkout",
+        "url": "https://github.com/barnuri/orch-skill/pull/70",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/69",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T12:34:40Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/smart-deploy: per-host deploy gate and deploy-checkout guard",
+        "url": "https://github.com/barnuri/orch-skill/pull/69",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/68",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T12:14:46Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "host switcher: reload the page after choosing a host",
+        "url": "https://github.com/barnuri/orch-skill/pull/68",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/67",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T12:13:10Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/skip-checks: skip GitHub checks opt-in on Updates; fix usage-report CI hang",
+        "url": "https://github.com/barnuri/orch-skill/pull/67",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/66",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T11:54:58Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/ux polish",
+        "url": "https://github.com/barnuri/orch-skill/pull/66",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/65",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T11:44:58Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/ux polish",
+        "url": "https://github.com/barnuri/orch-skill/pull/65",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/64",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T11:31:46Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/ux-polish: header fits 375 px",
+        "url": "https://github.com/barnuri/orch-skill/pull/64",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/63",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T11:14:58Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/ux-polish: Sandbox UI polish and status token file",
+        "url": "https://github.com/barnuri/orch-skill/pull/63",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/62",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T10:49:56Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Sandbox CSS: close unclosed block",
+        "url": "https://github.com/barnuri/orch-skill/pull/62",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/61",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T10:45:09Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/upd1: Updates page for This PC and remote hosts",
+        "url": "https://github.com/barnuri/orch-skill/pull/61",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/60",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T10:41:09Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Sandbox Setup layout fixes and UX screenshots",
+        "url": "https://github.com/barnuri/orch-skill/pull/60",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/59",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T10:37:30Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Sandbox UI redesign: rail group, real-data Setup, no demo data",
+        "url": "https://github.com/barnuri/orch-skill/pull/59",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/171",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T09:28:59Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "win service: explain the empty-password error and the --system way out",
+        "url": "https://github.com/barnuri/llm-hub/pull/171",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/58",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T08:12:55Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/proxy-encoding: remote host pages fail with 'request failed (200)'",
+        "url": "https://github.com/barnuri/orch-skill/pull/58",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "commits:barnuri/orch-skill:2026-12-13",
+        "kind": "commits",
+        "occurredAt": "2026-12-13T08:00:00Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/orch-skill/commits",
+        "count": 29,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/llm-hub:2026-12-13",
+        "kind": "commits",
+        "occurredAt": "2026-12-13T08:00:00Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/llm-hub/commits",
+        "count": 3,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/harness-status-line:2026-12-13",
+        "kind": "commits",
+        "occurredAt": "2026-12-13T08:00:00Z",
+        "repo": {
+          "name": "barnuri/harness-status-line",
+          "url": "https://github.com/barnuri/harness-status-line"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/harness-status-line/commits",
+        "count": 3,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/herdr-web:2026-12-13",
+        "kind": "commits",
+        "occurredAt": "2026-12-13T08:00:00Z",
+        "repo": {
+          "name": "barnuri/herdr-web",
+          "url": "https://github.com/barnuri/herdr-web"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/herdr-web/commits",
+        "count": 2,
+        "state": null
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/57",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T07:59:21Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/gap-R135-4: shared folders card tests pass, CLI contract test",
+        "url": "https://github.com/barnuri/orch-skill/pull/57",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-web/pull/8",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T07:47:39Z",
+        "repo": {
+          "name": "barnuri/herdr-web",
+          "url": "https://github.com/barnuri/herdr-web"
+        },
+        "title": "Windows service (WinSW); default 0.0.0.0:2222",
+        "url": "https://github.com/barnuri/herdr-web/pull/8",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/56",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T07:47:06Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/remote-api-base: remote host pages call /api/... on the remote",
+        "url": "https://github.com/barnuri/orch-skill/pull/56",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/55",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-13T07:40:59Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "service: Windows service backend (WinSW) for the orch dashboard",
+        "url": "https://github.com/barnuri/orch-skill/pull/55",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/54",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-12T21:27:13Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/ui-live-fix: chat reads the SSE stream",
+        "url": "https://github.com/barnuri/orch-skill/pull/54",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/53",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-12T21:20:00Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/ui-live-fix: chat id fits the dispatcher pattern",
+        "url": "https://github.com/barnuri/orch-skill/pull/53",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/52",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-12T20:27:13Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/ui-live-fix: Tasks and Chat work on the real dispatcher",
+        "url": "https://github.com/barnuri/orch-skill/pull/52",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/51",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-12T18:57:24Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/shared-folders: Shared folders card on the Sandbox overview",
+        "url": "https://github.com/barnuri/orch-skill/pull/51",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/50",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-12T18:56:15Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/orch-installer: owner-only Install card on the Sandbox overview",
+        "url": "https://github.com/barnuri/orch-skill/pull/50",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/49",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-12T18:26:16Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/owner-only-ui: Sandbox section visible only to the agent-sandbox owner",
+        "url": "https://github.com/barnuri/orch-skill/pull/49",
+        "count": null,
+        "state": "MERGED"
+      },
       {
         "id": "pull_request:https://github.com/barnuri/orch-skill/pull/48",
         "kind": "pull_request",
@@ -2129,7 +2658,7 @@
         "title": "service install: real Windows service (SCM) instead of a scheduled task",
         "url": "https://github.com/barnuri/llm-hub/pull/170",
         "count": null,
-        "state": "OPEN"
+        "state": "MERGED"
       },
       {
         "id": "commits:barnuri/orch-skill:2026-12-12",
@@ -2141,7 +2670,7 @@
         },
         "title": null,
         "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 2,
+        "count": 8,
         "state": null
       },
       {
@@ -8019,568 +8548,9 @@
         "url": "https://github.com/barnuri/harness-status-line/commits",
         "count": 2,
         "state": null
-      },
-      {
-        "id": "commits:barnuri/llm-hub:2026-09-30",
-        "kind": "commits",
-        "occurredAt": "2026-09-30T07:00:00Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 9,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/orch-skill:2026-09-30",
-        "kind": "commits",
-        "occurredAt": "2026-09-30T07:00:00Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 4,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-project-manager:2026-09-30",
-        "kind": "commits",
-        "occurredAt": "2026-09-30T07:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-project-manager",
-          "url": "https://github.com/barnuri/herdr-project-manager"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-project-manager/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-bridge:2026-09-30",
-        "kind": "commits",
-        "occurredAt": "2026-09-30T07:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-bridge",
-          "url": "https://github.com/barnuri/harness-bridge"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-bridge/commits",
-        "count": 5,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-notifications:2026-09-30",
-        "kind": "commits",
-        "occurredAt": "2026-09-30T07:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-notifications",
-          "url": "https://github.com/barnuri/herdr-notifications"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-notifications/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "review:https://github.com/barnuri/herdr-web/pull/6#pullrequestreview-5335446193",
-        "kind": "review",
-        "occurredAt": "2026-09-28T07:50:25Z",
-        "repo": {
-          "name": "barnuri/herdr-web",
-          "url": "https://github.com/barnuri/herdr-web"
-        },
-        "title": "Mobile usability: reconnect, touch scrolling, inertia, touch targets, WebView help",
-        "url": "https://github.com/barnuri/herdr-web/pull/6#pullrequestreview-5335446193",
-        "count": null,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-web:2026-09-28",
-        "kind": "commits",
-        "occurredAt": "2026-09-28T07:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-web",
-          "url": "https://github.com/barnuri/herdr-web"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-web/commits",
-        "count": 3,
-        "state": null
-      },
-      {
-        "id": "review:https://github.com/barnuri/herdr-web/pull/5#pullrequestreview-5331774773",
-        "kind": "review",
-        "occurredAt": "2026-09-27T19:48:03Z",
-        "repo": {
-          "name": "barnuri/herdr-web",
-          "url": "https://github.com/barnuri/herdr-web"
-        },
-        "title": "Coalesce PTY output to cut the mobile frame rate",
-        "url": "https://github.com/barnuri/herdr-web/pull/5#pullrequestreview-5331774773",
-        "count": null,
-        "state": null
-      },
-      {
-        "id": "review:https://github.com/barnuri/herdr-web/pull/4#pullrequestreview-5331766816",
-        "kind": "review",
-        "occurredAt": "2026-09-27T19:46:18Z",
-        "repo": {
-          "name": "barnuri/herdr-web",
-          "url": "https://github.com/barnuri/herdr-web"
-        },
-        "title": "chore(deps): bump @vitest/mocker and vitest in /client",
-        "url": "https://github.com/barnuri/herdr-web/pull/4#pullrequestreview-5331766816",
-        "count": null,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-web:2026-09-27",
-        "kind": "commits",
-        "occurredAt": "2026-09-27T07:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-web",
-          "url": "https://github.com/barnuri/herdr-web"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-web/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3940",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-26T18:03:47Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "feat(slack): render collapsible send_card sections as Block Kit containers",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3940",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3939",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-26T17:57:14Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "feat(skills): add-turn-traces, per-turn agent traces in the central DB",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3939",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3938",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-26T17:53:52Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "feat(skill): add /add-voice-replies for spoken agent replies",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3938",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3937",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-26T17:52:29Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "feat(skills): add /add-repo-self-edit — admin-approved edits to NanoClaw's own source",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3937",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3936",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-26T17:46:39Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "feat(telegram): opt-in live progress message during long turns",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3936",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3935",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-26T17:39:00Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "feat(skills): add /add-error-reports to report the install's own failures to a chat",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3935",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3934",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-26T17:38:56Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "refactor: add an operational error sink seam for host plumbing failures",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3934",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3933",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-26T17:36:08Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "feat(skills): add /add-flows, graph-shaped pre-task scripts for scheduled tasks",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3933",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3932",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-26T17:36:03Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "feat(skills): add /add-lean-tasks for minimal-context scheduled task runs",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3932",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3931",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-26T17:35:51Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "refactor(agent-runner): add a minimalContext provider option",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3931",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3930",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-26T17:29:26Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "fix(opencode): resolve config, runtime key and server env from one environment",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3930",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3929",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-26T17:29:21Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "feat(skills): add /add-scheduled-update for unattended host-side updates",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3929",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3928",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-26T17:28:04Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "feat(skills): add /contribute-upstream operational skill for giving fork features back",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3928",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3927",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-26T17:20:41Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "feat(send_card): accept collapsible section children",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3927",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3926",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-26T17:20:35Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "refactor(chat-sdk-bridge): add an optional postCard hook for display cards",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3926",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3925",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-26T17:15:54Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "refactor(agent-runner): add a provider-wrapper seam with per-query model and retryable failures",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3925",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3924",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-26T17:14:49Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "feat: add opt-in delivery fallback skill with delivery adapter and approver order hooks",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3924",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3923",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-26T17:12:00Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "fix(discord): connect the Gateway through Node's env proxy",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3923",
-        "count": null,
-        "state": "CLOSED"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3922",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-26T17:03:51Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "feat: add-session-logs skill and a per-session container log sink",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3922",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3921",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-26T17:03:46Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "refactor(tasks): let installs register extra task content fields",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3921",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "commits:nanocoai/nanoclaw:2026-09-26",
-        "kind": "commits",
-        "occurredAt": "2026-09-26T07:00:00Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": null,
-        "url": "https://github.com/nanocoai/nanoclaw/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3904",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-25T14:48:03Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "refactor(agent-runner): turn-lifecycle hook registry for the poll loop",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3904",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3903",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-25T14:47:58Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "feat(scheduling): pluggable scheduler admission with a container-cap skill",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3903",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3902",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-25T14:39:54Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "feat: add registerEnvContributor seam and /add-env-passthrough skill",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3902",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3901",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-25T14:34:59Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "fix(setup): let the host service reach the internet through an HTTPS proxy",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3901",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3900",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-25T14:34:53Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "feat(groups): add a per-group system_prompt_mode for the Claude provider",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3900",
-        "count": null,
-        "state": "CLOSED"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3899",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-25T14:34:49Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "docs: document the fork-local code folder convention",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3899",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3898",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-25T14:34:17Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "feat: park channels with NANOCLAW_DISABLED_CHANNELS",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3898",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3897",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-25T14:29:27Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "docs: let forks extend agent instructions without editing CLAUDE.md",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3897",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3896",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-25T14:29:16Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "fix(opencode): read provider config from options.env when supplied",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3896",
-        "count": null,
-        "state": "CLOSED"
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/3895",
-        "kind": "pull_request",
-        "occurredAt": "2026-09-25T14:29:05Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "fix(agent-runner): keep send_card url pattern parseable by llama.cpp grammars",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/3895",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "repository:barnuri/nanoclaw-contrib",
-        "kind": "repository",
-        "occurredAt": "2026-09-25T14:28:40Z",
-        "repo": {
-          "name": "barnuri/nanoclaw-contrib",
-          "url": "https://github.com/barnuri/nanoclaw-contrib"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/nanoclaw-contrib",
-        "count": null,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/orch-skill:2026-09-25",
-        "kind": "commits",
-        "occurredAt": "2026-09-25T07:00:00Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 1,
-        "state": null
       }
     ],
-    "privateContributions": 2519
+    "privateContributions": 2685
   },
   "stats": {
     "publicRepos": 45,
@@ -8590,17 +8560,17 @@
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "share": 44
+        "share": 43.4
       },
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "share": 31.4
+        "share": 32.1
       },
       {
         "name": "Rust",
         "color": "#dea584",
-        "share": 16.3
+        "share": 16.2
       },
       {
         "name": "Swift",
@@ -8618,19 +8588,19 @@
         "share": 1.8
       },
       {
-        "name": "C#",
-        "color": "#7355dd",
-        "share": 0.8
-      },
-      {
         "name": "HTML",
         "color": "#e34c26",
         "share": 0.8
+      },
+      {
+        "name": "C#",
+        "color": "#7355dd",
+        "share": 0.7
       }
     ],
     "year": {
-      "commits": 1824,
-      "pullRequests": 265,
+      "commits": 1867,
+      "pullRequests": 304,
       "reviews": 10,
       "issues": 14,
       "reposCreated": 24,
