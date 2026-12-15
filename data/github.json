@@ -63,16 +63,7 @@
       "stars": 0,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-14T19:03:33Z"
-    },
-    {
-      "name": "llm-hub",
-      "description": "One endpoint that merges many OpenAI-compatible LLM proxies, exposing every upstream model as profile/model",
-      "url": "https://github.com/barnuri/llm-hub",
-      "stars": 0,
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "pushedAt": "2026-12-14T19:02:12Z"
+      "pushedAt": "2026-12-15T19:57:04Z"
     },
     {
       "name": "herdr-vscode",
@@ -81,7 +72,16 @@
       "stars": 1,
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "pushedAt": "2026-12-14T11:06:47Z"
+      "pushedAt": "2026-12-15T19:56:56Z"
+    },
+    {
+      "name": "llm-hub",
+      "description": "One endpoint that merges many OpenAI-compatible LLM proxies, exposing every upstream model as profile/model",
+      "url": "https://github.com/barnuri/llm-hub",
+      "stars": 0,
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "pushedAt": "2026-12-15T19:33:30Z"
     },
     {
       "name": "herdr-hc-attach",
@@ -90,7 +90,7 @@
       "stars": 0,
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "pushedAt": "2026-12-13T18:31:00Z"
+      "pushedAt": "2026-12-15T07:15:48Z"
     },
     {
       "name": "harness-status-line",
@@ -112,7 +112,7 @@
     }
   ],
   "contributions": {
-    "total": 5213,
+    "total": 5574,
     "weeks": [
       [
         {
@@ -2046,7 +2046,12 @@
         },
         {
           "date": "2026-12-14",
-          "count": 198,
+          "count": 280,
+          "level": 4
+        },
+        {
+          "date": "2026-12-15",
+          "count": 279,
           "level": 4
         }
       ]
@@ -2054,6 +2059,955 @@
   },
   "activity": {
     "items": [
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/149",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T19:54:30Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Fix OpenAPI completeness: {param} paths in sandbox controllers",
+        "url": "https://github.com/barnuri/orch-skill/pull/149",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/194",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T19:33:21Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Add setup, unsetup, status and launchers for Droid, Qwen Code, Kimi, Crush, Hermes, mini-swe-agent",
+        "url": "https://github.com/barnuri/llm-hub/pull/194",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/148",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T19:26:11Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Sandbox UI: may-train repo list and policy_warning, Grok Build and Junie Lite login cards (R188, R196)",
+        "url": "https://github.com/barnuri/orch-skill/pull/148",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "issue:https://github.com/herdrdev/herdr-core/issues/653",
+        "kind": "issue",
+        "occurredAt": "2026-12-15T19:09:27Z",
+        "repo": {
+          "name": "herdrdev/herdr-core",
+          "url": "https://github.com/herdrdev/herdr-core"
+        },
+        "title": "Restore agent sessions after a PC restart in herdr-app and herdr-core, as the Herdr TUI did",
+        "url": "https://github.com/herdrdev/herdr-core/issues/653",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/193",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T18:52:33Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Add grok and dsh setup and launchers; harness support doc",
+        "url": "https://github.com/barnuri/llm-hub/pull/193",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "issue:https://github.com/barnuri/orch-skill/issues/147",
+        "kind": "issue",
+        "occurredAt": "2026-12-15T18:52:14Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Fix failing OpenAPI completeness tests in src/server/api",
+        "url": "https://github.com/barnuri/orch-skill/issues/147",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "issue:https://github.com/barnuri/herdr-vscode/issues/34",
+        "kind": "issue",
+        "occurredAt": "2026-12-15T18:52:06Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Add ctrl-f and ctrl-h to the files mod keys",
+        "url": "https://github.com/barnuri/herdr-vscode/issues/34",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/146",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T18:44:57Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Add harness adapters: amp, grok, dsh, gemini, droid, qwen, kimi, crush, hermes, junie, mini, openhands, auggie, letta, roo",
+        "url": "https://github.com/barnuri/orch-skill/pull/146",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "issue:https://github.com/microsoft/FreeHand/issues/701",
+        "kind": "issue",
+        "occurredAt": "2026-12-15T17:55:20Z",
+        "repo": {
+          "name": "microsoft/FreeHand",
+          "url": "https://github.com/microsoft/FreeHand"
+        },
+        "title": "Read CLAUDE.md when a folder has no AGENTS.md",
+        "url": "https://github.com/microsoft/FreeHand/issues/701",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "issue:https://github.com/microsoft/FreeHand/issues/700",
+        "kind": "issue",
+        "occurredAt": "2026-12-15T17:55:18Z",
+        "repo": {
+          "name": "microsoft/FreeHand",
+          "url": "https://github.com/microsoft/FreeHand"
+        },
+        "title": "Named subagents from Markdown agent files, run as child sessions",
+        "url": "https://github.com/microsoft/FreeHand/issues/700",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "issue:https://github.com/anomalyco/opencode/issues/71406",
+        "kind": "issue",
+        "occurredAt": "2026-12-15T17:55:16Z",
+        "repo": {
+          "name": "anomalyco/opencode",
+          "url": "https://github.com/anomalyco/opencode"
+        },
+        "title": "[FEATURE]: Saved workflow scripts that orchestrate subagents (agent(), parallel())",
+        "url": "https://github.com/anomalyco/opencode/issues/71406",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/192",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T17:54:19Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "sandbox/quota-fix: test limit enforced on every key; Windows RAM detection for local recommend",
+        "url": "https://github.com/barnuri/llm-hub/pull/192",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/145",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T17:48:51Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "nm1 openapi",
+        "url": "https://github.com/barnuri/orch-skill/pull/145",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/144",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T17:47:46Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Sandbox Budget: native free model rows, Probe natives now, free models usable stat",
+        "url": "https://github.com/barnuri/orch-skill/pull/144",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "issue:https://github.com/microsoft/FreeHand/issues/699",
+        "kind": "issue",
+        "occurredAt": "2026-12-15T17:41:20Z",
+        "repo": {
+          "name": "microsoft/FreeHand",
+          "url": "https://github.com/microsoft/FreeHand"
+        },
+        "title": "Let the model ask the person a question with suggested answers",
+        "url": "https://github.com/microsoft/FreeHand/issues/699",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "issue:https://github.com/microsoft/FreeHand/issues/698",
+        "kind": "issue",
+        "occurredAt": "2026-12-15T17:31:17Z",
+        "repo": {
+          "name": "microsoft/FreeHand",
+          "url": "https://github.com/microsoft/FreeHand"
+        },
+        "title": "Complete skills with / in the middle of the prompt",
+        "url": "https://github.com/microsoft/FreeHand/issues/698",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "issue:https://github.com/microsoft/FreeHand/issues/697",
+        "kind": "issue",
+        "occurredAt": "2026-12-15T17:31:16Z",
+        "repo": {
+          "name": "microsoft/FreeHand",
+          "url": "https://github.com/microsoft/FreeHand"
+        },
+        "title": "Run a user command for a custom status line in the footer",
+        "url": "https://github.com/microsoft/FreeHand/issues/697",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/143",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T14:16:44Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "dashboard/ui-truth: chunk-load reload, no-store html, capability cache, dup keys, budget overflow, used caption, key suffix option",
+        "url": "https://github.com/barnuri/orch-skill/pull/143",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/142",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T13:41:41Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Opt-in external agents: login cards, kiro/devin adapters",
+        "url": "https://github.com/barnuri/orch-skill/pull/142",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/191",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T13:41:19Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "sandbox/quota-detect: provider-aware quota detection and routing",
+        "url": "https://github.com/barnuri/llm-hub/pull/191",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/141",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T13:35:30Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/vendor-free-tiers: ovh, regolo, freeinference free sources",
+        "url": "https://github.com/barnuri/orch-skill/pull/141",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/190",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T13:35:20Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "sandbox/vendor-free-tiers: ovh, regolo, freeinference free sources",
+        "url": "https://github.com/barnuri/llm-hub/pull/190",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/140",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T13:33:09Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/model-probe: verified models in the free keys card and budget board",
+        "url": "https://github.com/barnuri/orch-skill/pull/140",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/189",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T13:32:09Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "sandbox/model-probe: verified-models layer for keyed free providers",
+        "url": "https://github.com/barnuri/llm-hub/pull/189",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/139",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T13:28:24Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/needs-you-fixes: test repos and Dismiss",
+        "url": "https://github.com/barnuri/orch-skill/pull/139",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/138",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T13:24:04Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/restart-safe: effective worker limit on Setup and Overview",
+        "url": "https://github.com/barnuri/orch-skill/pull/138",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/137",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T13:20:28Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Copilot Free: opt-in adapter mode and Harness logins card",
+        "url": "https://github.com/barnuri/orch-skill/pull/137",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/136",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T13:09:06Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/auto-merge-proof: auto-merge card 404 (trailing slash)",
+        "url": "https://github.com/barnuri/orch-skill/pull/136",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/135",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T12:38:03Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/freehand-support: add Microsoft Freehand harness",
+        "url": "https://github.com/barnuri/orch-skill/pull/135",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/188",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T12:37:55Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "sandbox/freehand-support: add Microsoft Freehand harness",
+        "url": "https://github.com/barnuri/llm-hub/pull/188",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/134",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T12:24:31Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/setup-tabs-2: sub-tabs in Setup GitHub and Models",
+        "url": "https://github.com/barnuri/orch-skill/pull/134",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/133",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T12:16:55Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/auto-merge: orch UI for policy-gated auto-merge",
+        "url": "https://github.com/barnuri/orch-skill/pull/133",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/132",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T12:06:42Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/rp1: Results shows version skew text with Updates link, search field padding",
+        "url": "https://github.com/barnuri/orch-skill/pull/132",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/131",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T11:52:12Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/setup-tabs: Setup page sections become tabs",
+        "url": "https://github.com/barnuri/orch-skill/pull/131",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/130",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T11:47:52Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Tasks: list above form when stacked",
+        "url": "https://github.com/barnuri/orch-skill/pull/130",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/129",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T11:47:36Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/results-page: Results and Guardrails pages, slim Overview",
+        "url": "https://github.com/barnuri/orch-skill/pull/129",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/128",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T11:36:15Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/tasks-tabs: layout fixes from screenshots",
+        "url": "https://github.com/barnuri/orch-skill/pull/128",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/127",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T11:30:43Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/tasks-tabs: Tasks page tabs, filters with live counts, clickable rows",
+        "url": "https://github.com/barnuri/orch-skill/pull/127",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/126",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T09:57:16Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/host-sticky: sandbox host stays listed during an update",
+        "url": "https://github.com/barnuri/orch-skill/pull/126",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "issue:https://github.com/barnuri/herdr-vscode/issues/33",
+        "kind": "issue",
+        "occurredAt": "2026-12-15T09:24:03Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Add ctrl-f (find) and ctrl-h (replace) to the files mod keys (retry 11)",
+        "url": "https://github.com/barnuri/herdr-vscode/issues/33",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "issue:https://github.com/barnuri/herdr-vscode/issues/32",
+        "kind": "issue",
+        "occurredAt": "2026-12-15T08:39:58Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Add ctrl-f (find) and ctrl-h (replace) to the files mod keys (retry 10)",
+        "url": "https://github.com/barnuri/herdr-vscode/issues/32",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/oven-sh/bun/pull/50776",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T08:22:38Z",
+        "repo": {
+          "name": "oven-sh/bun",
+          "url": "https://github.com/oven-sh/bun"
+        },
+        "title": "install: accept a null top-level modified in package manifests",
+        "url": "https://github.com/oven-sh/bun/pull/50776",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "repository:barnuri/bun",
+        "kind": "repository",
+        "occurredAt": "2026-12-15T08:13:43Z",
+        "repo": {
+          "name": "barnuri/bun",
+          "url": "https://github.com/barnuri/bun"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/bun",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "issue:https://github.com/oven-sh/bun/issues/50774",
+        "kind": "issue",
+        "occurredAt": "2026-12-15T08:11:05Z",
+        "repo": {
+          "name": "oven-sh/bun",
+          "url": "https://github.com/oven-sh/bun"
+        },
+        "title": "bun install fails with PackageFailedToParse when the npm manifest has a top-level \"modified\": null",
+        "url": "https://github.com/oven-sh/bun/issues/50774",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "commits:barnuri/orch-skill:2026-12-15",
+        "kind": "commits",
+        "occurredAt": "2026-12-15T08:00:00Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/orch-skill/commits",
+        "count": 30,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/herdr-vscode:2026-12-15",
+        "kind": "commits",
+        "occurredAt": "2026-12-15T08:00:00Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/herdr-vscode/commits",
+        "count": 1,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/llm-hub:2026-12-15",
+        "kind": "commits",
+        "occurredAt": "2026-12-15T08:00:00Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/llm-hub/commits",
+        "count": 8,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/herdr-hc-attach:2026-12-15",
+        "kind": "commits",
+        "occurredAt": "2026-12-15T08:00:00Z",
+        "repo": {
+          "name": "barnuri/herdr-hc-attach",
+          "url": "https://github.com/barnuri/herdr-hc-attach"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/herdr-hc-attach/commits",
+        "count": 2,
+        "state": null
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/125",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T07:58:26Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/ranking-card: card header wraps at 375 px",
+        "url": "https://github.com/barnuri/orch-skill/pull/125",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/124",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T07:56:37Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/all-repos: repo scope controls in Setup",
+        "url": "https://github.com/barnuri/orch-skill/pull/124",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/187",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T07:44:13Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "sandbox/ranking-card: replace benchmark data at run time (GET/PUT /api/benchmarks)",
+        "url": "https://github.com/barnuri/llm-hub/pull/187",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/123",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T07:33:04Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/ranking-card: Ranking data card and credential catalog",
+        "url": "https://github.com/barnuri/orch-skill/pull/123",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/122",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T03:17:30Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/gaps-ui: Windows kubectl fallback for running images",
+        "url": "https://github.com/barnuri/orch-skill/pull/122",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/121",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-15T03:14:30Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/gaps-ui: budget/keys truth, dispatcher 401, running images, layout",
+        "url": "https://github.com/barnuri/orch-skill/pull/121",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "issue:https://github.com/barnuri/herdr-vscode/issues/31",
+        "kind": "issue",
+        "occurredAt": "2026-12-15T01:18:08Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Add ctrl-f (find) and ctrl-h (replace) to the files mod keys (retry 9)",
+        "url": "https://github.com/barnuri/herdr-vscode/issues/31",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "issue:https://github.com/barnuri/herdr-vscode/issues/30",
+        "kind": "issue",
+        "occurredAt": "2026-12-15T01:10:17Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Add ctrl-f (find) and ctrl-h (replace) to the files mod keys (retry 8)",
+        "url": "https://github.com/barnuri/herdr-vscode/issues/30",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "issue:https://github.com/barnuri/herdr-vscode/issues/29",
+        "kind": "issue",
+        "occurredAt": "2026-12-15T00:09:56Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Add ctrl-f (find) and ctrl-h (replace) to the files mod keys (retry 7)",
+        "url": "https://github.com/barnuri/herdr-vscode/issues/29",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "issue:https://github.com/barnuri/herdr-vscode/issues/28",
+        "kind": "issue",
+        "occurredAt": "2026-12-15T00:08:44Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Add ctrl-f (find) and ctrl-h (replace) to the files mod keys (retry 6)",
+        "url": "https://github.com/barnuri/herdr-vscode/issues/28",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "issue:https://github.com/barnuri/herdr-vscode/issues/27",
+        "kind": "issue",
+        "occurredAt": "2026-12-14T23:28:25Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Add ctrl-f (find) and ctrl-h (replace) to the files mod keys (retry 5)",
+        "url": "https://github.com/barnuri/herdr-vscode/issues/27",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/120",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-14T22:08:02Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/parallel-orch-2: Split action, plan graph, subtasks and parallel workers setting",
+        "url": "https://github.com/barnuri/orch-skill/pull/120",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "issue:https://github.com/barnuri/herdr-vscode/issues/26",
+        "kind": "issue",
+        "occurredAt": "2026-12-14T22:06:45Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Add ctrl-f (find) and ctrl-h (replace) to the files mod keys (retry 4)",
+        "url": "https://github.com/barnuri/herdr-vscode/issues/26",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/119",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-14T21:29:45Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/free-harnesses-2: Run task test per harness and native source in Setup > Models",
+        "url": "https://github.com/barnuri/orch-skill/pull/119",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/186",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-14T21:24:38Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "sandbox/bench-sources-docs: benchmark sources doc lists links, kinds and fetch status",
+        "url": "https://github.com/barnuri/llm-hub/pull/186",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/118",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-14T21:19:38Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/provider-matrix-3: task test repo is barnuri/agent-sandbox-scratch",
+        "url": "https://github.com/barnuri/orch-skill/pull/118",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/117",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-14T21:09:28Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/provider-matrix-2: task test per free provider",
+        "url": "https://github.com/barnuri/orch-skill/pull/117",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/185",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-14T21:09:03Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "sandbox/bench-sources: more Smart Auto ranking sources and a local model recommender",
+        "url": "https://github.com/barnuri/llm-hub/pull/185",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/184",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-14T21:05:33Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "sandbox/pc-pr-proof: Gemini tool calls without thought_signature retry once with the skip value",
+        "url": "https://github.com/barnuri/llm-hub/pull/184",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "issue:https://github.com/barnuri/herdr-vscode/issues/25",
+        "kind": "issue",
+        "occurredAt": "2026-12-14T20:48:18Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Add ctrl-f (find) and ctrl-h (replace) to the files mod keys (retry 3)",
+        "url": "https://github.com/barnuri/herdr-vscode/issues/25",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/183",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-14T20:04:50Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "sandbox/gemini-fallback: a free group retries a retired model's 404, ranks the newest Gemini flash first, drops preview junk",
+        "url": "https://github.com/barnuri/llm-hub/pull/183",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/116",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-14T20:03:25Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/mac-sandbox-removed: list the local sandbox only while it answers",
+        "url": "https://github.com/barnuri/orch-skill/pull/116",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/182",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-14T19:43:54Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "sandbox/more-providers-2: Z.ai and Cohere presets, free provider order",
+        "url": "https://github.com/barnuri/llm-hub/pull/182",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/115",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-14T19:43:29Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "sandbox/more-providers-2: Free model keys card: filters, test all, import, chain order",
+        "url": "https://github.com/barnuri/orch-skill/pull/115",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/114",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-14T19:15:41Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Free model keys: add Z.ai, NVIDIA NIM, Cohere",
+        "url": "https://github.com/barnuri/orch-skill/pull/114",
+        "count": null,
+        "state": "MERGED"
+      },
       {
         "id": "pull_request:https://github.com/barnuri/orch-skill/pull/113",
         "kind": "pull_request",
@@ -2065,7 +3019,7 @@
         "title": "sandbox/add-gemini: Gemini row in the Free model keys card",
         "url": "https://github.com/barnuri/orch-skill/pull/113",
         "count": null,
-        "state": "OPEN"
+        "state": "MERGED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/llm-hub/pull/181",
@@ -2078,7 +3032,7 @@
         "title": "sandbox/add-gemini: Gemini first in free/auto, chat models only, never in free/private",
         "url": "https://github.com/barnuri/llm-hub/pull/181",
         "count": null,
-        "state": "OPEN"
+        "state": "MERGED"
       },
       {
         "id": "issue:https://github.com/barnuri/herdr-vscode/issues/24",
@@ -2286,7 +3240,7 @@
         "title": "sandbox/fix-multikey: several keys per free provider",
         "url": "https://github.com/barnuri/orch-skill/pull/111",
         "count": null,
-        "state": "OPEN"
+        "state": "CLOSED"
       },
       {
         "id": "issue:https://github.com/barnuri/herdr-vscode/issues/15",
@@ -2792,7 +3746,7 @@
         },
         "title": null,
         "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 27,
+        "count": 37,
         "state": null
       },
       {
@@ -2818,7 +3772,7 @@
         },
         "title": null,
         "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 7,
+        "count": 13,
         "state": null
       },
       {
@@ -7604,958 +8558,9 @@
         "url": "https://github.com/barnuri/harness-status-line/commits",
         "count": 1,
         "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-web:2026-11-18",
-        "kind": "commits",
-        "occurredAt": "2026-11-18T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-web",
-          "url": "https://github.com/barnuri/herdr-web"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-web/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-folders:2026-11-18",
-        "kind": "commits",
-        "occurredAt": "2026-11-18T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-folders",
-          "url": "https://github.com/barnuri/herdr-folders"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-folders/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-vscode:2026-11-18",
-        "kind": "commits",
-        "occurredAt": "2026-11-18T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-vscode",
-          "url": "https://github.com/barnuri/herdr-vscode"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-vscode/commits",
-        "count": 30,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-notifications:2026-11-18",
-        "kind": "commits",
-        "occurredAt": "2026-11-18T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-notifications",
-          "url": "https://github.com/barnuri/herdr-notifications"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-notifications/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-hc-attach:2026-11-18",
-        "kind": "commits",
-        "occurredAt": "2026-11-18T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-hc-attach",
-          "url": "https://github.com/barnuri/herdr-hc-attach"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-hc-attach/commits",
-        "count": 5,
-        "state": null
-      },
-      {
-        "id": "pull_request:https://github.com/herdrdev/herdr-app/pull/1199",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-17T18:28:13Z",
-        "repo": {
-          "name": "herdrdev/herdr-app",
-          "url": "https://github.com/herdrdev/herdr-app"
-        },
-        "title": "feat: render right-to-left text in terminal panes with unicode bidi",
-        "url": "https://github.com/herdrdev/herdr-app/pull/1199",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "issue:https://github.com/herdrdev/herdr-app/issues/1198",
-        "kind": "issue",
-        "occurredAt": "2026-11-17T18:27:41Z",
-        "repo": {
-          "name": "herdrdev/herdr-app",
-          "url": "https://github.com/herdrdev/herdr-app"
-        },
-        "title": "Right-to-left text (Hebrew, Arabic) shows reversed in terminal panes",
-        "url": "https://github.com/herdrdev/herdr-app/issues/1198",
-        "count": null,
-        "state": "CLOSED"
-      },
-      {
-        "id": "repository:barnuri/herdr-app",
-        "kind": "repository",
-        "occurredAt": "2026-11-17T18:26:32Z",
-        "repo": {
-          "name": "barnuri/herdr-app",
-          "url": "https://github.com/barnuri/herdr-app"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-app",
-        "count": null,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/llm-hub:2026-11-17",
-        "kind": "commits",
-        "occurredAt": "2026-11-17T08:00:00Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 4,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/orch-skill:2026-11-17",
-        "kind": "commits",
-        "occurredAt": "2026-11-17T08:00:00Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 14,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-hc-attach:2026-11-17",
-        "kind": "commits",
-        "occurredAt": "2026-11-17T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-hc-attach",
-          "url": "https://github.com/barnuri/herdr-hc-attach"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-hc-attach/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-status-line:2026-11-16",
-        "kind": "commits",
-        "occurredAt": "2026-11-16T08:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-status-line",
-          "url": "https://github.com/barnuri/harness-status-line"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-status-line/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-web:2026-11-16",
-        "kind": "commits",
-        "occurredAt": "2026-11-16T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-web",
-          "url": "https://github.com/barnuri/herdr-web"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-web/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/win-dock:2026-11-16",
-        "kind": "commits",
-        "occurredAt": "2026-11-16T08:00:00Z",
-        "repo": {
-          "name": "barnuri/win-dock",
-          "url": "https://github.com/barnuri/win-dock"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/win-dock/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-folders:2026-11-16",
-        "kind": "commits",
-        "occurredAt": "2026-11-16T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-folders",
-          "url": "https://github.com/barnuri/herdr-folders"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-folders/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-mods:2026-11-16",
-        "kind": "commits",
-        "occurredAt": "2026-11-16T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-mods",
-          "url": "https://github.com/barnuri/herdr-mods"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-mods/commits",
-        "count": 3,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/ghx:2026-11-16",
-        "kind": "commits",
-        "occurredAt": "2026-11-16T08:00:00Z",
-        "repo": {
-          "name": "barnuri/ghx",
-          "url": "https://github.com/barnuri/ghx"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/ghx/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/orch-skill:2026-11-16",
-        "kind": "commits",
-        "occurredAt": "2026-11-16T08:00:00Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 217,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-status-line:2026-11-15",
-        "kind": "commits",
-        "occurredAt": "2026-11-15T08:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-status-line",
-          "url": "https://github.com/barnuri/harness-status-line"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-status-line/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-web:2026-11-15",
-        "kind": "commits",
-        "occurredAt": "2026-11-15T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-web",
-          "url": "https://github.com/barnuri/herdr-web"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-web/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-folders:2026-11-15",
-        "kind": "commits",
-        "occurredAt": "2026-11-15T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-folders",
-          "url": "https://github.com/barnuri/herdr-folders"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-folders/commits",
-        "count": 4,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-mods:2026-11-15",
-        "kind": "commits",
-        "occurredAt": "2026-11-15T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-mods",
-          "url": "https://github.com/barnuri/herdr-mods"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-mods/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/dev-tools:2026-11-15",
-        "kind": "commits",
-        "occurredAt": "2026-11-15T08:00:00Z",
-        "repo": {
-          "name": "barnuri/dev-tools",
-          "url": "https://github.com/barnuri/dev-tools"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/dev-tools/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/orch-skill:2026-11-15",
-        "kind": "commits",
-        "occurredAt": "2026-11-15T08:00:00Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 7,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-status-line:2026-11-14",
-        "kind": "commits",
-        "occurredAt": "2026-11-14T08:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-status-line",
-          "url": "https://github.com/barnuri/harness-status-line"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-status-line/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/orch-skill:2026-11-14",
-        "kind": "commits",
-        "occurredAt": "2026-11-14T08:00:00Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-folders:2026-11-14",
-        "kind": "commits",
-        "occurredAt": "2026-11-14T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-folders",
-          "url": "https://github.com/barnuri/herdr-folders"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-folders/commits",
-        "count": 23,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-bridge:2026-11-14",
-        "kind": "commits",
-        "occurredAt": "2026-11-14T08:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-bridge",
-          "url": "https://github.com/barnuri/harness-bridge"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-bridge/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "repository:barnuri/herdr-folders",
-        "kind": "repository",
-        "occurredAt": "2026-11-13T13:58:53Z",
-        "repo": {
-          "name": "barnuri/herdr-folders",
-          "url": "https://github.com/barnuri/herdr-folders"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-folders",
-        "count": null,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-status-line:2026-11-13",
-        "kind": "commits",
-        "occurredAt": "2026-11-13T08:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-status-line",
-          "url": "https://github.com/barnuri/harness-status-line"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-status-line/commits",
-        "count": 3,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-mods:2026-11-13",
-        "kind": "commits",
-        "occurredAt": "2026-11-13T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-mods",
-          "url": "https://github.com/barnuri/herdr-mods"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-mods/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/llm-hub:2026-11-13",
-        "kind": "commits",
-        "occurredAt": "2026-11-13T08:00:00Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 4,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/orch-skill:2026-11-13",
-        "kind": "commits",
-        "occurredAt": "2026-11-13T08:00:00Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-folders:2026-11-13",
-        "kind": "commits",
-        "occurredAt": "2026-11-13T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-folders",
-          "url": "https://github.com/barnuri/herdr-folders"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-folders/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "pull_request:https://github.com/anomalyco/opencode/pull/63562",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-12T15:55:42Z",
-        "repo": {
-          "name": "anomalyco/opencode",
-          "url": "https://github.com/anomalyco/opencode"
-        },
-        "title": "feat(tui): mention skills with a mid-prompt slash",
-        "url": "https://github.com/anomalyco/opencode/pull/63562",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "repository:barnuri/opencode",
-        "kind": "repository",
-        "occurredAt": "2026-11-12T15:45:13Z",
-        "repo": {
-          "name": "barnuri/opencode",
-          "url": "https://github.com/barnuri/opencode"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/opencode",
-        "count": null,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-mods:2026-11-12",
-        "kind": "commits",
-        "occurredAt": "2026-11-12T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-mods",
-          "url": "https://github.com/barnuri/herdr-mods"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-mods/commits",
-        "count": 7,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/llm-hub:2026-11-12",
-        "kind": "commits",
-        "occurredAt": "2026-11-12T08:00:00Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 3,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-status-line:2026-11-12",
-        "kind": "commits",
-        "occurredAt": "2026-11-12T08:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-status-line",
-          "url": "https://github.com/barnuri/harness-status-line"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-status-line/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-web:2026-11-12",
-        "kind": "commits",
-        "occurredAt": "2026-11-12T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-web",
-          "url": "https://github.com/barnuri/herdr-web"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-web/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/dev-tools:2026-11-12",
-        "kind": "commits",
-        "occurredAt": "2026-11-12T08:00:00Z",
-        "repo": {
-          "name": "barnuri/dev-tools",
-          "url": "https://github.com/barnuri/dev-tools"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/dev-tools/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/orch-skill:2026-11-12",
-        "kind": "commits",
-        "occurredAt": "2026-11-12T08:00:00Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 3,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-bridge:2026-11-12",
-        "kind": "commits",
-        "occurredAt": "2026-11-12T08:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-bridge",
-          "url": "https://github.com/barnuri/harness-bridge"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-bridge/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "repository:barnuri/herdr-mods",
-        "kind": "repository",
-        "occurredAt": "2026-11-11T21:37:42Z",
-        "repo": {
-          "name": "barnuri/herdr-mods",
-          "url": "https://github.com/barnuri/herdr-mods"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-mods",
-        "count": null,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/llm-hub:2026-11-11",
-        "kind": "commits",
-        "occurredAt": "2026-11-11T08:00:00Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 8,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-mods:2026-11-11",
-        "kind": "commits",
-        "occurredAt": "2026-11-11T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-mods",
-          "url": "https://github.com/barnuri/herdr-mods"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-mods/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-status-line:2026-11-11",
-        "kind": "commits",
-        "occurredAt": "2026-11-11T08:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-status-line",
-          "url": "https://github.com/barnuri/harness-status-line"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-status-line/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/llm-hub:2026-11-10",
-        "kind": "commits",
-        "occurredAt": "2026-11-10T08:00:00Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-status-line:2026-11-10",
-        "kind": "commits",
-        "occurredAt": "2026-11-10T08:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-status-line",
-          "url": "https://github.com/barnuri/harness-status-line"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-status-line/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-notifications:2026-11-10",
-        "kind": "commits",
-        "occurredAt": "2026-11-10T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-notifications",
-          "url": "https://github.com/barnuri/herdr-notifications"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-notifications/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/llm-hub:2026-11-09",
-        "kind": "commits",
-        "occurredAt": "2026-11-09T08:00:00Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/ghx:2026-11-09",
-        "kind": "commits",
-        "occurredAt": "2026-11-09T08:00:00Z",
-        "repo": {
-          "name": "barnuri/ghx",
-          "url": "https://github.com/barnuri/ghx"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/ghx/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/llm-hub:2026-11-08",
-        "kind": "commits",
-        "occurredAt": "2026-11-08T08:00:00Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 3,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-status-line:2026-11-08",
-        "kind": "commits",
-        "occurredAt": "2026-11-08T08:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-status-line",
-          "url": "https://github.com/barnuri/harness-status-line"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-status-line/commits",
-        "count": 12,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/llm-hub:2026-11-04",
-        "kind": "commits",
-        "occurredAt": "2026-11-04T08:00:00Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 7,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-status-line:2026-11-04",
-        "kind": "commits",
-        "occurredAt": "2026-11-04T08:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-status-line",
-          "url": "https://github.com/barnuri/harness-status-line"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-status-line/commits",
-        "count": 5,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/dev-tools:2026-11-04",
-        "kind": "commits",
-        "occurredAt": "2026-11-04T08:00:00Z",
-        "repo": {
-          "name": "barnuri/dev-tools",
-          "url": "https://github.com/barnuri/dev-tools"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/dev-tools/commits",
-        "count": 5,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-skills:2026-11-04",
-        "kind": "commits",
-        "occurredAt": "2026-11-04T08:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-skills",
-          "url": "https://github.com/barnuri/harness-skills"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-skills/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-notifications:2026-11-04",
-        "kind": "commits",
-        "occurredAt": "2026-11-04T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-notifications",
-          "url": "https://github.com/barnuri/herdr-notifications"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-notifications/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-status-line:2026-11-03",
-        "kind": "commits",
-        "occurredAt": "2026-11-03T08:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-status-line",
-          "url": "https://github.com/barnuri/harness-status-line"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-status-line/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/llm-hub:2026-11-02",
-        "kind": "commits",
-        "occurredAt": "2026-11-02T08:00:00Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 9,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-status-line:2026-11-02",
-        "kind": "commits",
-        "occurredAt": "2026-11-02T08:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-status-line",
-          "url": "https://github.com/barnuri/harness-status-line"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-status-line/commits",
-        "count": 3,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/orch-skill:2026-11-02",
-        "kind": "commits",
-        "occurredAt": "2026-11-02T08:00:00Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/llm-hub:2026-11-01",
-        "kind": "commits",
-        "occurredAt": "2026-11-01T07:00:00Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 10,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-status-line:2026-11-01",
-        "kind": "commits",
-        "occurredAt": "2026-11-01T07:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-status-line",
-          "url": "https://github.com/barnuri/harness-status-line"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-status-line/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/zod-decorators:2026-11-01",
-        "kind": "commits",
-        "occurredAt": "2026-11-01T07:00:00Z",
-        "repo": {
-          "name": "barnuri/zod-decorators",
-          "url": "https://github.com/barnuri/zod-decorators"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/zod-decorators/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/hono-decorators:2026-11-01",
-        "kind": "commits",
-        "occurredAt": "2026-11-01T07:00:00Z",
-        "repo": {
-          "name": "barnuri/hono-decorators",
-          "url": "https://github.com/barnuri/hono-decorators"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/hono-decorators/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-web:2026-11-01",
-        "kind": "commits",
-        "occurredAt": "2026-11-01T07:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-web",
-          "url": "https://github.com/barnuri/herdr-web"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-web/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/llm-hub:2026-10-31",
-        "kind": "commits",
-        "occurredAt": "2026-10-31T07:00:00Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 4,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-status-line:2026-10-31",
-        "kind": "commits",
-        "occurredAt": "2026-10-31T07:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-status-line",
-          "url": "https://github.com/barnuri/harness-status-line"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-status-line/commits",
-        "count": 3,
-        "state": null
-      },
-      {
-        "id": "pull_request:https://github.com/nanocoai/nanoclaw/pull/4235",
-        "kind": "pull_request",
-        "occurredAt": "2026-10-28T15:39:34Z",
-        "repo": {
-          "name": "nanocoai/nanoclaw",
-          "url": "https://github.com/nanocoai/nanoclaw"
-        },
-        "title": "fix(scheduling): start a scheduled run at its due time, not on the next sweep tick",
-        "url": "https://github.com/nanocoai/nanoclaw/pull/4235",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "commits:barnuri/dev-tools:2026-10-26",
-        "kind": "commits",
-        "occurredAt": "2026-10-26T07:00:00Z",
-        "repo": {
-          "name": "barnuri/dev-tools",
-          "url": "https://github.com/barnuri/dev-tools"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/dev-tools/commits",
-        "count": 4,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-skills:2026-10-26",
-        "kind": "commits",
-        "occurredAt": "2026-10-26T07:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-skills",
-          "url": "https://github.com/barnuri/harness-skills"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-skills/commits",
-        "count": 1,
-        "state": null
       }
     ],
-    "privateContributions": 2891
+    "privateContributions": 3109
   },
   "stats": {
     "publicRepos": 45,
@@ -8565,17 +8570,17 @@
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "share": 43
+        "share": 42
       },
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "share": 32.6
+        "share": 33.4
       },
       {
         "name": "Rust",
         "color": "#dea584",
-        "share": 16.3
+        "share": 16.6
       },
       {
         "name": "Swift",
@@ -8583,14 +8588,14 @@
         "share": 1.9
       },
       {
-        "name": "Shell",
-        "color": "#89e051",
-        "share": 1.8
-      },
-      {
         "name": "CSS",
         "color": "#663399",
         "share": 1.8
+      },
+      {
+        "name": "Shell",
+        "color": "#89e051",
+        "share": 1.7
       },
       {
         "name": "HTML",
@@ -8604,11 +8609,11 @@
       }
     ],
     "year": {
-      "commits": 1906,
-      "pullRequests": 344,
+      "commits": 1963,
+      "pullRequests": 393,
       "reviews": 10,
-      "issues": 37,
-      "reposCreated": 24,
+      "issues": 56,
+      "reposCreated": 25,
       "contributedRepos": 29
     }
   }
