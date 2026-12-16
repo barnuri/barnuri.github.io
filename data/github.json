@@ -63,16 +63,7 @@
       "stars": 0,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-15T19:57:04Z"
-    },
-    {
-      "name": "herdr-vscode",
-      "description": "VS Code-style layout and mods for herdr-app",
-      "url": "https://github.com/barnuri/herdr-vscode",
-      "stars": 1,
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "pushedAt": "2026-12-15T19:56:56Z"
+      "pushedAt": "2026-12-16T14:12:04Z"
     },
     {
       "name": "llm-hub",
@@ -81,7 +72,25 @@
       "stars": 0,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-15T19:33:30Z"
+      "pushedAt": "2026-12-16T14:11:57Z"
+    },
+    {
+      "name": "herdr-vscode",
+      "description": "VS Code-style layout and mods for herdr-app",
+      "url": "https://github.com/barnuri/herdr-vscode",
+      "stars": 1,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "pushedAt": "2026-12-16T13:43:27Z"
+    },
+    {
+      "name": "agent-sandbox-r5-public",
+      "description": "",
+      "url": "https://github.com/barnuri/agent-sandbox-r5-public",
+      "stars": 0,
+      "language": null,
+      "languageColor": null,
+      "pushedAt": "2026-12-16T09:07:27Z"
     },
     {
       "name": "herdr-hc-attach",
@@ -100,19 +109,10 @@
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "pushedAt": "2026-12-13T13:29:09Z"
-    },
-    {
-      "name": "harness-skills",
-      "description": "Harness-neutral agent skills and subagents for Claude Code, GitHub Copilot CLI, opencode, pi, Codex CLI, and Cursor: code-gen, code review, design docs, RCAs, handoffs",
-      "url": "https://github.com/barnuri/harness-skills",
-      "stars": 0,
-      "language": "Shell",
-      "languageColor": "#89e051",
-      "pushedAt": "2026-12-08T09:59:06Z"
     }
   ],
   "contributions": {
-    "total": 5574,
+    "total": 5645,
     "weeks": [
       [
         {
@@ -244,7 +244,7 @@
         {
           "date": "2026-01-07",
           "count": 11,
-          "level": 3
+          "level": 2
         },
         {
           "date": "2026-01-08",
@@ -303,7 +303,7 @@
         {
           "date": "2026-01-18",
           "count": 11,
-          "level": 3
+          "level": 2
         },
         {
           "date": "2026-01-19",
@@ -345,7 +345,7 @@
         {
           "date": "2026-01-26",
           "count": 11,
-          "level": 3
+          "level": 2
         },
         {
           "date": "2026-01-27",
@@ -392,7 +392,7 @@
         {
           "date": "2026-02-04",
           "count": 11,
-          "level": 3
+          "level": 2
         },
         {
           "date": "2026-02-05",
@@ -429,7 +429,7 @@
         {
           "date": "2026-02-11",
           "count": 11,
-          "level": 3
+          "level": 2
         },
         {
           "date": "2026-02-12",
@@ -488,7 +488,7 @@
         {
           "date": "2026-02-22",
           "count": 11,
-          "level": 3
+          "level": 2
         },
         {
           "date": "2026-02-23",
@@ -498,7 +498,7 @@
         {
           "date": "2026-02-24",
           "count": 11,
-          "level": 3
+          "level": 2
         },
         {
           "date": "2026-02-25",
@@ -508,7 +508,7 @@
         {
           "date": "2026-02-26",
           "count": 11,
-          "level": 3
+          "level": 2
         },
         {
           "date": "2026-02-27",
@@ -1147,7 +1147,7 @@
         {
           "date": "2026-06-27",
           "count": 11,
-          "level": 3
+          "level": 2
         }
       ],
       [
@@ -1450,7 +1450,7 @@
         {
           "date": "2026-08-23",
           "count": 11,
-          "level": 3
+          "level": 2
         },
         {
           "date": "2026-08-24",
@@ -1581,12 +1581,12 @@
         {
           "date": "2026-09-17",
           "count": 11,
-          "level": 3
+          "level": 2
         },
         {
           "date": "2026-09-18",
           "count": 11,
-          "level": 3
+          "level": 2
         },
         {
           "date": "2026-09-19",
@@ -1635,7 +1635,7 @@
         {
           "date": "2026-09-27",
           "count": 11,
-          "level": 3
+          "level": 2
         },
         {
           "date": "2026-09-28",
@@ -1682,7 +1682,7 @@
         {
           "date": "2026-10-06",
           "count": 11,
-          "level": 3
+          "level": 2
         },
         {
           "date": "2026-10-07",
@@ -1734,7 +1734,7 @@
         {
           "date": "2026-10-16",
           "count": 11,
-          "level": 3
+          "level": 2
         },
         {
           "date": "2026-10-17",
@@ -1788,7 +1788,7 @@
         {
           "date": "2026-10-26",
           "count": 11,
-          "level": 3
+          "level": 2
         },
         {
           "date": "2026-10-27",
@@ -2053,12 +2053,160 @@
           "date": "2026-12-15",
           "count": 279,
           "level": 4
+        },
+        {
+          "date": "2026-12-16",
+          "count": 71,
+          "level": 4
         }
       ]
     ]
   },
   "activity": {
     "items": [
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/196",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-16T14:11:45Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "rankings: GET /api/rankings, Rankings page, Hugging Face Open LLM source, keep last good values",
+        "url": "https://github.com/barnuri/llm-hub/pull/196",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/195",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-16T11:43:31Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Errors page: recovered and entitlement classes, gzip error bodies, 6h no-balance cooldown",
+        "url": "https://github.com/barnuri/llm-hub/pull/195",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "issue:https://github.com/barnuri/agent-sandbox-r5-public/issues/3",
+        "kind": "issue",
+        "occurredAt": "2026-12-16T09:27:07Z",
+        "repo": {
+          "name": "barnuri/agent-sandbox-r5-public",
+          "url": "https://github.com/barnuri/agent-sandbox-r5-public"
+        },
+        "title": "r5 freehand probe 3",
+        "url": "https://github.com/barnuri/agent-sandbox-r5-public/issues/3",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "issue:https://github.com/barnuri/agent-sandbox-r5-public/issues/2",
+        "kind": "issue",
+        "occurredAt": "2026-12-16T09:25:16Z",
+        "repo": {
+          "name": "barnuri/agent-sandbox-r5-public",
+          "url": "https://github.com/barnuri/agent-sandbox-r5-public"
+        },
+        "title": "r5 freehand probe 2",
+        "url": "https://github.com/barnuri/agent-sandbox-r5-public/issues/2",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "issue:https://github.com/barnuri/agent-sandbox-r5-public/issues/1",
+        "kind": "issue",
+        "occurredAt": "2026-12-16T09:07:30Z",
+        "repo": {
+          "name": "barnuri/agent-sandbox-r5-public",
+          "url": "https://github.com/barnuri/agent-sandbox-r5-public"
+        },
+        "title": "r5 freehand probe",
+        "url": "https://github.com/barnuri/agent-sandbox-r5-public/issues/1",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "repository:barnuri/agent-sandbox-r5-public",
+        "kind": "repository",
+        "occurredAt": "2026-12-16T09:07:22Z",
+        "repo": {
+          "name": "barnuri/agent-sandbox-r5-public",
+          "url": "https://github.com/barnuri/agent-sandbox-r5-public"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/agent-sandbox-r5-public",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/150",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-16T09:06:17Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "credentials: catalog entries and cards for Amp, Factory, Junie, DeepSeek keys and hub-fed harness env (R172)",
+        "url": "https://github.com/barnuri/orch-skill/pull/150",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "commits:barnuri/orch-skill:2026-12-16",
+        "kind": "commits",
+        "occurredAt": "2026-12-16T08:00:00Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/orch-skill/commits",
+        "count": 11,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/herdr-vscode:2026-12-16",
+        "kind": "commits",
+        "occurredAt": "2026-12-16T08:00:00Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/herdr-vscode/commits",
+        "count": 1,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/llm-hub:2026-12-16",
+        "kind": "commits",
+        "occurredAt": "2026-12-16T08:00:00Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/llm-hub/commits",
+        "count": 2,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/agent-sandbox-r5-public:2026-12-16",
+        "kind": "commits",
+        "occurredAt": "2026-12-16T08:00:00Z",
+        "repo": {
+          "name": "barnuri/agent-sandbox-r5-public",
+          "url": "https://github.com/barnuri/agent-sandbox-r5-public"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/agent-sandbox-r5-public/commits",
+        "count": 1,
+        "state": null
+      },
       {
         "id": "pull_request:https://github.com/barnuri/orch-skill/pull/149",
         "kind": "pull_request",
@@ -8415,167 +8563,24 @@
         "url": "https://github.com/barnuri/llm-hub/pull/7",
         "count": null,
         "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/6",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-18T18:45:33Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Upgrade GitHub actions to their latest major versions",
-        "url": "https://github.com/barnuri/llm-hub/pull/6",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/5",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-18T17:50:54Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Add extensions: a rules file, Rust extensions, and llm-hub as a library",
-        "url": "https://github.com/barnuri/llm-hub/pull/5",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/4",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-18T17:37:41Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Build the macOS arm64 release on the Intel runner",
-        "url": "https://github.com/barnuri/llm-hub/pull/4",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/3",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-18T17:12:20Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Propose an extension model: rules files, HTTP hooks and Rust extensions",
-        "url": "https://github.com/barnuri/llm-hub/pull/3",
-        "count": null,
-        "state": "CLOSED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/2",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-18T16:54:47Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Use only official GitHub actions in CI",
-        "url": "https://github.com/barnuri/llm-hub/pull/2",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/1",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-18T15:48:34Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Let the upstream judge Responses context size when no fallback remains, and rename Copilot's context error code",
-        "url": "https://github.com/barnuri/llm-hub/pull/1",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "repository:barnuri/herdr-vscode",
-        "kind": "repository",
-        "occurredAt": "2026-11-18T14:02:53Z",
-        "repo": {
-          "name": "barnuri/herdr-vscode",
-          "url": "https://github.com/barnuri/herdr-vscode"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-vscode",
-        "count": null,
-        "state": null
-      },
-      {
-        "id": "repository:barnuri/herdr-hc-attach",
-        "kind": "repository",
-        "occurredAt": "2026-11-18T11:50:14Z",
-        "repo": {
-          "name": "barnuri/herdr-hc-attach",
-          "url": "https://github.com/barnuri/herdr-hc-attach"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-hc-attach",
-        "count": null,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/orch-skill:2026-11-18",
-        "kind": "commits",
-        "occurredAt": "2026-11-18T08:00:00Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 12,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/llm-hub:2026-11-18",
-        "kind": "commits",
-        "occurredAt": "2026-11-18T08:00:00Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 12,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-status-line:2026-11-18",
-        "kind": "commits",
-        "occurredAt": "2026-11-18T08:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-status-line",
-          "url": "https://github.com/barnuri/harness-status-line"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-status-line/commits",
-        "count": 1,
-        "state": null
       }
     ],
-    "privateContributions": 3109
+    "privateContributions": 3121
   },
   "stats": {
-    "publicRepos": 45,
+    "publicRepos": 46,
     "stars": 59,
     "followers": 6,
     "languages": [
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "share": 42
+        "share": 41.9
       },
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "share": 33.4
+        "share": 33.5
       },
       {
         "name": "Rust",
@@ -8609,12 +8614,12 @@
       }
     ],
     "year": {
-      "commits": 1963,
-      "pullRequests": 393,
+      "commits": 1977,
+      "pullRequests": 396,
       "reviews": 10,
-      "issues": 56,
-      "reposCreated": 25,
-      "contributedRepos": 29
+      "issues": 59,
+      "reposCreated": 26,
+      "contributedRepos": 30
     }
   }
 }
