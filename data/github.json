@@ -57,13 +57,13 @@
   ],
   "recent": [
     {
-      "name": "orch-skill",
-      "description": "Orchestrate agent work across Claude Code, cursor-agent, opencode and local OpenAI-compatible models — profile routing, background DAGs, live dashboard",
-      "url": "https://github.com/barnuri/orch-skill",
+      "name": "agent-sandbox-public-proof",
+      "description": "scratch proof repo, deleted after the proof",
+      "url": "https://github.com/barnuri/agent-sandbox-public-proof",
       "stars": 0,
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "pushedAt": "2026-12-16T14:12:04Z"
+      "language": null,
+      "languageColor": null,
+      "pushedAt": "2026-12-17T09:42:38Z"
     },
     {
       "name": "llm-hub",
@@ -72,7 +72,25 @@
       "stars": 0,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-16T14:11:57Z"
+      "pushedAt": "2026-12-17T09:28:39Z"
+    },
+    {
+      "name": "orch-skill",
+      "description": "Orchestrate agent work across Claude Code, cursor-agent, opencode and local OpenAI-compatible models — profile routing, background DAGs, live dashboard",
+      "url": "https://github.com/barnuri/orch-skill",
+      "stars": 0,
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "pushedAt": "2026-12-17T09:23:05Z"
+    },
+    {
+      "name": "harness-skills",
+      "description": "Harness-neutral agent skills and subagents for Claude Code, GitHub Copilot CLI, opencode, pi, Codex CLI, and Cursor: code-gen, code review, design docs, RCAs, handoffs",
+      "url": "https://github.com/barnuri/harness-skills",
+      "stars": 0,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "pushedAt": "2026-12-17T08:18:20Z"
     },
     {
       "name": "herdr-vscode",
@@ -91,28 +109,10 @@
       "language": null,
       "languageColor": null,
       "pushedAt": "2026-12-16T09:07:27Z"
-    },
-    {
-      "name": "herdr-hc-attach",
-      "description": "",
-      "url": "https://github.com/barnuri/herdr-hc-attach",
-      "stars": 0,
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "pushedAt": "2026-12-15T07:15:48Z"
-    },
-    {
-      "name": "harness-status-line",
-      "description": "Claude Code status line — cwd | model | context% | tokens | rate-limit stats",
-      "url": "https://github.com/barnuri/harness-status-line",
-      "stars": 0,
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "pushedAt": "2026-12-13T13:29:09Z"
     }
   ],
   "contributions": {
-    "total": 5645,
+    "total": 5772,
     "weeks": [
       [
         {
@@ -197,7 +197,7 @@
         {
           "date": "2025-12-29",
           "count": 22,
-          "level": 4
+          "level": 3
         },
         {
           "date": "2025-12-30",
@@ -555,7 +555,7 @@
         {
           "date": "2026-03-07",
           "count": 22,
-          "level": 4
+          "level": 3
         }
       ],
       [
@@ -1993,7 +1993,7 @@
         {
           "date": "2026-12-04",
           "count": 22,
-          "level": 4
+          "level": 3
         },
         {
           "date": "2026-12-05",
@@ -2056,7 +2056,12 @@
         },
         {
           "date": "2026-12-16",
-          "count": 71,
+          "count": 129,
+          "level": 4
+        },
+        {
+          "date": "2026-12-17",
+          "count": 69,
           "level": 4
         }
       ]
@@ -2064,6 +2069,461 @@
   },
   "activity": {
     "items": [
+      {
+        "id": "issue:https://github.com/barnuri/agent-sandbox-public-proof/issues/9",
+        "kind": "issue",
+        "occurredAt": "2026-12-17T09:43:47Z",
+        "repo": {
+          "name": "barnuri/agent-sandbox-public-proof",
+          "url": "https://github.com/barnuri/agent-sandbox-public-proof"
+        },
+        "title": "parallel proof 2: two files",
+        "url": "https://github.com/barnuri/agent-sandbox-public-proof/issues/9",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/agent-sandbox-public-proof/pull/8",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-17T09:42:39Z",
+        "repo": {
+          "name": "barnuri/agent-sandbox-public-proof",
+          "url": "https://github.com/barnuri/agent-sandbox-public-proof"
+        },
+        "title": "parallel proof: two files",
+        "url": "https://github.com/barnuri/agent-sandbox-public-proof/pull/8",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "issue:https://github.com/microsoft/FreeHand/issues/762",
+        "kind": "issue",
+        "occurredAt": "2026-12-17T09:40:58Z",
+        "repo": {
+          "name": "microsoft/FreeHand",
+          "url": "https://github.com/microsoft/FreeHand"
+        },
+        "title": "Check for new versions and update automatically",
+        "url": "https://github.com/microsoft/FreeHand/issues/762",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/202",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-17T09:37:42Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Session in the path for header-less clients, session detail by raw id",
+        "url": "https://github.com/barnuri/llm-hub/pull/202",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "issue:https://github.com/microsoft/FreeHand/issues/761",
+        "kind": "issue",
+        "occurredAt": "2026-12-17T09:35:47Z",
+        "repo": {
+          "name": "microsoft/FreeHand",
+          "url": "https://github.com/microsoft/FreeHand"
+        },
+        "title": "Native Windows support without WSL, and a winget package",
+        "url": "https://github.com/microsoft/FreeHand/issues/761",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/201",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-17T09:28:41Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "OpenCode picker: show the price after the model id again",
+        "url": "https://github.com/barnuri/llm-hub/pull/201",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/164",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-17T09:16:12Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "feat(orch): per-run profile breaker stops dispatch on a profile whose nodes keep dying fast",
+        "url": "https://github.com/barnuri/orch-skill/pull/164",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "issue:https://github.com/barnuri/agent-sandbox-public-proof/issues/7",
+        "kind": "issue",
+        "occurredAt": "2026-12-17T09:15:11Z",
+        "repo": {
+          "name": "barnuri/agent-sandbox-public-proof",
+          "url": "https://github.com/barnuri/agent-sandbox-public-proof"
+        },
+        "title": "parallel proof: two files",
+        "url": "https://github.com/barnuri/agent-sandbox-public-proof/issues/7",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/agent-sandbox-public-proof/pull/6",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-17T09:13:23Z",
+        "repo": {
+          "name": "barnuri/agent-sandbox-public-proof",
+          "url": "https://github.com/barnuri/agent-sandbox-public-proof"
+        },
+        "title": "freehand proof 2",
+        "url": "https://github.com/barnuri/agent-sandbox-public-proof/pull/6",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/200",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-17T08:28:07Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Read Smart Auto rules from the runtime folder, not the working directory",
+        "url": "https://github.com/barnuri/llm-hub/pull/200",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/163",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-17T08:13:59Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "docs: regenerate openapi.json (test was red)",
+        "url": "https://github.com/barnuri/orch-skill/pull/163",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "commits:barnuri/orch-skill:2026-12-17",
+        "kind": "commits",
+        "occurredAt": "2026-12-17T08:00:00Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/orch-skill/commits",
+        "count": 4,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/llm-hub:2026-12-17",
+        "kind": "commits",
+        "occurredAt": "2026-12-17T08:00:00Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/llm-hub/commits",
+        "count": 3,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/harness-skills:2026-12-17",
+        "kind": "commits",
+        "occurredAt": "2026-12-17T08:00:00Z",
+        "repo": {
+          "name": "barnuri/harness-skills",
+          "url": "https://github.com/barnuri/harness-skills"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/harness-skills/commits",
+        "count": 1,
+        "state": null
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/199",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-17T07:53:07Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Hide out-of-quota profiles and models from harness model lists",
+        "url": "https://github.com/barnuri/llm-hub/pull/199",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/162",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-17T07:39:01Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Board page: kanban of run nodes and sandbox tasks",
+        "url": "https://github.com/barnuri/orch-skill/pull/162",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "issue:https://github.com/barnuri/agent-sandbox-public-proof/issues/5",
+        "kind": "issue",
+        "occurredAt": "2026-12-17T05:40:35Z",
+        "repo": {
+          "name": "barnuri/agent-sandbox-public-proof",
+          "url": "https://github.com/barnuri/agent-sandbox-public-proof"
+        },
+        "title": "freehand proof 5",
+        "url": "https://github.com/barnuri/agent-sandbox-public-proof/issues/5",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "issue:https://github.com/barnuri/agent-sandbox-public-proof/issues/4",
+        "kind": "issue",
+        "occurredAt": "2026-12-17T05:33:54Z",
+        "repo": {
+          "name": "barnuri/agent-sandbox-public-proof",
+          "url": "https://github.com/barnuri/agent-sandbox-public-proof"
+        },
+        "title": "freehand proof 4",
+        "url": "https://github.com/barnuri/agent-sandbox-public-proof/issues/4",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "issue:https://github.com/barnuri/agent-sandbox-public-proof/issues/3",
+        "kind": "issue",
+        "occurredAt": "2026-12-17T05:26:22Z",
+        "repo": {
+          "name": "barnuri/agent-sandbox-public-proof",
+          "url": "https://github.com/barnuri/agent-sandbox-public-proof"
+        },
+        "title": "freehand proof 3",
+        "url": "https://github.com/barnuri/agent-sandbox-public-proof/issues/3",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "issue:https://github.com/barnuri/agent-sandbox-public-proof/issues/2",
+        "kind": "issue",
+        "occurredAt": "2026-12-17T05:18:47Z",
+        "repo": {
+          "name": "barnuri/agent-sandbox-public-proof",
+          "url": "https://github.com/barnuri/agent-sandbox-public-proof"
+        },
+        "title": "freehand proof 2",
+        "url": "https://github.com/barnuri/agent-sandbox-public-proof/issues/2",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "issue:https://github.com/barnuri/agent-sandbox-public-proof/issues/1",
+        "kind": "issue",
+        "occurredAt": "2026-12-16T23:19:15Z",
+        "repo": {
+          "name": "barnuri/agent-sandbox-public-proof",
+          "url": "https://github.com/barnuri/agent-sandbox-public-proof"
+        },
+        "title": "Add a PROOF.md file",
+        "url": "https://github.com/barnuri/agent-sandbox-public-proof/issues/1",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/198",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-16T21:56:19Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "CI: ECR mirror for Docker images, cover setup.rs and dsh_setup.rs",
+        "url": "https://github.com/barnuri/llm-hub/pull/198",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "repository:barnuri/agent-sandbox-public-proof",
+        "kind": "repository",
+        "occurredAt": "2026-12-16T21:42:52Z",
+        "repo": {
+          "name": "barnuri/agent-sandbox-public-proof",
+          "url": "https://github.com/barnuri/agent-sandbox-public-proof"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/agent-sandbox-public-proof",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/161",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-16T21:17:18Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Auto update: read run state node arrays",
+        "url": "https://github.com/barnuri/orch-skill/pull/161",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/160",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-16T21:14:30Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Sandbox auto update (default on, idle only, rollout-owner aware)",
+        "url": "https://github.com/barnuri/orch-skill/pull/160",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/159",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-16T21:12:10Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "routing: hub models are served by freehand",
+        "url": "https://github.com/barnuri/orch-skill/pull/159",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/197",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-16T21:10:12Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Release on push to master when only the coverage gate fails",
+        "url": "https://github.com/barnuri/llm-hub/pull/197",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/158",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-16T21:07:28Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "deploy: local gate, run notice; freehand live log",
+        "url": "https://github.com/barnuri/orch-skill/pull/158",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/157",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-16T21:05:53Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Setup: credential agent Get key, needs-you answer box, auto mode",
+        "url": "https://github.com/barnuri/orch-skill/pull/157",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/156",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-16T21:02:54Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "freehand adapter: trust only orch-made node git roots, under config.lock, through symlinks",
+        "url": "https://github.com/barnuri/orch-skill/pull/156",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/155",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-16T20:55:02Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "orch skill: fix the harness first when nodes do not work",
+        "url": "https://github.com/barnuri/orch-skill/pull/155",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/154",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-16T20:53:47Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "freehand adapter: trust the node folder",
+        "url": "https://github.com/barnuri/orch-skill/pull/154",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/153",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-16T18:25:07Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Setup: Owner items on a host without a local sandbox",
+        "url": "https://github.com/barnuri/orch-skill/pull/153",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/152",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-16T18:19:16Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Owner items on Setup; autopilot waiting-setup instead of needs-user",
+        "url": "https://github.com/barnuri/orch-skill/pull/152",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/151",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-16T17:43:05Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "R186: POST /api/harnesses/jules/key + JulesKeyInput on the Sandbox logins page",
+        "url": "https://github.com/barnuri/orch-skill/pull/151",
+        "count": null,
+        "state": "MERGED"
+      },
       {
         "id": "pull_request:https://github.com/barnuri/llm-hub/pull/196",
         "kind": "pull_request",
@@ -2165,7 +2625,7 @@
         },
         "title": null,
         "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 11,
+        "count": 26,
         "state": null
       },
       {
@@ -2191,7 +2651,7 @@
         },
         "title": null,
         "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 2,
+        "count": 3,
         "state": null
       },
       {
@@ -2204,6 +2664,19 @@
         },
         "title": null,
         "url": "https://github.com/barnuri/agent-sandbox-r5-public/commits",
+        "count": 1,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/agent-sandbox-public-proof:2026-12-16",
+        "kind": "commits",
+        "occurredAt": "2026-12-16T08:00:00Z",
+        "repo": {
+          "name": "barnuri/agent-sandbox-public-proof",
+          "url": "https://github.com/barnuri/agent-sandbox-public-proof"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/agent-sandbox-public-proof/commits",
         "count": 1,
         "state": null
       },
@@ -8095,492 +8568,24 @@
         "url": "https://github.com/barnuri/llm-hub/pull/28",
         "count": null,
         "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/27",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-22T12:11:30Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Retry Copilot refusals of chat and messages on /responses",
-        "url": "https://github.com/barnuri/llm-hub/pull/27",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/26",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-22T11:39:02Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Speed up local builds and fix a test hub port race",
-        "url": "https://github.com/barnuri/llm-hub/pull/26",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "commits:barnuri/orch-skill:2026-11-22",
-        "kind": "commits",
-        "occurredAt": "2026-11-22T08:00:00Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 23,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/llm-hub:2026-11-22",
-        "kind": "commits",
-        "occurredAt": "2026-11-22T08:00:00Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 11,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-vscode:2026-11-22",
-        "kind": "commits",
-        "occurredAt": "2026-11-22T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-vscode",
-          "url": "https://github.com/barnuri/herdr-vscode"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-vscode/commits",
-        "count": 3,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-hc-attach:2026-11-22",
-        "kind": "commits",
-        "occurredAt": "2026-11-22T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-hc-attach",
-          "url": "https://github.com/barnuri/herdr-hc-attach"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-hc-attach/commits",
-        "count": 3,
-        "state": null
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/25",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-22T07:46:47Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Document known local model issues",
-        "url": "https://github.com/barnuri/llm-hub/pull/25",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/24",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-21T23:03:08Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Turn extensions and single rules on and off by env and UI",
-        "url": "https://github.com/barnuri/llm-hub/pull/24",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/23",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-21T22:14:08Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Add local model tuner, prefill guard and notification system",
-        "url": "https://github.com/barnuri/llm-hub/pull/23",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/22",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-21T17:40:48Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Show managed profiles stopped on purpose as idle, not unhealthy",
-        "url": "https://github.com/barnuri/llm-hub/pull/22",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/21",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-21T16:44:45Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Managed profiles: start never-idle ones at boot, show stopped ones as idle",
-        "url": "https://github.com/barnuri/llm-hub/pull/21",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "commits:barnuri/orch-skill:2026-11-21",
-        "kind": "commits",
-        "occurredAt": "2026-11-21T08:00:00Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/llm-hub:2026-11-21",
-        "kind": "commits",
-        "occurredAt": "2026-11-21T08:00:00Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/20",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-20T13:59:47Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Media: skip mode with a system reminder; caption calls carry only the media",
-        "url": "https://github.com/barnuri/llm-hub/pull/20",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/19",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-20T12:48:31Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Fall back on broken successes, honor rate limit resets, bound the chain with a deadline",
-        "url": "https://github.com/barnuri/llm-hub/pull/19",
-        "count": null,
-        "state": "CLOSED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/18",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-20T12:44:30Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Group errors by a normalized signature and resolve a whole group",
-        "url": "https://github.com/barnuri/llm-hub/pull/18",
-        "count": null,
-        "state": "CLOSED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/17",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-20T12:44:12Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Media fallback: images, audio and files as text for text-only models",
-        "url": "https://github.com/barnuri/llm-hub/pull/17",
-        "count": null,
-        "state": "CLOSED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/16",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-20T12:37:30Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Insights AI analysis, media fallback for text-only models, fallback resilience, error groups",
-        "url": "https://github.com/barnuri/llm-hub/pull/16",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/1",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-20T12:12:41Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "chats: sub projects instead of per-chat subfolders, plus a migration",
-        "url": "https://github.com/barnuri/orch-skill/pull/1",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/15",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-20T10:15:19Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Insights: deterministic quality-aware ranking, top three lists, verified outcomes and sessions",
-        "url": "https://github.com/barnuri/llm-hub/pull/15",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "commits:barnuri/orch-skill:2026-11-20",
-        "kind": "commits",
-        "occurredAt": "2026-11-20T08:00:00Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/llm-hub:2026-11-20",
-        "kind": "commits",
-        "occurredAt": "2026-11-20T08:00:00Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 3,
-        "state": null
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/14",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-19T18:00:20Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Repair or send the draft when a Smart Auto reviewer rejects it",
-        "url": "https://github.com/barnuri/llm-hub/pull/14",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/13",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-19T14:31:58Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Let opencode compact: Smart Auto limits from active rules, upstream 413 as context overflow",
-        "url": "https://github.com/barnuri/llm-hub/pull/13",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/12",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-19T10:34:07Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Merge Copilot's split choices so Smart Auto review keeps every tool call",
-        "url": "https://github.com/barnuri/llm-hub/pull/12",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/11",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-19T09:30:41Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Record why Smart Auto picks a model and let a model named in the prompt win routing",
-        "url": "https://github.com/barnuri/llm-hub/pull/11",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "commits:barnuri/orch-skill:2026-11-19",
-        "kind": "commits",
-        "occurredAt": "2026-11-19T08:00:00Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 8,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/llm-hub:2026-11-19",
-        "kind": "commits",
-        "occurredAt": "2026-11-19T08:00:00Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 4,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-status-line:2026-11-19",
-        "kind": "commits",
-        "occurredAt": "2026-11-19T08:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-status-line",
-          "url": "https://github.com/barnuri/harness-status-line"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-status-line/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-vscode:2026-11-19",
-        "kind": "commits",
-        "occurredAt": "2026-11-19T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-vscode",
-          "url": "https://github.com/barnuri/herdr-vscode"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-vscode/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "pull_request:https://github.com/herdrdev/herdr-app/pull/1239",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-18T20:35:10Z",
-        "repo": {
-          "name": "herdrdev/herdr-app",
-          "url": "https://github.com/herdrdev/herdr-app"
-        },
-        "title": "feat: let mods scroll script editors by row and decorate whole lines",
-        "url": "https://github.com/herdrdev/herdr-app/pull/1239",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "pull_request:https://github.com/herdrdev/herdr-app/pull/1237",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-18T20:19:46Z",
-        "repo": {
-          "name": "herdrdev/herdr-app",
-          "url": "https://github.com/herdrdev/herdr-app"
-        },
-        "title": "feat: pass line and column of terminal file links to mod link handlers",
-        "url": "https://github.com/herdrdev/herdr-app/pull/1237",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/10",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-18T19:52:44Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Fix 4 extension bugs and add shadow rules, request state in complete, every-route and config phases, and HTTP hooks",
-        "url": "https://github.com/barnuri/llm-hub/pull/10",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/9",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-18T18:52:57Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Add a binary-size check that needs a written reason for growth over 2%",
-        "url": "https://github.com/barnuri/llm-hub/pull/9",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/8",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-18T18:47:57Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Require the llm-hub-perf result in the PR body for request-path changes",
-        "url": "https://github.com/barnuri/llm-hub/pull/8",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/7",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-18T18:46:55Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Add the llm-hub-perf skill: bench script, baseline and candidate optimizations",
-        "url": "https://github.com/barnuri/llm-hub/pull/7",
-        "count": null,
-        "state": "MERGED"
       }
     ],
-    "privateContributions": 3121
+    "privateContributions": 3153
   },
   "stats": {
-    "publicRepos": 46,
+    "publicRepos": 47,
     "stars": 59,
     "followers": 6,
     "languages": [
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "share": 41.9
+        "share": 41.6
       },
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "share": 33.5
+        "share": 34.2
       },
       {
         "name": "Rust",
@@ -8600,7 +8605,7 @@
       {
         "name": "Shell",
         "color": "#89e051",
-        "share": 1.7
+        "share": 1.5
       },
       {
         "name": "HTML",
@@ -8614,12 +8619,12 @@
       }
     ],
     "year": {
-      "commits": 1977,
-      "pullRequests": 396,
+      "commits": 2002,
+      "pullRequests": 418,
       "reviews": 10,
-      "issues": 59,
-      "reposCreated": 26,
-      "contributedRepos": 30
+      "issues": 68,
+      "reposCreated": 27,
+      "contributedRepos": 31
     }
   }
 }
