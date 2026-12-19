@@ -63,16 +63,7 @@
       "stars": 0,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-18T08:47:50Z"
-    },
-    {
-      "name": "herdr-vscode",
-      "description": "VS Code-style layout and mods for herdr-app",
-      "url": "https://github.com/barnuri/herdr-vscode",
-      "stars": 1,
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "pushedAt": "2026-12-18T03:02:24Z"
+      "pushedAt": "2026-12-18T17:27:11Z"
     },
     {
       "name": "orch-skill",
@@ -81,7 +72,16 @@
       "stars": 0,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-17T23:17:26Z"
+      "pushedAt": "2026-12-18T13:46:17Z"
+    },
+    {
+      "name": "herdr-vscode",
+      "description": "VS Code-style layout and mods for herdr-app",
+      "url": "https://github.com/barnuri/herdr-vscode",
+      "stars": 1,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "pushedAt": "2026-12-18T13:43:21Z"
     },
     {
       "name": "agent-sandbox-public-proof",
@@ -112,7 +112,7 @@
     }
   ],
   "contributions": {
-    "total": 6096,
+    "total": 6132,
     "weeks": [
       [
         {
@@ -2061,19 +2061,76 @@
         },
         {
           "date": "2026-12-17",
-          "count": 364,
+          "count": 365,
           "level": 4
         },
         {
           "date": "2026-12-18",
-          "count": 28,
+          "count": 63,
           "level": 4
+        },
+        {
+          "date": "2026-12-19",
+          "count": 0,
+          "level": 0
         }
       ]
     ]
   },
   "activity": {
     "items": [
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/214",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-18T17:27:12Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "scripts/check.sh fails at test-speed step when bun is missing",
+        "url": "https://github.com/barnuri/llm-hub/pull/214",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/174",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-18T13:15:48Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "remind: optional deterministic condition",
+        "url": "https://github.com/barnuri/orch-skill/pull/174",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/173",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-18T12:44:28Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "[matrix kilo] QA pass: find and fix problems",
+        "url": "https://github.com/barnuri/orch-skill/pull/173",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/172",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-18T11:31:38Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Add reminders",
+        "url": "https://github.com/barnuri/orch-skill/pull/172",
+        "count": null,
+        "state": "MERGED"
+      },
       {
         "id": "issue:https://github.com/barnuri/llm-hub/issues/213",
         "kind": "issue",
@@ -2110,7 +2167,33 @@
         },
         "title": null,
         "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 3,
+        "count": 9,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/herdr-vscode:2026-12-18",
+        "kind": "commits",
+        "occurredAt": "2026-12-18T08:00:00Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/herdr-vscode/commits",
+        "count": 1,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/llm-hub:2026-12-18",
+        "kind": "commits",
+        "occurredAt": "2026-12-18T08:00:00Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/llm-hub/commits",
+        "count": 1,
         "state": null
       },
       {
@@ -2124,7 +2207,7 @@
         "title": "[matrix kilo] QA pass: find and fix problems",
         "url": "https://github.com/barnuri/llm-hub/pull/212",
         "count": null,
-        "state": "OPEN"
+        "state": "MERGED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/llm-hub/pull/211",
@@ -2176,7 +2259,7 @@
         "title": "[matrix kilo] Stabilize and QA herdr-vscode",
         "url": "https://github.com/barnuri/herdr-vscode/pull/49",
         "count": null,
-        "state": "OPEN"
+        "state": "MERGED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/48",
@@ -2189,7 +2272,7 @@
         "title": "[matrix cline] Stabilize and QA herdr-vscode",
         "url": "https://github.com/barnuri/herdr-vscode/pull/48",
         "count": null,
-        "state": "OPEN"
+        "state": "CLOSED"
       },
       {
         "id": "pull_request:https://github.com/microsoft/FreeHand/pull/773",
@@ -3203,6 +3286,19 @@
         "title": null,
         "url": "https://github.com/barnuri/agent-sandbox-public-proof/commits",
         "count": 2,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/herdr-vscode:2026-12-17",
+        "kind": "commits",
+        "occurredAt": "2026-12-17T08:00:00Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/herdr-vscode/commits",
+        "count": 1,
         "state": null
       },
       {
@@ -8482,100 +8578,9 @@
         "url": "https://github.com/barnuri/orch-skill/pull/2",
         "count": null,
         "state": "MERGED"
-      },
-      {
-        "id": "commits:barnuri/orch-skill:2026-11-28",
-        "kind": "commits",
-        "occurredAt": "2026-11-28T08:00:00Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 5,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-status-line:2026-11-28",
-        "kind": "commits",
-        "occurredAt": "2026-11-28T08:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-status-line",
-          "url": "https://github.com/barnuri/harness-status-line"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-status-line/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-vscode:2026-11-28",
-        "kind": "commits",
-        "occurredAt": "2026-11-28T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-vscode",
-          "url": "https://github.com/barnuri/herdr-vscode"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-vscode/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/80",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-26T16:27:17Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Handover: supervisor takes the port over from the bridge, successor warms up first",
-        "url": "https://github.com/barnuri/llm-hub/pull/80",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/79",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-26T15:50:43Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Add llm-hub service handover for zero-downtime deploys",
-        "url": "https://github.com/barnuri/llm-hub/pull/79",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/78",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-26T12:14:42Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Make the readiness poll interval a hub timing and shorten it in tests, so real-process tests stop sitting near the per-test limit",
-        "url": "https://github.com/barnuri/llm-hub/pull/78",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/77",
-        "kind": "pull_request",
-        "occurredAt": "2026-11-26T10:40:59Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Managed processes: a request in flight keeps its process from being stopped as idle",
-        "url": "https://github.com/barnuri/llm-hub/pull/77",
-        "count": null,
-        "state": "MERGED"
       }
     ],
-    "privateContributions": 3313
+    "privateContributions": 3310
   },
   "stats": {
     "publicRepos": 47,
@@ -8585,17 +8590,17 @@
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "share": 41.3
+        "share": 41.1
       },
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "share": 34.5
+        "share": 34.7
       },
       {
         "name": "Rust",
         "color": "#dea584",
-        "share": 16.6
+        "share": 16.5
       },
       {
         "name": "Swift",
@@ -8624,8 +8629,8 @@
       }
     ],
     "year": {
-      "commits": 2051,
-      "pullRequests": 455,
+      "commits": 2060,
+      "pullRequests": 459,
       "reviews": 10,
       "issues": 101,
       "reposCreated": 28,
