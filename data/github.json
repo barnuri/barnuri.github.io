@@ -7,7 +7,7 @@
       "stars": 18,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-21T14:27:18Z"
+      "pushedAt": "2026-12-24T10:12:06Z"
     },
     {
       "name": "ghx",
@@ -16,7 +16,7 @@
       "stars": 11,
       "language": "Go",
       "languageColor": "#00ADD8",
-      "pushedAt": "2026-11-16T07:28:12Z"
+      "pushedAt": "2026-12-24T05:54:15Z"
     },
     {
       "name": "win-dock",
@@ -63,7 +63,7 @@
       "stars": 0,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-23T09:12:42Z"
+      "pushedAt": "2026-12-23T21:06:33Z"
     },
     {
       "name": "orch-skill",
@@ -72,7 +72,7 @@
       "stars": 0,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-23T05:53:33Z"
+      "pushedAt": "2026-12-23T15:27:04Z"
     },
     {
       "name": "harness-status-line",
@@ -112,7 +112,7 @@
     }
   ],
   "contributions": {
-    "total": 6508,
+    "total": 6539,
     "weeks": [
       [
         {
@@ -2056,14 +2056,123 @@
         },
         {
           "date": "2026-12-23",
-          "count": 48,
+          "count": 76,
           "level": 4
+        },
+        {
+          "date": "2026-12-24",
+          "count": 3,
+          "level": 1
         }
       ]
     ]
   },
   "activity": {
     "items": [
+      {
+        "id": "commits:barnuri/herdr-web:2026-12-24",
+        "kind": "commits",
+        "occurredAt": "2026-12-24T08:00:00Z",
+        "repo": {
+          "name": "barnuri/herdr-web",
+          "url": "https://github.com/barnuri/herdr-web"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/herdr-web/commits",
+        "count": 2,
+        "state": null
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/239",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-23T17:03:29Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Publish binaries independently, select updates by platform and retry transient CI failures",
+        "url": "https://github.com/barnuri/llm-hub/pull/239",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/238",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-23T15:40:46Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Preserve Azure cache locality across Responses requests and warm-ups",
+        "url": "https://github.com/barnuri/llm-hub/pull/238",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/237",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-23T15:38:56Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Restore models on profile recheck when fresh quota confirms funds",
+        "url": "https://github.com/barnuri/llm-hub/pull/237",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/236",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-23T14:49:10Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Track per-key quota, usage provenance and opt-in request tracing",
+        "url": "https://github.com/barnuri/llm-hub/pull/236",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/224",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-23T14:47:35Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Route sandbox tasks across available profiles and verify selected free routes",
+        "url": "https://github.com/barnuri/orch-skill/pull/224",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/223",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-23T11:31:32Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Align scheduling gates and prevent stale verification across retries",
+        "url": "https://github.com/barnuri/orch-skill/pull/223",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/222",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-23T11:02:12Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "watchdog: recover idle runs with held or blocked waiting nodes",
+        "url": "https://github.com/barnuri/orch-skill/pull/222",
+        "count": null,
+        "state": "MERGED"
+      },
       {
         "id": "pull_request:https://github.com/barnuri/llm-hub/pull/235",
         "kind": "pull_request",
@@ -2087,7 +2196,7 @@
         },
         "title": null,
         "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 6,
+        "count": 9,
         "state": null
       },
       {
@@ -2100,7 +2209,7 @@
         },
         "title": null,
         "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 1,
+        "count": 5,
         "state": null
       },
       {
@@ -2595,7 +2704,7 @@
         "title": "service: --target=herdr-server (WinSW wrapper for herdr.exe server), --disabled, SERVICE_PASSWORD_EMPTY",
         "url": "https://github.com/barnuri/herdr-web/pull/13",
         "count": null,
-        "state": "OPEN"
+        "state": "MERGED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/orch-skill/pull/200",
@@ -8459,113 +8568,9 @@
         "url": "https://github.com/barnuri/orch-skill/commits",
         "count": 1,
         "state": null
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/153",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-08T10:26:09Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Refuse to write the gate file when its path still has an unexpanded ~",
-        "url": "https://github.com/barnuri/llm-hub/pull/153",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/152",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-08T10:18:35Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "Smart Auto catalog entries advertise vision when their pool supports it",
-        "url": "https://github.com/barnuri/llm-hub/pull/152",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/151",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-08T08:18:09Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "service install keeps the installed working directory",
-        "url": "https://github.com/barnuri/llm-hub/pull/151",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/herdrdev/herdr-app/pull/1862",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-08T08:13:44Z",
-        "repo": {
-          "name": "herdrdev/herdr-app",
-          "url": "https://github.com/herdrdev/herdr-app"
-        },
-        "title": "docs: list command arguments before herdr-app do in the agent manual",
-        "url": "https://github.com/herdrdev/herdr-app/pull/1862",
-        "count": null,
-        "state": "OPEN"
-      },
-      {
-        "id": "commits:barnuri/orch-skill:2026-12-08",
-        "kind": "commits",
-        "occurredAt": "2026-12-08T08:00:00Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 4,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/llm-hub:2026-12-08",
-        "kind": "commits",
-        "occurredAt": "2026-12-08T08:00:00Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 7,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-status-line:2026-12-08",
-        "kind": "commits",
-        "occurredAt": "2026-12-08T08:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-status-line",
-          "url": "https://github.com/barnuri/harness-status-line"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-status-line/commits",
-        "count": 2,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/harness-skills:2026-12-08",
-        "kind": "commits",
-        "occurredAt": "2026-12-08T08:00:00Z",
-        "repo": {
-          "name": "barnuri/harness-skills",
-          "url": "https://github.com/barnuri/harness-skills"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/harness-skills/commits",
-        "count": 1,
-        "state": null
       }
     ],
-    "privateContributions": 3569
+    "privateContributions": 3549
   },
   "stats": {
     "publicRepos": 47,
@@ -8575,17 +8580,17 @@
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "share": 40.6
+        "share": 40.2
       },
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "share": 35.2
+        "share": 35.6
       },
       {
         "name": "Rust",
         "color": "#dea584",
-        "share": 16.6
+        "share": 16.7
       },
       {
         "name": "CSS",
@@ -8600,7 +8605,7 @@
       {
         "name": "Shell",
         "color": "#89e051",
-        "share": 1.5
+        "share": 1.4
       },
       {
         "name": "C#",
@@ -8614,8 +8619,8 @@
       }
     ],
     "year": {
-      "commits": 2142,
-      "pullRequests": 547,
+      "commits": 2151,
+      "pullRequests": 554,
       "reviews": 10,
       "issues": 111,
       "reposCreated": 28,
