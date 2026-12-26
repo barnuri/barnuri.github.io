@@ -57,6 +57,15 @@
   ],
   "recent": [
     {
+      "name": "herdr-vscode",
+      "description": "VS Code-style layout and mods for herdr-app",
+      "url": "https://github.com/barnuri/herdr-vscode",
+      "stars": 1,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "pushedAt": "2026-12-26T00:53:44Z"
+    },
+    {
       "name": "llm-hub",
       "description": "One endpoint that merges many OpenAI-compatible LLM proxies, exposing every upstream model as profile/model",
       "url": "https://github.com/barnuri/llm-hub",
@@ -93,15 +102,6 @@
       "pushedAt": "2026-12-22T06:02:14Z"
     },
     {
-      "name": "herdr-vscode",
-      "description": "VS Code-style layout and mods for herdr-app",
-      "url": "https://github.com/barnuri/herdr-vscode",
-      "stars": 1,
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "pushedAt": "2026-12-19T18:11:48Z"
-    },
-    {
       "name": "agent-sandbox-public-proof",
       "description": "scratch proof repo, deleted after the proof",
       "url": "https://github.com/barnuri/agent-sandbox-public-proof",
@@ -112,7 +112,7 @@
     }
   ],
   "contributions": {
-    "total": 6630,
+    "total": 6632,
     "weeks": [
       [
         {
@@ -2068,12 +2068,43 @@
           "date": "2026-12-25",
           "count": 27,
           "level": 4
+        },
+        {
+          "date": "2026-12-26",
+          "count": 2,
+          "level": 1
         }
       ]
     ]
   },
   "activity": {
     "items": [
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/55",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-26T00:53:45Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Add a one-line note to README",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/55",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/54",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-26T00:53:07Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Canary: add a short Development section to README",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/54",
+        "count": null,
+        "state": "OPEN"
+      },
       {
         "id": "commits:barnuri/llm-hub:2026-12-25",
         "kind": "commits",
@@ -8547,35 +8578,9 @@
         "url": "https://github.com/barnuri/orch-skill/pull/12",
         "count": null,
         "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/11",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-10T13:43:29Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/orch-adapters-a: follow-up registration and docs",
-        "url": "https://github.com/barnuri/orch-skill/pull/11",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/10",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-10T13:42:19Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/orch-headless: headless install and orch serve image",
-        "url": "https://github.com/barnuri/orch-skill/pull/10",
-        "count": null,
-        "state": "MERGED"
       }
     ],
-    "privateContributions": 3586
+    "privateContributions": 3524
   },
   "stats": {
     "publicRepos": 47,
@@ -8625,7 +8630,7 @@
     ],
     "year": {
       "commits": 2154,
-      "pullRequests": 557,
+      "pullRequests": 559,
       "reviews": 10,
       "issues": 111,
       "reposCreated": 28,
