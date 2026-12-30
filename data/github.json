@@ -57,22 +57,13 @@
   ],
   "recent": [
     {
-      "name": "harness-status-line",
-      "description": "Claude Code status line — cwd | model | context% | tokens | rate-limit stats",
-      "url": "https://github.com/barnuri/harness-status-line",
+      "name": "orch-skill",
+      "description": "Orchestrate agent work across Claude Code, cursor-agent, opencode and local OpenAI-compatible models — profile routing, background DAGs, live dashboard",
+      "url": "https://github.com/barnuri/orch-skill",
       "stars": 0,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-29T09:44:19Z"
-    },
-    {
-      "name": "herdr-vscode",
-      "description": "VS Code-style layout and mods for herdr-app",
-      "url": "https://github.com/barnuri/herdr-vscode",
-      "stars": 1,
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "pushedAt": "2026-12-29T07:57:00Z"
+      "pushedAt": "2026-12-30T09:40:55Z"
     },
     {
       "name": "llm-hub",
@@ -81,16 +72,25 @@
       "stars": 0,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-29T06:48:54Z"
+      "pushedAt": "2026-12-30T09:39:07Z"
     },
     {
-      "name": "orch-skill",
-      "description": "Orchestrate agent work across Claude Code, cursor-agent, opencode and local OpenAI-compatible models — profile routing, background DAGs, live dashboard",
-      "url": "https://github.com/barnuri/orch-skill",
+      "name": "herdr-vscode",
+      "description": "VS Code-style layout and mods for herdr-app",
+      "url": "https://github.com/barnuri/herdr-vscode",
+      "stars": 1,
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "pushedAt": "2026-12-30T09:18:27Z"
+    },
+    {
+      "name": "harness-status-line",
+      "description": "Claude Code status line — cwd | model | context% | tokens | rate-limit stats",
+      "url": "https://github.com/barnuri/harness-status-line",
       "stars": 0,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-28T21:28:54Z"
+      "pushedAt": "2026-12-29T09:44:19Z"
     },
     {
       "name": "herdr-hc-attach",
@@ -112,7 +112,7 @@
     }
   ],
   "contributions": {
-    "total": 6856,
+    "total": 6938,
     "weeks": [
       [
         {
@@ -1598,7 +1598,7 @@
         {
           "date": "2026-10-04",
           "count": 23,
-          "level": 4
+          "level": 3
         },
         {
           "date": "2026-10-05",
@@ -1803,7 +1803,7 @@
         {
           "date": "2026-11-12",
           "count": 23,
-          "level": 4
+          "level": 3
         },
         {
           "date": "2026-11-13",
@@ -2051,7 +2051,12 @@
         },
         {
           "date": "2026-12-29",
-          "count": 24,
+          "count": 71,
+          "level": 4
+        },
+        {
+          "date": "2026-12-30",
+          "count": 35,
           "level": 4
         }
       ]
@@ -2059,6 +2064,591 @@
   },
   "activity": {
     "items": [
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/254",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-30T09:36:37Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Fix plist validation and URL monitors on minimal Linux",
+        "url": "https://github.com/barnuri/orch-skill/pull/254",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/260",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-30T09:35:12Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Run Bun tests from a clean root install on Linux",
+        "url": "https://github.com/barnuri/llm-hub/pull/260",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/94",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-30T09:13:49Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Keep the chosen package manager when the web Scripts view reopens",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/94",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/93",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-30T08:16:02Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "UI/UX audit and fix with ui-audit skill (herdr-vscode)",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/93",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "commits:barnuri/herdr-vscode:2026-12-30",
+        "kind": "commits",
+        "occurredAt": "2026-12-30T08:00:00Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/herdr-vscode/commits",
+        "count": 5,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/llm-hub:2026-12-30",
+        "kind": "commits",
+        "occurredAt": "2026-12-30T08:00:00Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/llm-hub/commits",
+        "count": 2,
+        "state": null
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/92",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-30T06:12:16Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Stabilize and QA herdr-vscode (canary R4 harness fix)",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/92",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/91",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-30T04:37:50Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "UI/UX audit and fix with ui-audit skill (herdr-vscode)",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/91",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/90",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-30T02:30:14Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Stabilize and QA herdr-vscode (canary 4)",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/90",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/89",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-30T02:23:32Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Docs: comment in shared/vm-ci.js",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/89",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/88",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-30T02:03:05Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "README typo canary",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/88",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/87",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-30T01:18:25Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "README typo canary",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/87",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/86",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-30T00:36:47Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Stabilize and QA herdr-vscode (canary 4)",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/86",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/85",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-29T23:40:40Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "N10 canary: add a one-line note to README",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/85",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/84",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-29T23:27:46Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "N10 canary: add a one-line note to README",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/84",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/83",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-29T23:12:49Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Add a short note to README about running tests",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/83",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/82",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-29T22:53:01Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Stabilize and QA herdr-vscode (canary R4 harness fix)",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/82",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/81",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-29T22:30:20Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Canary: README troubleshooting section",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/81",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/80",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-29T22:05:14Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Canary: README troubleshooting section",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/80",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/79",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-29T21:36:01Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Stabilize and QA herdr-vscode (canary for issue 47)",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/79",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/78",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-29T21:32:05Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "N3 canary: fix one typo in README",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/78",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/77",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-29T21:28:42Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Canary: README troubleshooting section",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/77",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/76",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-29T21:07:15Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Stabilize and QA herdr-vscode (canary hub retry)",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/76",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/75",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-29T20:43:38Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Canary: README troubleshooting section",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/75",
+        "count": null,
+        "state": "CLOSED"
+      },
+      {
+        "id": "review:https://github.com/barnuri/herdr-vscode/pull/74#pullrequestreview-6551076277",
+        "kind": "review",
+        "occurredAt": "2026-12-29T20:37:39Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Typecheck: annotate parameters in shared/vm-ci.js",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/74#pullrequestreview-6551076277",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "review:https://github.com/barnuri/herdr-vscode/pull/73#pullrequestreview-6551076070",
+        "kind": "review",
+        "occurredAt": "2026-12-29T20:37:38Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Web UI accessibility and feedback fixes: keyboard SCM, dialog, toasts, skeletons, contrast",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/73#pullrequestreview-6551076070",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "review:https://github.com/barnuri/herdr-vscode/pull/72#pullrequestreview-6551075827",
+        "kind": "review",
+        "occurredAt": "2026-12-29T20:37:36Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "UI/UX audit and fix with ui-audit skill (herdr-vscode)",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/72#pullrequestreview-6551075827",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "review:https://github.com/barnuri/herdr-vscode/pull/71#pullrequestreview-6551075622",
+        "kind": "review",
+        "occurredAt": "2026-12-29T20:37:35Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Fix transpose with surrogate pairs and delete-to-line-start in CRLF files; add core tests",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/71#pullrequestreview-6551075622",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "review:https://github.com/barnuri/herdr-vscode/pull/70#pullrequestreview-6551075374",
+        "kind": "review",
+        "occurredAt": "2026-12-29T20:37:34Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "README typo canary",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/70#pullrequestreview-6551075374",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "review:https://github.com/barnuri/herdr-vscode/pull/69#pullrequestreview-6551075155",
+        "kind": "review",
+        "occurredAt": "2026-12-29T20:37:33Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "README typo canary",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/69#pullrequestreview-6551075155",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "review:https://github.com/barnuri/herdr-vscode/pull/68#pullrequestreview-6551074927",
+        "kind": "review",
+        "occurredAt": "2026-12-29T20:37:31Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Stabilize and QA herdr-vscode (canary 4)",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/68#pullrequestreview-6551074927",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "review:https://github.com/barnuri/herdr-vscode/pull/67#pullrequestreview-6551074686",
+        "kind": "review",
+        "occurredAt": "2026-12-29T20:37:30Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Stabilize and QA herdr-vscode (canary R4 harness fix)",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/67#pullrequestreview-6551074686",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "review:https://github.com/barnuri/llm-hub/pull/259#pullrequestreview-6551034068",
+        "kind": "review",
+        "occurredAt": "2026-12-29T20:33:45Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Model aliases (e.g. opus=<full model id>) with a Models > Aliases UI page",
+        "url": "https://github.com/barnuri/llm-hub/pull/259#pullrequestreview-6551034068",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "review:https://github.com/barnuri/llm-hub/pull/258#pullrequestreview-6551033855",
+        "kind": "review",
+        "occurredAt": "2026-12-29T20:33:44Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "UI/UX audit and fix with ui-audit skill (llm-hub)",
+        "url": "https://github.com/barnuri/llm-hub/pull/258#pullrequestreview-6551033855",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "review:https://github.com/barnuri/herdr-vscode/pull/65#pullrequestreview-6551031919",
+        "kind": "review",
+        "occurredAt": "2026-12-29T20:33:33Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Stabilize and QA herdr-vscode (canary 4)",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/65#pullrequestreview-6551031919",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "review:https://github.com/barnuri/herdr-vscode/pull/64#pullrequestreview-6551031645",
+        "kind": "review",
+        "occurredAt": "2026-12-29T20:33:31Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Fix JSX text starting with \"/\" being highlighted as a comment or regex",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/64#pullrequestreview-6551031645",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "review:https://github.com/barnuri/herdr-vscode/pull/66#pullrequestreview-6551031391",
+        "kind": "review",
+        "occurredAt": "2026-12-29T20:33:30Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Add a short note to README about running tests",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/66#pullrequestreview-6551031391",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "review:https://github.com/barnuri/herdr-vscode/pull/63#pullrequestreview-6551031163",
+        "kind": "review",
+        "occurredAt": "2026-12-29T20:33:28Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Canary: README troubleshooting section",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/63#pullrequestreview-6551031163",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "review:https://github.com/barnuri/herdr-vscode/pull/62#pullrequestreview-6551030941",
+        "kind": "review",
+        "occurredAt": "2026-12-29T20:33:27Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Canary: README troubleshooting section",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/62#pullrequestreview-6551030941",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "review:https://github.com/barnuri/herdr-vscode/pull/61#pullrequestreview-6551030634",
+        "kind": "review",
+        "occurredAt": "2026-12-29T20:33:25Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Canary: README troubleshooting section",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/61#pullrequestreview-6551030634",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "review:https://github.com/barnuri/herdr-vscode/pull/60#pullrequestreview-6551030423",
+        "kind": "review",
+        "occurredAt": "2026-12-29T20:33:24Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Canary: README troubleshooting section",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/60#pullrequestreview-6551030423",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "review:https://github.com/barnuri/herdr-vscode/pull/59#pullrequestreview-6551030164",
+        "kind": "review",
+        "occurredAt": "2026-12-29T20:33:23Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Canary: README troubleshooting section",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/59#pullrequestreview-6551030164",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "review:https://github.com/barnuri/herdr-vscode/pull/58#pullrequestreview-6551029917",
+        "kind": "review",
+        "occurredAt": "2026-12-29T20:33:22Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": "Stabilize and QA herdr-vscode (canary for issue 47)",
+        "url": "https://github.com/barnuri/herdr-vscode/pull/58#pullrequestreview-6551029917",
+        "count": null,
+        "state": null
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/FreeHand/pull/5",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-29T20:10:12Z",
+        "repo": {
+          "name": "barnuri/FreeHand",
+          "url": "https://github.com/barnuri/FreeHand"
+        },
+        "title": "Fork the session for --fork in headless runs too",
+        "url": "https://github.com/barnuri/FreeHand/pull/5",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/253",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-29T20:05:28Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "fix: check run limits after a locked run sync",
+        "url": "https://github.com/barnuri/orch-skill/pull/253",
+        "count": null,
+        "state": "MERGED"
+      },
       {
         "id": "issue:https://github.com/microsoft/FreeHand/issues/1250",
         "kind": "issue",
@@ -2070,7 +2660,7 @@
         "title": "Terminal: make Markdown link labels clickable instead of printing label (URL)",
         "url": "https://github.com/microsoft/FreeHand/issues/1250",
         "count": null,
-        "state": "OPEN"
+        "state": "CLOSED"
       },
       {
         "id": "issue:https://github.com/microsoft/FreeHand/issues/1249",
@@ -2083,7 +2673,7 @@
         "title": "macOS terminal: pasting a screenshot with Ctrl+V or Cmd+V gives no attachment or feedback",
         "url": "https://github.com/microsoft/FreeHand/issues/1249",
         "count": null,
-        "state": "OPEN"
+        "state": "CLOSED"
       },
       {
         "id": "issue:https://github.com/microsoft/FreeHand/issues/1248",
@@ -2096,7 +2686,7 @@
         "title": "Terminal: show suggested answers alongside the question before entering answer mode",
         "url": "https://github.com/microsoft/FreeHand/issues/1248",
         "count": null,
-        "state": "OPEN"
+        "state": "CLOSED"
       },
       {
         "id": "issue:https://github.com/microsoft/FreeHand/issues/1247",
@@ -2109,7 +2699,7 @@
         "title": "Terminal: let users rebind F2 and answer questions with the mouse",
         "url": "https://github.com/microsoft/FreeHand/issues/1247",
         "count": null,
-        "state": "OPEN"
+        "state": "CLOSED"
       },
       {
         "id": "commits:barnuri/harness-status-line:2026-12-29",
@@ -2125,6 +2715,32 @@
         "state": null
       },
       {
+        "id": "commits:barnuri/orch-skill:2026-12-29",
+        "kind": "commits",
+        "occurredAt": "2026-12-29T08:00:00Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/orch-skill/commits",
+        "count": 1,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/herdr-vscode:2026-12-29",
+        "kind": "commits",
+        "occurredAt": "2026-12-29T08:00:00Z",
+        "repo": {
+          "name": "barnuri/herdr-vscode",
+          "url": "https://github.com/barnuri/herdr-vscode"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/herdr-vscode/commits",
+        "count": 6,
+        "state": null
+      },
+      {
         "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/74",
         "kind": "pull_request",
         "occurredAt": "2026-12-29T07:57:01Z",
@@ -2132,10 +2748,10 @@
           "name": "barnuri/herdr-vscode",
           "url": "https://github.com/barnuri/herdr-vscode"
         },
-        "title": "Typecheck: add JSDoc types to shared/vm-ci.js",
+        "title": "Typecheck: annotate parameters in shared/vm-ci.js",
         "url": "https://github.com/barnuri/herdr-vscode/pull/74",
         "count": null,
-        "state": "OPEN"
+        "state": "MERGED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/llm-hub/pull/259",
@@ -2148,7 +2764,7 @@
         "title": "Model aliases (e.g. opus=<full model id>) with a Models > Aliases UI page",
         "url": "https://github.com/barnuri/llm-hub/pull/259",
         "count": null,
-        "state": "OPEN"
+        "state": "MERGED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/73",
@@ -2158,10 +2774,10 @@
           "name": "barnuri/herdr-vscode",
           "url": "https://github.com/barnuri/herdr-vscode"
         },
-        "title": "UI/UX audit and fix with ui-audit skill (herdr-vscode)",
+        "title": "Web UI accessibility and feedback fixes: keyboard SCM, dialog, toasts, skeletons, contrast",
         "url": "https://github.com/barnuri/herdr-vscode/pull/73",
         "count": null,
-        "state": "OPEN"
+        "state": "MERGED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/72",
@@ -2174,7 +2790,7 @@
         "title": "UI/UX audit and fix with ui-audit skill (herdr-vscode)",
         "url": "https://github.com/barnuri/herdr-vscode/pull/72",
         "count": null,
-        "state": "OPEN"
+        "state": "CLOSED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/llm-hub/pull/258",
@@ -2187,7 +2803,7 @@
         "title": "UI/UX audit and fix with ui-audit skill (llm-hub)",
         "url": "https://github.com/barnuri/llm-hub/pull/258",
         "count": null,
-        "state": "OPEN"
+        "state": "MERGED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/71",
@@ -2197,10 +2813,10 @@
           "name": "barnuri/herdr-vscode",
           "url": "https://github.com/barnuri/herdr-vscode"
         },
-        "title": "Stabilize and QA herdr-vscode (canary R4 harness fix)",
+        "title": "Fix transpose with surrogate pairs and delete-to-line-start in CRLF files; add core tests",
         "url": "https://github.com/barnuri/herdr-vscode/pull/71",
         "count": null,
-        "state": "OPEN"
+        "state": "MERGED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/70",
@@ -2213,7 +2829,7 @@
         "title": "README typo canary",
         "url": "https://github.com/barnuri/herdr-vscode/pull/70",
         "count": null,
-        "state": "OPEN"
+        "state": "CLOSED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/69",
@@ -2226,7 +2842,7 @@
         "title": "README typo canary",
         "url": "https://github.com/barnuri/herdr-vscode/pull/69",
         "count": null,
-        "state": "OPEN"
+        "state": "MERGED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/68",
@@ -2239,7 +2855,7 @@
         "title": "Stabilize and QA herdr-vscode (canary 4)",
         "url": "https://github.com/barnuri/herdr-vscode/pull/68",
         "count": null,
-        "state": "OPEN"
+        "state": "CLOSED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/67",
@@ -2252,7 +2868,7 @@
         "title": "Stabilize and QA herdr-vscode (canary R4 harness fix)",
         "url": "https://github.com/barnuri/herdr-vscode/pull/67",
         "count": null,
-        "state": "OPEN"
+        "state": "CLOSED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/66",
@@ -2265,7 +2881,7 @@
         "title": "Add a short note to README about running tests",
         "url": "https://github.com/barnuri/herdr-vscode/pull/66",
         "count": null,
-        "state": "OPEN"
+        "state": "CLOSED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/65",
@@ -2278,7 +2894,7 @@
         "title": "Stabilize and QA herdr-vscode (canary 4)",
         "url": "https://github.com/barnuri/herdr-vscode/pull/65",
         "count": null,
-        "state": "OPEN"
+        "state": "MERGED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/64",
@@ -2288,10 +2904,10 @@
           "name": "barnuri/herdr-vscode",
           "url": "https://github.com/barnuri/herdr-vscode"
         },
-        "title": "Stabilize and QA herdr-vscode (canary hub retry)",
+        "title": "Fix JSX text starting with \"/\" being highlighted as a comment or regex",
         "url": "https://github.com/barnuri/herdr-vscode/pull/64",
         "count": null,
-        "state": "OPEN"
+        "state": "MERGED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/63",
@@ -2304,7 +2920,7 @@
         "title": "Canary: README troubleshooting section",
         "url": "https://github.com/barnuri/herdr-vscode/pull/63",
         "count": null,
-        "state": "OPEN"
+        "state": "CLOSED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/62",
@@ -2317,7 +2933,7 @@
         "title": "Canary: README troubleshooting section",
         "url": "https://github.com/barnuri/herdr-vscode/pull/62",
         "count": null,
-        "state": "OPEN"
+        "state": "CLOSED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/61",
@@ -2330,7 +2946,7 @@
         "title": "Canary: README troubleshooting section",
         "url": "https://github.com/barnuri/herdr-vscode/pull/61",
         "count": null,
-        "state": "OPEN"
+        "state": "CLOSED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/orch-skill/pull/252",
@@ -2369,7 +2985,7 @@
         "title": "Canary: README troubleshooting section",
         "url": "https://github.com/barnuri/herdr-vscode/pull/60",
         "count": null,
-        "state": "OPEN"
+        "state": "CLOSED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/59",
@@ -2382,7 +2998,7 @@
         "title": "Canary: README troubleshooting section",
         "url": "https://github.com/barnuri/herdr-vscode/pull/59",
         "count": null,
-        "state": "OPEN"
+        "state": "CLOSED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/58",
@@ -2395,7 +3011,7 @@
         "title": "Stabilize and QA herdr-vscode (canary for issue 47)",
         "url": "https://github.com/barnuri/herdr-vscode/pull/58",
         "count": null,
-        "state": "OPEN"
+        "state": "CLOSED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/57",
@@ -3708,7 +4324,7 @@
         "title": "Stabilize and QA herdr-vscode (canary for issue 47)",
         "url": "https://github.com/barnuri/herdr-vscode/issues/52",
         "count": null,
-        "state": "OPEN"
+        "state": "CLOSED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/orch-skill/pull/206",
@@ -4254,7 +4870,7 @@
         "title": "Include merged PR authors and first-time contributors in GitHub release drafts",
         "url": "https://github.com/microsoft/FreeHand/issues/887",
         "count": null,
-        "state": "OPEN"
+        "state": "CLOSED"
       },
       {
         "id": "pull_request:https://github.com/microsoft/FreeHand/pull/884",
@@ -7947,625 +8563,14 @@
         "url": "https://github.com/barnuri/herdr-vscode/issues/2",
         "count": null,
         "state": "CLOSED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/103",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T11:52:39Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/fix-r148: orch test suite independent of agent env and renamed profiles",
-        "url": "https://github.com/barnuri/orch-skill/pull/103",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/102",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T11:04:32Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "deploy: gate query works under a service account",
-        "url": "https://github.com/barnuri/orch-skill/pull/102",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/101",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T10:50:24Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "updates: Agent Sandbox row summary (images, commits behind)",
-        "url": "https://github.com/barnuri/orch-skill/pull/101",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/100",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T10:46:43Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "updates: sandbox row 'Review and update' scrolls to its panel",
-        "url": "https://github.com/barnuri/orch-skill/pull/100",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/99",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T10:27:25Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/fix-ui-rollback: stabilise chat-sessions UI test, 1200px Tasks shot",
-        "url": "https://github.com/barnuri/orch-skill/pull/99",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/98",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T09:38:51Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "Fix profiles cost value, openapi drift, loaded-machine test flake (R141 C)",
-        "url": "https://github.com/barnuri/orch-skill/pull/98",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/97",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T09:33:51Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/sandbox-update: Update button for the Agent Sandbox host",
-        "url": "https://github.com/barnuri/orch-skill/pull/97",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/96",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T09:23:09Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "deploy on Windows: skip the local test tier",
-        "url": "https://github.com/barnuri/orch-skill/pull/96",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/174",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T09:14:25Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "sandbox/gap-fix-old-2: free groups pick only the models a profile names in MODELS",
-        "url": "https://github.com/barnuri/llm-hub/pull/174",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/95",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T09:08:31Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "deploy: run Windows check commands from a .cmd file",
-        "url": "https://github.com/barnuri/orch-skill/pull/95",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/94",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T09:06:25Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "host switcher: '<host> - Agent Sandbox' right below its host",
-        "url": "https://github.com/barnuri/orch-skill/pull/94",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/93",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T08:29:44Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "deploy on Windows: run local checks as argv, no cmd.exe quoting",
-        "url": "https://github.com/barnuri/orch-skill/pull/93",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/92",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T08:28:50Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/gap-fix-old: GitHub token card on Setup and write-access probes (U11, R117)",
-        "url": "https://github.com/barnuri/orch-skill/pull/92",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/173",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T08:10:10Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "sandbox/f7: free provider presets, data-policy fix, free status API",
-        "url": "https://github.com/barnuri/llm-hub/pull/173",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/91",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T08:00:15Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/f4-overlay: free-only sandbox overlay and free_only setting",
-        "url": "https://github.com/barnuri/orch-skill/pull/91",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/90",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T08:00:05Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/inner-orch: Agent Sandbox host in the host switcher",
-        "url": "https://github.com/barnuri/orch-skill/pull/90",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "commits:barnuri/orch-skill:2026-12-14",
-        "kind": "commits",
-        "occurredAt": "2026-12-14T08:00:00Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/orch-skill/commits",
-        "count": 37,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-vscode:2026-12-14",
-        "kind": "commits",
-        "occurredAt": "2026-12-14T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-vscode",
-          "url": "https://github.com/barnuri/herdr-vscode"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-vscode/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/llm-hub:2026-12-14",
-        "kind": "commits",
-        "occurredAt": "2026-12-14T08:00:00Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 13,
-        "state": null
-      },
-      {
-        "id": "commits:barnuri/herdr-web:2026-12-14",
-        "kind": "commits",
-        "occurredAt": "2026-12-14T08:00:00Z",
-        "repo": {
-          "name": "barnuri/herdr-web",
-          "url": "https://github.com/barnuri/herdr-web"
-        },
-        "title": null,
-        "url": "https://github.com/barnuri/herdr-web/commits",
-        "count": 1,
-        "state": null
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/89",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T07:54:35Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/gap-fix-all: Install card reads the real stack, Tasks table at 1200px",
-        "url": "https://github.com/barnuri/orch-skill/pull/89",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/88",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T07:51:38Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/hub1: LLM Hub link in the Sandbox menu and Setup card",
-        "url": "https://github.com/barnuri/orch-skill/pull/88",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/87",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T07:17:21Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "profiles: hub-smart-auto-balance model for opencode-hub (hubs with no free models)",
-        "url": "https://github.com/barnuri/orch-skill/pull/87",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/86",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T06:57:19Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "service: give the Windows service LLM_HUB_URL so opencode-hub chats work",
-        "url": "https://github.com/barnuri/orch-skill/pull/86",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/85",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T06:42:03Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "deploy on Windows: local checks through cmd.exe, real failure reason",
-        "url": "https://github.com/barnuri/orch-skill/pull/85",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/herdr-web/pull/10",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T22:05:02Z",
-        "repo": {
-          "name": "barnuri/herdr-web",
-          "url": "https://github.com/barnuri/herdr-web"
-        },
-        "title": "Remote hosts: proxy to other herdr-web servers over HTTP",
-        "url": "https://github.com/barnuri/herdr-web/pull/10",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/84",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T21:56:57Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "chat turns on Windows: no /bin/sh",
-        "url": "https://github.com/barnuri/orch-skill/pull/84",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/83",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T16:12:24Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/finish-mr2: multi-repo sandbox screenshots",
-        "url": "https://github.com/barnuri/orch-skill/pull/83",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/82",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T16:05:18Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/finish-mr2: stack Tasks form above table below 1360px",
-        "url": "https://github.com/barnuri/orch-skill/pull/82",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/81",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T15:32:15Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "host proxy: forward PUT and PATCH to a remote host",
-        "url": "https://github.com/barnuri/orch-skill/pull/81",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/80",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T15:14:09Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "Fix harness probe and deploy node_modules link on Windows",
-        "url": "https://github.com/barnuri/orch-skill/pull/80",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/79",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T15:11:11Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "Fix stale tests, profile keys, and red tone token for sandbox multirepo",
-        "url": "https://github.com/barnuri/orch-skill/pull/79",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/78",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T15:02:25Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "profiles validator: tolerate fields and harnesses from newer orch versions",
-        "url": "https://github.com/barnuri/orch-skill/pull/78",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/172",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T14:51:06Z",
-        "repo": {
-          "name": "barnuri/llm-hub",
-          "url": "https://github.com/barnuri/llm-hub"
-        },
-        "title": "peer: add/remove updates the running hub's .env, not a stray ./.env",
-        "url": "https://github.com/barnuri/llm-hub/pull/172",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/77",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T14:46:27Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/close-old: Health page shows llm-hub profiles",
-        "url": "https://github.com/barnuri/orch-skill/pull/77",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/76",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T13:53:16Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/gap-R141-5: live Tasks and Chat screenshots",
-        "url": "https://github.com/barnuri/orch-skill/pull/76",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/75",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T13:34:14Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/gap-R142-3: Updates page shows the git safe.directory fix for a refused host folder",
-        "url": "https://github.com/barnuri/orch-skill/pull/75",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/74",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T13:33:58Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/ov1: Sandbox Overview page, first in the Sandbox menu",
-        "url": "https://github.com/barnuri/orch-skill/pull/74",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/73",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T13:32:52Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/mr1: multi-repo task groups and chat sessions UI",
-        "url": "https://github.com/barnuri/orch-skill/pull/73",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/72",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T13:29:57Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "gitattributes: force LF so Windows checkouts keep shebangs working in Docker builds",
-        "url": "https://github.com/barnuri/orch-skill/pull/72",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/herdr-web/pull/9",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T13:29:52Z",
-        "repo": {
-          "name": "barnuri/herdr-web",
-          "url": "https://github.com/barnuri/herdr-web"
-        },
-        "title": "Windows service: resolve node.exe from the fnm install dir; refresh lockfile",
-        "url": "https://github.com/barnuri/herdr-web/pull/9",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/71",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T13:26:46Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/gap-R141-5: stop shell tests leaking DOM binding and module mocks into the sandbox page tests",
-        "url": "https://github.com/barnuri/orch-skill/pull/71",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/70",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T13:14:02Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/gap-R142-3: git safe.directory on remote hosts, Set up updates for hosts with no deploy checkout",
-        "url": "https://github.com/barnuri/orch-skill/pull/70",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/69",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T12:34:40Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/smart-deploy: per-host deploy gate and deploy-checkout guard",
-        "url": "https://github.com/barnuri/orch-skill/pull/69",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/68",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T12:14:46Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "host switcher: reload the page after choosing a host",
-        "url": "https://github.com/barnuri/orch-skill/pull/68",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/67",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T12:13:10Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/skip-checks: skip GitHub checks opt-in on Updates; fix usage-report CI hang",
-        "url": "https://github.com/barnuri/orch-skill/pull/67",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/66",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-13T11:54:58Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/ux polish",
-        "url": "https://github.com/barnuri/orch-skill/pull/66",
-        "count": null,
-        "state": "MERGED"
       }
     ],
-    "privateContributions": 3864
+    "privateContributions": 3867
   },
   "stats": {
     "publicRepos": 47,
     "stars": 60,
-    "followers": 6,
+    "followers": 7,
     "languages": [
       {
         "name": "JavaScript",
@@ -8575,12 +8580,12 @@
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "share": 36.1
+        "share": 36
       },
       {
         "name": "Rust",
         "color": "#dea584",
-        "share": 17
+        "share": 17.1
       },
       {
         "name": "CSS",
@@ -8609,9 +8614,9 @@
       }
     ],
     "year": {
-      "commits": 2206,
-      "pullRequests": 623,
-      "reviews": 10,
+      "commits": 2220,
+      "pullRequests": 647,
+      "reviews": 29,
       "issues": 116,
       "reposCreated": 28,
       "contributedRepos": 32
