@@ -63,7 +63,16 @@
       "stars": 0,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-30T09:40:55Z"
+      "pushedAt": "2026-12-30T14:39:23Z"
+    },
+    {
+      "name": "harness-skills",
+      "description": "Harness-neutral agent skills and subagents for Claude Code, GitHub Copilot CLI, opencode, pi, Codex CLI, and Cursor: code-gen, code review, design docs, RCAs, handoffs",
+      "url": "https://github.com/barnuri/harness-skills",
+      "stars": 0,
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "pushedAt": "2026-12-30T14:36:03Z"
     },
     {
       "name": "llm-hub",
@@ -72,7 +81,7 @@
       "stars": 0,
       "language": "Rust",
       "languageColor": "#dea584",
-      "pushedAt": "2026-12-30T09:39:07Z"
+      "pushedAt": "2026-12-30T10:51:25Z"
     },
     {
       "name": "herdr-vscode",
@@ -100,19 +109,10 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "pushedAt": "2026-12-22T06:02:14Z"
-    },
-    {
-      "name": "agent-sandbox-public-proof",
-      "description": "scratch proof repo, deleted after the proof",
-      "url": "https://github.com/barnuri/agent-sandbox-public-proof",
-      "stars": 0,
-      "language": null,
-      "languageColor": null,
-      "pushedAt": "2026-12-17T12:57:38Z"
     }
   ],
   "contributions": {
-    "total": 6938,
+    "total": 7007,
     "weeks": [
       [
         {
@@ -2056,14 +2056,84 @@
         },
         {
           "date": "2026-12-30",
-          "count": 35,
+          "count": 104,
           "level": 4
+        },
+        {
+          "date": "2026-12-31",
+          "count": 0,
+          "level": 0
         }
       ]
     ]
   },
   "activity": {
     "items": [
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/258",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-30T14:27:50Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Export redacted orch read models for offline replay",
+        "url": "https://github.com/barnuri/orch-skill/pull/258",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/257",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-30T13:35:47Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Trace sandbox discovery, separate foreground server roles and drain HTTP",
+        "url": "https://github.com/barnuri/orch-skill/pull/257",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "issue:https://github.com/microsoft/FreeHand/issues/1338",
+        "kind": "issue",
+        "occurredAt": "2026-12-30T13:00:57Z",
+        "repo": {
+          "name": "microsoft/FreeHand",
+          "url": "https://github.com/microsoft/FreeHand"
+        },
+        "title": "Add an update channel setting: release or main, used by freehand update and the start notice",
+        "url": "https://github.com/microsoft/FreeHand/issues/1338",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/256",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-30T12:10:53Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Keep dismissed and rejected sandbox tasks out of attention counts",
+        "url": "https://github.com/barnuri/orch-skill/pull/256",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/255",
+        "kind": "pull_request",
+        "occurredAt": "2026-12-30T11:23:49Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "UI/UX audit and fix with ui-audit skill (orch-skill)",
+        "url": "https://github.com/barnuri/orch-skill/pull/255",
+        "count": null,
+        "state": "MERGED"
+      },
       {
         "id": "pull_request:https://github.com/barnuri/orch-skill/pull/254",
         "kind": "pull_request",
@@ -2075,7 +2145,7 @@
         "title": "Fix plist validation and URL monitors on minimal Linux",
         "url": "https://github.com/barnuri/orch-skill/pull/254",
         "count": null,
-        "state": "OPEN"
+        "state": "MERGED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/llm-hub/pull/260",
@@ -2088,7 +2158,7 @@
         "title": "Run Bun tests from a clean root install on Linux",
         "url": "https://github.com/barnuri/llm-hub/pull/260",
         "count": null,
-        "state": "OPEN"
+        "state": "MERGED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/herdr-vscode/pull/94",
@@ -2139,7 +2209,33 @@
         },
         "title": null,
         "url": "https://github.com/barnuri/llm-hub/commits",
-        "count": 2,
+        "count": 3,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/orch-skill:2026-12-30",
+        "kind": "commits",
+        "occurredAt": "2026-12-30T08:00:00Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/orch-skill/commits",
+        "count": 6,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/harness-skills:2026-12-30",
+        "kind": "commits",
+        "occurredAt": "2026-12-30T08:00:00Z",
+        "repo": {
+          "name": "barnuri/harness-skills",
+          "url": "https://github.com/barnuri/harness-skills"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/harness-skills/commits",
+        "count": 1,
         "state": null
       },
       {
@@ -3115,7 +3211,7 @@
         "title": "feat: grok-free profile (disabled)",
         "url": "https://github.com/barnuri/orch-skill/pull/245",
         "count": null,
-        "state": "OPEN"
+        "state": "MERGED"
       },
       {
         "id": "pull_request:https://github.com/barnuri/orch-skill/pull/244",
@@ -8472,100 +8568,9 @@
         "url": "https://github.com/barnuri/herdr-vscode/issues/8",
         "count": null,
         "state": "CLOSED"
-      },
-      {
-        "id": "issue:https://github.com/barnuri/herdr-vscode/issues/7",
-        "kind": "issue",
-        "occurredAt": "2026-12-14T13:31:10Z",
-        "repo": {
-          "name": "barnuri/herdr-vscode",
-          "url": "https://github.com/barnuri/herdr-vscode"
-        },
-        "title": "probe",
-        "url": "https://github.com/barnuri/herdr-vscode/issues/7",
-        "count": null,
-        "state": "CLOSED"
-      },
-      {
-        "id": "issue:https://github.com/barnuri/herdr-vscode/issues/6",
-        "kind": "issue",
-        "occurredAt": "2026-12-14T13:29:22Z",
-        "repo": {
-          "name": "barnuri/herdr-vscode",
-          "url": "https://github.com/barnuri/herdr-vscode"
-        },
-        "title": "Ctrl+F on Windows/Linux (retry 4)",
-        "url": "https://github.com/barnuri/herdr-vscode/issues/6",
-        "count": null,
-        "state": "CLOSED"
-      },
-      {
-        "id": "issue:https://github.com/barnuri/herdr-vscode/issues/5",
-        "kind": "issue",
-        "occurredAt": "2026-12-14T13:27:59Z",
-        "repo": {
-          "name": "barnuri/herdr-vscode",
-          "url": "https://github.com/barnuri/herdr-vscode"
-        },
-        "title": "Ctrl+F does not open the file find bar on Windows/Linux (retry 3)",
-        "url": "https://github.com/barnuri/herdr-vscode/issues/5",
-        "count": null,
-        "state": "CLOSED"
-      },
-      {
-        "id": "issue:https://github.com/barnuri/herdr-vscode/issues/4",
-        "kind": "issue",
-        "occurredAt": "2026-12-14T13:26:16Z",
-        "repo": {
-          "name": "barnuri/herdr-vscode",
-          "url": "https://github.com/barnuri/herdr-vscode"
-        },
-        "title": "Ctrl+F does not open the file find bar on Windows/Linux (retry 2)",
-        "url": "https://github.com/barnuri/herdr-vscode/issues/4",
-        "count": null,
-        "state": "CLOSED"
-      },
-      {
-        "id": "issue:https://github.com/barnuri/herdr-vscode/issues/3",
-        "kind": "issue",
-        "occurredAt": "2026-12-14T13:23:29Z",
-        "repo": {
-          "name": "barnuri/herdr-vscode",
-          "url": "https://github.com/barnuri/herdr-vscode"
-        },
-        "title": "Ctrl+F does not open the file find bar on Windows/Linux (retry)",
-        "url": "https://github.com/barnuri/herdr-vscode/issues/3",
-        "count": null,
-        "state": "CLOSED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/104",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T13:22:24Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/free-keys-card: Free model keys card on Sandbox Setup",
-        "url": "https://github.com/barnuri/orch-skill/pull/104",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "issue:https://github.com/barnuri/herdr-vscode/issues/2",
-        "kind": "issue",
-        "occurredAt": "2026-12-14T13:18:26Z",
-        "repo": {
-          "name": "barnuri/herdr-vscode",
-          "url": "https://github.com/barnuri/herdr-vscode"
-        },
-        "title": "Ctrl+F does not open the file find bar on Windows/Linux",
-        "url": "https://github.com/barnuri/herdr-vscode/issues/2",
-        "count": null,
-        "state": "CLOSED"
       }
     ],
-    "privateContributions": 3867
+    "privateContributions": 3880
   },
   "stats": {
     "publicRepos": 47,
@@ -8575,12 +8580,12 @@
       {
         "name": "JavaScript",
         "color": "#f1e05a",
-        "share": 39.5
+        "share": 39.4
       },
       {
         "name": "TypeScript",
         "color": "#3178c6",
-        "share": 36
+        "share": 36.1
       },
       {
         "name": "Rust",
@@ -8614,10 +8619,10 @@
       }
     ],
     "year": {
-      "commits": 2220,
-      "pullRequests": 647,
+      "commits": 2228,
+      "pullRequests": 651,
       "reviews": 29,
-      "issues": 116,
+      "issues": 117,
       "reposCreated": 28,
       "contributedRepos": 32
     }
