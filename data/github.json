@@ -63,7 +63,7 @@
       "stars": 0,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2026-12-30T14:39:23Z"
+      "pushedAt": "2027-01-01T10:25:57Z"
     },
     {
       "name": "harness-skills",
@@ -112,7 +112,7 @@
     }
   ],
   "contributions": {
-    "total": 7007,
+    "total": 7023,
     "weeks": [
       [
         {
@@ -2063,12 +2063,30 @@
           "date": "2026-12-31",
           "count": 0,
           "level": 0
+        },
+        {
+          "date": "2027-01-01",
+          "count": 16,
+          "level": 3
         }
       ]
     ]
   },
   "activity": {
     "items": [
+      {
+        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/259",
+        "kind": "pull_request",
+        "occurredAt": "2027-01-01T10:25:59Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": "Sandbox board: Dismiss all with Undo, Not wanted on any row",
+        "url": "https://github.com/barnuri/orch-skill/pull/259",
+        "count": null,
+        "state": "OPEN"
+      },
       {
         "id": "pull_request:https://github.com/barnuri/orch-skill/pull/258",
         "kind": "pull_request",
@@ -8555,22 +8573,9 @@
         "url": "https://github.com/barnuri/herdr-vscode/issues/9",
         "count": null,
         "state": "CLOSED"
-      },
-      {
-        "id": "issue:https://github.com/barnuri/herdr-vscode/issues/8",
-        "kind": "issue",
-        "occurredAt": "2026-12-14T13:45:05Z",
-        "repo": {
-          "name": "barnuri/herdr-vscode",
-          "url": "https://github.com/barnuri/herdr-vscode"
-        },
-        "title": "probe2",
-        "url": "https://github.com/barnuri/herdr-vscode/issues/8",
-        "count": null,
-        "state": "CLOSED"
       }
     ],
-    "privateContributions": 3880
+    "privateContributions": 3867
   },
   "stats": {
     "publicRepos": 47,
@@ -8620,7 +8625,7 @@
     ],
     "year": {
       "commits": 2228,
-      "pullRequests": 651,
+      "pullRequests": 652,
       "reviews": 29,
       "issues": 117,
       "reposCreated": 28,
