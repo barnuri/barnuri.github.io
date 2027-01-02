@@ -57,13 +57,22 @@
   ],
   "recent": [
     {
+      "name": "llm-hub",
+      "description": "One endpoint that merges many OpenAI-compatible LLM proxies, exposing every upstream model as profile/model",
+      "url": "https://github.com/barnuri/llm-hub",
+      "stars": 0,
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "pushedAt": "2027-01-01T14:49:11Z"
+    },
+    {
       "name": "orch-skill",
       "description": "Orchestrate agent work across Claude Code, cursor-agent, opencode and local OpenAI-compatible models — profile routing, background DAGs, live dashboard",
       "url": "https://github.com/barnuri/orch-skill",
       "stars": 0,
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "pushedAt": "2027-01-01T10:25:57Z"
+      "pushedAt": "2027-01-01T11:35:43Z"
     },
     {
       "name": "harness-skills",
@@ -73,15 +82,6 @@
       "language": "Python",
       "languageColor": "#3572A5",
       "pushedAt": "2026-12-30T14:36:03Z"
-    },
-    {
-      "name": "llm-hub",
-      "description": "One endpoint that merges many OpenAI-compatible LLM proxies, exposing every upstream model as profile/model",
-      "url": "https://github.com/barnuri/llm-hub",
-      "stars": 0,
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "pushedAt": "2026-12-30T10:51:25Z"
     },
     {
       "name": "herdr-vscode",
@@ -112,7 +112,7 @@
     }
   ],
   "contributions": {
-    "total": 7023,
+    "total": 7099,
     "weeks": [
       [
         {
@@ -2056,7 +2056,7 @@
         },
         {
           "date": "2026-12-30",
-          "count": 104,
+          "count": 106,
           "level": 4
         },
         {
@@ -2066,14 +2066,84 @@
         },
         {
           "date": "2027-01-01",
-          "count": 16,
-          "level": 3
+          "count": 90,
+          "level": 4
+        },
+        {
+          "date": "2027-01-02",
+          "count": 0,
+          "level": 0
         }
       ]
     ]
   },
   "activity": {
     "items": [
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/265",
+        "kind": "pull_request",
+        "occurredAt": "2027-01-01T14:49:12Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Detect a broken prompt cache on real requests",
+        "url": "https://github.com/barnuri/llm-hub/pull/265",
+        "count": null,
+        "state": "OPEN"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/264",
+        "kind": "pull_request",
+        "occurredAt": "2027-01-01T14:29:17Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Warn when a request names a model whose prompt cache does not work",
+        "url": "https://github.com/barnuri/llm-hub/pull/264",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/263",
+        "kind": "pull_request",
+        "occurredAt": "2027-01-01T14:06:01Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Smart Auto avoids models whose prompt cache does not work",
+        "url": "https://github.com/barnuri/llm-hub/pull/263",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/262",
+        "kind": "pull_request",
+        "occurredAt": "2027-01-01T13:46:41Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Open the notification when a macOS desktop popup is clicked",
+        "url": "https://github.com/barnuri/llm-hub/pull/262",
+        "count": null,
+        "state": "MERGED"
+      },
+      {
+        "id": "pull_request:https://github.com/barnuri/llm-hub/pull/261",
+        "kind": "pull_request",
+        "occurredAt": "2027-01-01T13:29:48Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": "Detect models whose prompt cache does not work, log an error and notify",
+        "url": "https://github.com/barnuri/llm-hub/pull/261",
+        "count": null,
+        "state": "MERGED"
+      },
       {
         "id": "pull_request:https://github.com/barnuri/orch-skill/pull/259",
         "kind": "pull_request",
@@ -2085,7 +2155,33 @@
         "title": "Sandbox board: Dismiss all with Undo, Not wanted on any row",
         "url": "https://github.com/barnuri/orch-skill/pull/259",
         "count": null,
-        "state": "OPEN"
+        "state": "MERGED"
+      },
+      {
+        "id": "commits:barnuri/orch-skill:2027-01-01",
+        "kind": "commits",
+        "occurredAt": "2027-01-01T08:00:00Z",
+        "repo": {
+          "name": "barnuri/orch-skill",
+          "url": "https://github.com/barnuri/orch-skill"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/orch-skill/commits",
+        "count": 1,
+        "state": null
+      },
+      {
+        "id": "commits:barnuri/llm-hub:2027-01-01",
+        "kind": "commits",
+        "occurredAt": "2027-01-01T08:00:00Z",
+        "repo": {
+          "name": "barnuri/llm-hub",
+          "url": "https://github.com/barnuri/llm-hub"
+        },
+        "title": null,
+        "url": "https://github.com/barnuri/llm-hub/commits",
+        "count": 4,
+        "state": null
       },
       {
         "id": "pull_request:https://github.com/barnuri/orch-skill/pull/258",
@@ -8482,105 +8578,14 @@
         "url": "https://github.com/barnuri/orch-skill/pull/108",
         "count": null,
         "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/107",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T14:17:50Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/fix-setup-ui: Setup sections, free keys on every host, repository access, header CSS fix",
-        "url": "https://github.com/barnuri/orch-skill/pull/107",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/106",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T14:13:38Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/sandbox-updates-page: Updates for a sandbox host shows the sandbox update panel; Windows update blockers named",
-        "url": "https://github.com/barnuri/orch-skill/pull/106",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "issue:https://github.com/barnuri/herdr-vscode/issues/12",
-        "kind": "issue",
-        "occurredAt": "2026-12-14T14:12:04Z",
-        "repo": {
-          "name": "barnuri/herdr-vscode",
-          "url": "https://github.com/barnuri/herdr-vscode"
-        },
-        "title": "Add ctrl-f and ctrl-h keys to the files mod",
-        "url": "https://github.com/barnuri/herdr-vscode/issues/12",
-        "count": null,
-        "state": "CLOSED"
-      },
-      {
-        "id": "issue:https://github.com/barnuri/herdr-vscode/issues/11",
-        "kind": "issue",
-        "occurredAt": "2026-12-14T13:56:08Z",
-        "repo": {
-          "name": "barnuri/herdr-vscode",
-          "url": "https://github.com/barnuri/herdr-vscode"
-        },
-        "title": "probe5",
-        "url": "https://github.com/barnuri/herdr-vscode/issues/11",
-        "count": null,
-        "state": "CLOSED"
-      },
-      {
-        "id": "issue:https://github.com/barnuri/herdr-vscode/issues/10",
-        "kind": "issue",
-        "occurredAt": "2026-12-14T13:52:39Z",
-        "repo": {
-          "name": "barnuri/herdr-vscode",
-          "url": "https://github.com/barnuri/herdr-vscode"
-        },
-        "title": "probe4",
-        "url": "https://github.com/barnuri/herdr-vscode/issues/10",
-        "count": null,
-        "state": "CLOSED"
-      },
-      {
-        "id": "pull_request:https://github.com/barnuri/orch-skill/pull/105",
-        "kind": "pull_request",
-        "occurredAt": "2026-12-14T13:51:41Z",
-        "repo": {
-          "name": "barnuri/orch-skill",
-          "url": "https://github.com/barnuri/orch-skill"
-        },
-        "title": "sandbox/sandbox-host-pages: Sandbox pages on sandbox hosts read the parent host",
-        "url": "https://github.com/barnuri/orch-skill/pull/105",
-        "count": null,
-        "state": "MERGED"
-      },
-      {
-        "id": "issue:https://github.com/barnuri/herdr-vscode/issues/9",
-        "kind": "issue",
-        "occurredAt": "2026-12-14T13:50:01Z",
-        "repo": {
-          "name": "barnuri/herdr-vscode",
-          "url": "https://github.com/barnuri/herdr-vscode"
-        },
-        "title": "probe3",
-        "url": "https://github.com/barnuri/herdr-vscode/issues/9",
-        "count": null,
-        "state": "CLOSED"
       }
     ],
-    "privateContributions": 3867
+    "privateContributions": 3899
   },
   "stats": {
     "publicRepos": 47,
     "stars": 60,
-    "followers": 7,
+    "followers": 6,
     "languages": [
       {
         "name": "JavaScript",
@@ -8595,7 +8600,7 @@
       {
         "name": "Rust",
         "color": "#dea584",
-        "share": 17.1
+        "share": 17.2
       },
       {
         "name": "CSS",
@@ -8624,8 +8629,8 @@
       }
     ],
     "year": {
-      "commits": 2228,
-      "pullRequests": 652,
+      "commits": 2233,
+      "pullRequests": 657,
       "reviews": 29,
       "issues": 117,
       "reposCreated": 28,
